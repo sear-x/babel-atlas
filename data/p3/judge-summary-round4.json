@@ -1,0 +1,315 @@
+{
+ "top": {
+  "right": 997,
+  "bad": [
+   {
+    "rank": 401,
+    "word": "john",
+    "A": {
+     "rank": 401,
+     "word": "john",
+     "verdict": "NAME-JOURNEY",
+     "problem": "The everyday word (toilet, client) is an ordinary common noun derived from the given name, but it is shown as a bare personal-name note with no chain.",
+     "fix": "john (toilet) < given name John < Middle English John < Anglo-Norman Jehan / Old English Iohannes < Late Latin Iohannes < Koine Greek Iōánnēs < Biblical Hebrew Yôḥānān (perhaps)"
+    },
+    "B": {
+     "rank": 401,
+     "word": "john",
+     "verdict": "INCOMPLETE",
+     "problem": "Everyday sense (toilet) is stated as derived from the given name John, whose entry gives a full chain; only a name note is shown.",
+     "fix": "john < John < Anglo-Norman Johan / Old English Iohannes < Late Latin Iōhannēs < Koine Greek Ἰωάννης < Biblical Hebrew יוֹחָנָן"
+    }
+   },
+   {
+    "rank": 471,
+    "word": "check",
+    "A": {
+     "rank": 471,
+     "word": "check",
+     "verdict": "INCOMPLETE",
+     "problem": "The verb line says 'partly from Old French eschequier and partly from the noun', but the noun line (Old French eschec < Medieval Latin scaccus < Arabic šāh < Persian) is left out.",
+     "fix": "Middle English chekken < Old French eschequier + noun check < Old French eschec < Medieval Latin scaccus < Arabic šāh < Classical Persian šāh"
+    },
+    "B": {
+     "rank": 471,
+     "word": "check",
+     "verdict": "INCOMPLETE",
+     "problem": "Text says chekken is partly from Old French eschequier and partly from the noun; the noun's chain (Old French eschec < Medieval Latin scaccus < Arabic < Persian) is left out.",
+     "fix": "also chek < Old French eschec < Medieval Latin scaccus < Arabic šāh < Classical Persian < Middle Persian < Old Persian"
+    }
+   },
+   {
+    "rank": 498,
+    "word": "non",
+    "A": {
+     "rank": 498,
+     "word": "non",
+     "verdict": "NOTE-OK",
+     "problem": "",
+     "fix": null
+    },
+    "B": {
+     "rank": 498,
+     "word": "non",
+     "verdict": "INCOMPLETE",
+     "problem": "Only 'from the prefix non-' is shown, but the entry tree gives Old English nān- > Middle English non- > English non- and nān < Proto-West Germanic *nain < Proto-Germanic *nainaz.",
+     "fix": "enm:non- < ang:nān- < gem-pro:*nainaz"
+    }
+   }
+  ],
+  "ends": [
+   "as",
+   "an",
+   "too",
+   "those",
+   "look",
+   "government",
+   "national",
+   "kind",
+   "oh",
+   "international",
+   "quite",
+   "london",
+   "across",
+   "de",
+   "department",
+   "british",
+   "stage",
+   "release",
+   "lose",
+   "okay",
+   "released",
+   "tonight"
+  ]
+ },
+ "dev": {
+  "judged": 220,
+  "ok": 205,
+  "bad": [
+   {
+    "id": "s028",
+    "text": "The old man walked slowly along the beach with his dog.",
+    "bad": [
+     {
+      "id": "s028",
+      "word": "walked",
+      "verdict": "INCOMPLETE",
+      "problem": "the text gives Old English wealcan / wealcian before Proto-West Germanic *walkan; the chain jumps from Middle English walk straight to the proto-language",
+      "fix": "walk < ME walk < ang:wealcan/wealcian < gmw-pro:*walkan"
+     }
+    ],
+    "judged": 11
+   },
+   {
+    "id": "s048",
+    "text": "Voters head to the polls on Thursday in a closely watched election.",
+    "bad": [
+     {
+      "id": "s048",
+      "word": "closely",
+      "verdict": "WRONG-SENSE",
+      "problem": "the adjective/adverb close (near, careful) is from French clos < Latin clausum; the verb close (Old English clysan) is drawn",
+      "fix": "close etymology 2: French clos < Latin clausum (Latin & Romance)"
+     }
+    ],
+    "judged": 12
+   },
+   {
+    "id": "s053",
+    "text": "Court rules in favour of tenants in landmark housing case",
+    "bad": [
+     {
+      "id": "s053",
+      "word": "rules",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence uses the verb (a court rules); the noun chain (regula) is shown and the card calls it 'plural of rule'",
+      "fix": "rule etymology 2 (verb): ME rulen < Old French riuler < Latin regulare < regula"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s054",
+    "text": "Oil prices rise as talks between producers collapse",
+    "bad": [
+     {
+      "id": "s054",
+      "word": "talks",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence means the noun (negotiations); the verb 'to speak' is shown",
+      "fix": "talk etymology 2 (noun): ME talk < the verb"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s060",
+    "text": "A new study links sleep loss to heart disease.",
+    "bad": [
+     {
+      "id": "s060",
+      "word": "study",
+      "verdict": "WRONG-SENSE",
+      "problem": "'a new study' is the noun (Old French estudie < Latin studium); the verb chain is shown first",
+      "fix": "study etymology 2 (noun): ME studie < Old French estudie < Latin studium"
+     },
+     {
+      "id": "s060",
+      "word": "sleep",
+      "verdict": "WRONG-SENSE",
+      "problem": "'sleep loss' is the noun (OE slaep < PWG *slap < PGmc *slepaz); the verb is shown",
+      "fix": "sleep etymology 2 (noun)"
+     }
+    ],
+    "judged": 9
+   },
+   {
+    "id": "s066",
+    "text": "Talks stalled on Wednesday after both sides rejected the offer.",
+    "bad": [
+     {
+      "id": "s066",
+      "word": "Talks",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence means the noun (negotiations); the verb 'to speak' is shown",
+      "fix": "talk etymology 2 (noun): ME talk < the verb"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s069",
+    "text": "The tech giant unveiled its latest smartphone in California.",
+    "bad": [
+     {
+      "id": "s069",
+      "word": "tech",
+      "verdict": "WRONG-CHAIN",
+      "problem": "the text says only 'clipping of technology, technician, technique'; the chain skips technology's own step (borrowed from Greek technologia) and invents a 'techno-' step with a made-up gloss",
+      "fix": "tech < clipping of technology < Ancient Greek technologia (techno- + -logy)"
+     },
+     {
+      "id": "s069",
+      "word": "unveiled",
+      "verdict": "INCOMPLETE",
+      "problem": "veil stops at Middle English; the text gives Anglo-Norman/Old Northern French veil < Latin velum, so the family should be Latin & Romance",
+      "fix": "unveiled < un- + veil + -ed; veil < ME veil < Anglo-Norman veil < Latin velum"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s070",
+    "text": "Workers walked out after management refused to negotiate.",
+    "bad": [
+     {
+      "id": "s070",
+      "word": "walked",
+      "verdict": "INCOMPLETE",
+      "problem": "the text gives Old English wealcan / wealcian before Proto-West Germanic *walkan; the chain jumps from Middle English walk straight to the proto-language",
+      "fix": "walk < ME walk < ang:wealcan/wealcian < gmw-pro:*walkan"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s075",
+    "text": "Cyclists will be banned from the old town centre from March.",
+    "bad": [
+     {
+      "id": "s075",
+      "word": "Cyclists",
+      "verdict": "WRONG-SENSE",
+      "problem": "a cyclist rides a bicycle; that cycle is etymology 2 (from -cycle in bicycle), not the circle/period sense drawn",
+      "fix": "cycle etymology 2: from -cycle (bicycle, tricycle), perhaps associated with etymology 1"
+     }
+    ],
+    "judged": 11
+   },
+   {
+    "id": "s078",
+    "text": "Bridge collapse leaves dozens missing, authorities say",
+    "bad": [
+     {
+      "id": "s078",
+      "word": "dozens",
+      "verdict": "INCOMPLETE",
+      "problem": "stops at Old French dozaine; the text goes on to doze + -aine < Latin duodecim",
+      "fix": "dozen < ME dozen < OF dozaine < doze + -aine < Latin duodecim"
+     }
+    ],
+    "judged": 7
+   },
+   {
+    "id": "s080",
+    "text": "The minister denied that any money had been wasted.",
+    "bad": [
+     {
+      "id": "s080",
+      "word": "wasted",
+      "verdict": "UNSURE",
+      "problem": "the appendix has no entry text for waste or wasted; the chain Frankish *woestijan < PIE *wasto- with no Latin vastare cannot be checked",
+      "fix": null
+     }
+    ],
+    "judged": 9
+   },
+   {
+    "id": "s081",
+    "text": "Preheat the oven to 180 degrees and grease a baking tin.",
+    "bad": [
+     {
+      "id": "s081",
+      "word": "Preheat",
+      "verdict": "INCOMPLETE",
+      "problem": "pre- (Latin prae-) is not drawn, and heat is the noun chain (OE haetu) whereas the verb to preheat comes from heat the verb (OE haetan)",
+      "fix": "pre- + heat; heat etymology 2: ME heten < OE haetan"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s111",
+    "text": "Stir the porridge with a wooden spoon so it doesn't stick.",
+    "bad": [
+     {
+      "id": "s111",
+      "word": "porridge",
+      "verdict": "INCOMPLETE",
+      "problem": "stops at Middle English potage; the text gives Anglo-Norman/Old French potage < pot + -age, so the family should be Latin & Romance",
+      "fix": "porridge < variant of pottage < ME potage < Old French potage < pot + -age"
+     }
+    ],
+    "judged": 12
+   },
+   {
+    "id": "s156",
+    "text": "rofl i can't even",
+    "bad": [
+     {
+      "id": "s156",
+      "word": "rofl",
+      "verdict": "WRONG-FAMILY",
+      "problem": "an abbreviation formed in English should count as Germanic, not Unknown; the note also reads oddly ('ran out for lunch') and drops 'laughing'",
+      "fix": "initialism of 'rolling on the floor laughing'; family Germanic"
+     }
+    ],
+    "judged": 5
+   },
+   {
+    "id": "s204",
+    "text": "We booked a room with a view of the harbour.",
+    "bad": [
+     {
+      "id": "s204",
+      "word": "booked",
+      "verdict": "INCOMPLETE",
+      "problem": "stops at Old English bocian; the text says it is from the noun book (OE boc < PWG *bok < PGmc *boks)",
+      "fix": "book etymology 2: ME booken < OE bocian < boc < gmw-pro:*bok < gem-pro:*boks"
+     }
+    ],
+    "judged": 10
+   }
+  ]
+ }
+}

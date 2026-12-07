@@ -1,0 +1,37 @@
+{
+  "name": "babel-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "wordlist": "python scripts/wordlist.py",
+    "coast": "node scripts/build-coast.mjs",
+    "data": "node --max-old-space-size=12000 scripts/build-data.mjs",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "build:standalone": "tsc --noEmit && node scripts/build-standalone.mjs",
+    "check:standalone": "node scripts/standalone-check.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "@types/topojson-client": "^3.1.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

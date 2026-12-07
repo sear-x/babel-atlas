@@ -1,0 +1,100 @@
+{"n": 1, "word": "highway", "verdict": "correct", "problem": "", "fix": null}
+{"n": 2, "word": "rescue", "verdict": "incomplete", "problem": "Chain stops at Old French rescoure; text continues from Latin re- + excutere.", "fix": [["enm", "rescouen", "inh"], ["fro", "rescoure", "inh"], ["la", "excutere", "inh", "to shake or drive out"]]}
+{"n": 3, "word": "gate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4, "word": "respectively", "verdict": "correct", "problem": "", "fix": null}
+{"n": 5, "word": "dave", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 6, "word": "jane", "verdict": "correct", "problem": "", "fix": null}
+{"n": 7, "word": "decent", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 8, "word": "hopes", "verdict": "correct", "problem": "", "fix": null}
+{"n": 9, "word": "sudden", "verdict": "correct", "problem": "", "fix": null}
+{"n": 10, "word": "atlantic", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 11, "word": "berlin", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 12, "word": "parks", "verdict": "wrong-step", "problem": "Frankish form shown as *parruk but text gives *parrik.", "fix": [["enm", "park", "inh"], ["fro", "parc", "bor", "livestock pen"], ["la-med", "parcus", "bor"], ["frk", "*parrik", "bor", "enclosure, pen, fence"]]}
+{"n": 13, "word": "ads", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 14, "word": "bones", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 15, "word": "packed", "verdict": "correct", "problem": "", "fix": null}
+{"n": 16, "word": "celebrity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 17, "word": "lifestyle", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 18, "word": "ruined", "verdict": "correct", "problem": "", "fix": null}
+{"n": 19, "word": "signature", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 20, "word": "actively", "verdict": "correct", "problem": "", "fix": null}
+{"n": 21, "word": "custody", "verdict": "correct", "problem": "", "fix": null}
+{"n": 22, "word": "reserves", "verdict": "correct", "problem": "", "fix": null}
+{"n": 23, "word": "chronic", "verdict": "incomplete", "problem": "Text says 'from chronical, from Old French cronike'; the English chronical step is left out.", "fix": [["en", "chronical", "inh"], ["fro", "cronike", "bor"], ["la", "chronicus", "inh"], ["grc", "χρονικός", "bor", "of time"], ["grc", "χρόνος", "inh", "time"]]}
+{"n": 24, "word": "influenced", "verdict": "correct", "problem": "", "fix": null}
+{"n": 25, "word": "privilege", "verdict": "correct", "problem": "", "fix": null}
+{"n": 26, "word": "regards", "verdict": "correct", "problem": "", "fix": null}
+{"n": 27, "word": "trace", "verdict": "correct", "problem": "", "fix": null}
+{"n": 28, "word": "bias", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 29, "word": "thai", "verdict": "correct", "problem": "", "fix": null}
+{"n": 30, "word": "planes", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 31, "word": "reaches", "verdict": "correct", "problem": "", "fix": null}
+{"n": 32, "word": "classroom", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 33, "word": "thunder", "verdict": "correct", "problem": "", "fix": null}
+{"n": 34, "word": "cuba", "verdict": "correct", "problem": "", "fix": null}
+{"n": 35, "word": "eagle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 36, "word": "juan", "verdict": "wrong-word", "problem": "Everyday meaning is the Spanish given name Juan (from John), not the Chinese scroll word 卷.", "fix": "Use the etymology of Juan as a Spanish given name (form of John), not Mandarin 卷 'scroll'."}
+{"n": 37, "word": "reflected", "verdict": "wrong-step", "problem": "Old French form shown as 'reflect' but text gives reflecter.", "fix": [["fro", "reflecter", "bor", "to bend back, turn back"], ["la", "reflectō", "inh", "to reflect"]]}
+{"n": 38, "word": "resume", "verdict": "correct", "problem": "", "fix": null}
+{"n": 39, "word": "urge", "verdict": "correct", "problem": "", "fix": null}
+{"n": 40, "word": "shaking", "verdict": "correct", "problem": "", "fix": null}
+{"n": 41, "word": "penny", "verdict": "correct", "problem": "", "fix": null}
+{"n": 42, "word": "publishers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 43, "word": "ambulance", "verdict": "correct", "problem": "", "fix": null}
+{"n": 44, "word": "insisted", "verdict": "correct", "problem": "", "fix": null}
+{"n": 45, "word": "dresses", "verdict": "correct", "problem": "", "fix": null}
+{"n": 46, "word": "soda", "verdict": "correct", "problem": "", "fix": null}
+{"n": 47, "word": "cloth", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 48, "word": "hudson", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 49, "word": "socks", "verdict": "wrong-word", "problem": "Shown note is for the cat-name sense; everyday meaning is the plural of sock (garment).", "fix": "Use the etymology of sock (footwear) via the 'Looked up as' sock, not the cat name."}
+{"n": 50, "word": "suited", "verdict": "correct", "problem": "", "fix": null}
+{"n": 51, "word": "thereby", "verdict": "correct", "problem": "", "fix": null}
+{"n": 52, "word": "accordingly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 53, "word": "messed", "verdict": "wrong-word", "problem": "Everyday meaning is 'mess' as disorder/to mess up, but the shown history is mess = food/meal/mass.", "fix": "Use the etymology of mess = 'a thing or group of things in a disagreeable, disorganised, or dirty state'."}
+{"n": 54, "word": "relaxed", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 55, "word": "defended", "verdict": "correct", "problem": "", "fix": null}
+{"n": 56, "word": "facilitate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 57, "word": "generating", "verdict": "incomplete", "problem": "Stops at Latin generō; text continues from genus + -ō.", "fix": [["la", "generō", "bor", "beget, procreate, produce"], ["la", "genus", "inh", "a kind, race, family"]]}
+{"n": 58, "word": "steep", "verdict": "correct", "problem": "", "fix": null}
+{"n": 59, "word": "mistaken", "verdict": "correct", "problem": "", "fix": null}
+{"n": 60, "word": "spa", "verdict": "incomplete", "problem": "Shown jumps to Latin spargō; the text's main origin is the name of the Belgian town Spa, whose own name origin is disputed.", "fix": {"note": "From the name of the Belgian town of Spa, famed for its mineral springs; origin of the town's name uncertain.", "kind": "note"}}
+{"n": 61, "word": "feast", "verdict": "correct", "problem": "", "fix": null}
+{"n": 62, "word": "hollow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 63, "word": "oppose", "verdict": "correct", "problem": "", "fix": null}
+{"n": 64, "word": "unconscious", "verdict": "correct", "problem": "", "fix": null}
+{"n": 65, "word": "berkeley", "verdict": "correct", "problem": "", "fix": null}
+{"n": 66, "word": "lend", "verdict": "correct", "problem": "", "fix": null}
+{"n": 67, "word": "oakland", "verdict": "correct", "problem": "", "fix": null}
+{"n": 68, "word": "ammunition", "verdict": "correct", "problem": "", "fix": null}
+{"n": 69, "word": "monument", "verdict": "correct", "problem": "", "fix": null}
+{"n": 70, "word": "militia", "verdict": "correct", "problem": "", "fix": null}
+{"n": 71, "word": "marshal", "verdict": "uncertain-ok", "problem": "Text says 'either Frankish or Old High German'; app shows only the Frankish branch without marking it uncertain.", "fix": null}
+{"n": 72, "word": "salon", "verdict": "correct", "problem": "", "fix": null}
+{"n": 73, "word": "fulfill", "verdict": "correct", "problem": "", "fix": null}
+{"n": 74, "word": "nonprofit", "verdict": "correct", "problem": "", "fix": null}
+{"n": 75, "word": "relay", "verdict": "correct", "problem": "", "fix": null}
+{"n": 76, "word": "snakes", "verdict": "correct", "problem": "", "fix": null}
+{"n": 77, "word": "cakes", "verdict": "correct", "problem": "", "fix": null}
+{"n": 78, "word": "gasoline", "verdict": "wrong-step", "problem": "Shown Greek elaion chain comes only from a doubtful alternative theory; main text says gas + -ol + -ine.", "fix": {"note": "Formed in English from gas + -ol + -ine.", "kind": "note"}}
+{"n": 79, "word": "mlb", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 80, "word": "sellers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 81, "word": "supplier", "verdict": "correct", "problem": "", "fix": null}
+{"n": 82, "word": "breakthrough", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 83, "word": "imagery", "verdict": "correct", "problem": "", "fix": null}
+{"n": 84, "word": "accounted", "verdict": "correct", "problem": "", "fix": null}
+{"n": 85, "word": "timothy", "verdict": "wrong-word", "problem": "Everyday meaning is the given name Timothy, not the grass.", "fix": "Use the etymology of Timothy as a given name (Greek Timótheos), not the grass."}
+{"n": 86, "word": "forwards", "verdict": "correct", "problem": "", "fix": null}
+{"n": 87, "word": "memo", "verdict": "correct", "problem": "", "fix": null}
+{"n": 88, "word": "pupil", "verdict": "incomplete", "problem": "Stops at Latin pūpillus; text continues variant of pūpulus, from pūpus.", "fix": [["enm", "pupille", "inh"], ["xno", "pupille", "bor", "orphan"], ["la", "pūpillus", "inh", "orphan, minor"], ["la", "pūpulus", "inh", "little boy"], ["la", "pūpus", "inh", "child, boy"]]}
+{"n": 89, "word": "admitting", "verdict": "correct", "problem": "", "fix": null}
+{"n": 90, "word": "crow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 91, "word": "eternity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 92, "word": "trent", "verdict": "uncertain-ok", "problem": "Proto-Celtic step is only Koch's derivation (text also gives a Brythonic theory); app does not mark it uncertain.", "fix": null}
+{"n": 93, "word": "megan", "verdict": "correct", "problem": "", "fix": null}
+{"n": 94, "word": "rhode", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 95, "word": "yr", "verdict": "wrong-word", "problem": "Everyday meaning is the abbreviation of year (or your), not the Anglo-Saxon rune.", "fix": "Use 'Abbreviation of year' (a note), not the runic letter etymology."}
+{"n": 96, "word": "balcony", "verdict": "correct", "problem": "", "fix": null}
+{"n": 97, "word": "euros", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 98, "word": "shouted", "verdict": "correct", "problem": "", "fix": null}
+{"n": 99, "word": "variant", "verdict": "correct", "problem": "", "fix": null}
+{"n": 100, "word": "bravo", "verdict": "correct", "problem": "", "fix": null}

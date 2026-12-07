@@ -1,0 +1,234 @@
+{
+ "_about": "Phase 3 item 8: names and abbreviations decided by hand, each with a reason. names: personal names (no journey, left out of the shares) the automatic rule in scripts/build-data.mjs (personalOnly) misses because the capitalised entry also lists a biblical or royal figure, a river or a slang sense. not: words the rule would wrongly call a name. abbr: abbreviations and initialisms common in everyday writing, shown with their everyday expansion instead of a journey or a list of rare expansions.",
+ "names": {
+  "george": "a given name (judges of the top 1,000: a journey shown for a personal name); the capitalised entry's other meanings are kings and saints",
+  "mary": "a given name (planner's review A4: John and Mary must be treated alike); the lowercase entries are only a slang letter-case form of Mary and an old spelling of the interjection marry, which kept the rule from seeing it",
+  "john":"a given name; lowercase john (toilet) is slang, and the capitalised entry's other meanings are biblical figures",
+  "david": "a given name; the other meanings are the biblical king and saints",
+  "james": "a given name; the other meanings are the apostle, kings and a river named after them",
+  "michael": "a given name; the other meanings are the archangel and saints",
+  "kirby": "a surname (and the vacuum-cleaner brand named after one); kirk + -by is the history of the place name, not of the person",
+  "harrison": "a surname: Harry + -son is how the name was formed, not a journey of the word",
+  "scott": "a given name and surname",
+  "daniel": "a given name; the other meaning is the biblical prophet",
+  "tim": "a given name (short for Timothy)",
+  "charlie": "a given name; slang senses are rarer",
+  "kate": "a given name",
+  "larry": "a given name",
+  "fred": "a given name",
+  "helen": "a given name",
+  "jake": "a given name; the slang adjective is rare",
+  "jeremy": "a given name",
+  "eddie": "a given name",
+  "katie": "a given name",
+  "annie": "a given name",
+  "sophie": "a given name",
+  "bennett": "a surname",
+  "reid": "a surname",
+  "davis": "a surname",
+  "jaclyn": "a given name (a spelling of Jacqueline); its entry lists only the spelling, so the rule does not see it"
+ },
+ "not": {
+  "harbour": "the standard British spelling of harbor (a port); the surname Harbour is rare (development sentence s204)",
+  "puerto": "part of the place name Puerto Rico (Spanish puerto, port), not a personal name",
+  "rico": "part of the place name Puerto Rico (Spanish rico, rich), not a personal name",
+  "un": "the prefix and the United Nations, not a personal name",
+  "du": "a French word in names (du Pont), not a personal name",
+  "vi": "a Roman numeral and the editor, not a personal name",
+  "ip": "an abbreviation (Internet Protocol), not a personal name",
+  "ni": "an abbreviation and the chemical symbol for nickel, not a personal name",
+  "ng": "an abbreviation, not a personal name",
+  "tel": "short for telephone, not a personal name",
+  "corp": "short for corporation, not a personal name",
+  "seo": "an abbreviation (search engine optimisation), not a personal name",
+  "lil": "an informal spelling of little, not a personal name",
+  "ive": "a contraction of I have typed without the apostrophe, not a personal name",
+  "orlando": "first of all the city in Florida (and an English city name), not only a given name"
+ },
+ "abbr": {
+  "tv": {
+   "for": "television",
+   "reason": "the everyday initialism"
+  },
+  "uk": {
+   "for": "the United Kingdom",
+   "reason": "the everyday initialism"
+  },
+  "usa": {
+   "for": "the United States of America",
+   "reason": "the everyday initialism"
+  },
+  "omg": {
+   "for": "oh my god",
+   "reason": "texting; the dictionary lists rare organisations first"
+  },
+  "brb": {
+   "for": "be right back",
+   "reason": "texting; the dictionary lists rare expansions as well"
+  },
+  "btw": {
+   "for": "by the way",
+   "reason": "texting"
+  },
+  "tbh": {
+   "for": "to be honest",
+   "reason": "texting"
+  },
+  "lmao": {
+   "for": "laughing my ass off",
+   "reason": "texting"
+  },
+  "wtf": {
+   "for": "what the fuck",
+   "reason": "texting"
+  },
+  "po": {
+   "for": "post office, purchase order or probation officer",
+   "reason": "in everyday writing po is an initialism; the chamber-pot sense is rare (review finding: po had a wrong journey)"
+  },
+  "pm": {
+   "for": "post meridiem (afternoon) or prime minister",
+   "reason": "the two everyday uses"
+  },
+  "mrs": {
+   "for": "missus (from mistress)",
+   "reason": "the title"
+  },
+  "eu": {
+   "for": "the European Union",
+   "reason": "the everyday initialism"
+  },
+  "bbc": {
+   "for": "the British Broadcasting Corporation",
+   "reason": "the everyday initialism"
+  },
+  "nfl": {
+   "for": "the National Football League",
+   "reason": "the everyday initialism"
+  },
+  "nba": {
+   "for": "the National Basketball Association",
+   "reason": "the everyday initialism"
+  },
+  "ceo": {
+   "for": "chief executive officer",
+   "reason": "the everyday initialism"
+  },
+  "cia": {
+   "for": "the Central Intelligence Agency",
+   "reason": "the everyday initialism"
+  },
+  "nasa": {
+   "for": "the National Aeronautics and Space Administration",
+   "reason": "the everyday acronym"
+  },
+  "nato": {
+   "for": "the North Atlantic Treaty Organization",
+   "reason": "the everyday acronym"
+  },
+  "ny": {
+   "for": "New York",
+   "reason": "the everyday abbreviation"
+  },
+  "cd": {
+   "for": "compact disc",
+   "reason": "the everyday initialism"
+  },
+  "dvd": {
+   "for": "digital versatile disc",
+   "reason": "the everyday initialism"
+  },
+  "hd": {
+   "for": "high definition",
+   "reason": "the everyday initialism"
+  },
+  "hr": {
+   "for": "human resources, or hour",
+   "reason": "the two everyday uses"
+  },
+  "hiv": {
+   "for": "human immunodeficiency virus",
+   "reason": "the everyday initialism"
+  },
+  "lgbt": {
+   "for": "lesbian, gay, bisexual and transgender",
+   "reason": "the everyday initialism"
+  },
+  "usb": {
+   "for": "Universal Serial Bus",
+   "reason": "the everyday initialism"
+  },
+  "gdp": {
+   "for": "gross domestic product",
+   "reason": "the everyday initialism"
+  },
+  "nhs": {
+   "for": "the National Health Service",
+   "reason": "the everyday initialism"
+  },
+  "usd": {
+   "for": "United States dollars",
+   "reason": "the everyday abbreviation"
+  },
+  "mp": {
+   "for": "Member of Parliament",
+   "reason": "the everyday initialism"
+  },
+  "cnn": {
+   "for": "Cable News Network",
+   "reason": "the everyday initialism"
+  },
+  "fbi": {
+   "for": "the Federal Bureau of Investigation",
+   "reason": "the everyday initialism"
+  },
+  "ft": {
+   "for": "featuring, or foot/feet",
+   "reason": "the two everyday uses"
+  },
+  "jr": {
+   "for": "junior",
+   "reason": "the everyday abbreviation"
+  },
+  "ltd": {
+   "for": "limited (company)",
+   "reason": "the everyday abbreviation"
+  },
+  "bc": {
+   "for": "before Christ",
+   "reason": "the everyday abbreviation"
+  },
+  "inc": {
+   "for": "incorporated",
+   "reason": "the everyday abbreviation"
+  },
+  "ca": {
+   "for": "circa, or California",
+   "reason": "the everyday abbreviations"
+  },
+  "abc": {
+   "for": "the alphabet (a, b, c), or the American Broadcasting Company",
+   "reason": "the everyday uses"
+  },
+  "gm": {
+   "for": "good morning, or general manager",
+   "reason": "the everyday uses"
+  },
+  "mph": {
+   "for": "miles per hour",
+   "reason": "the everyday abbreviation"
+  },
+  "thx": {
+   "for": "thanks",
+   "reason": "texting (round 2, s123: a note without a family read as unknown origin)"
+  },
+  "idk": {
+   "for": "I don't know",
+   "reason": "texting (round 2, s125)"
+  },
+  "ur": {
+   "for": "your / you are",
+   "reason": "texting (round 2, s132: the entry says abbreviation of your; the app said no etymology recorded)"
+  }
+ }
+}

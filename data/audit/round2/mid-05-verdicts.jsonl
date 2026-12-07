@@ -1,0 +1,200 @@
+{"n": 801, "word": "steady", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 802, "word": "symbol", "verdict": "correct", "problem": "", "fix": null}
+{"n": 803, "word": "terminal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 804, "word": "toilet", "verdict": "correct", "problem": "", "fix": null}
+{"n": 805, "word": "treaty", "verdict": "correct", "problem": "", "fix": null}
+{"n": 806, "word": "triple", "verdict": "correct", "problem": "", "fix": null}
+{"n": 807, "word": "unlikely", "verdict": "correct", "problem": "", "fix": null}
+{"n": 808, "word": "vietnam", "verdict": "correct", "problem": "", "fix": null}
+{"n": 809, "word": "affair", "verdict": "correct", "problem": "", "fix": null}
+{"n": 810, "word": "agenda", "verdict": "correct", "problem": "", "fix": null}
+{"n": 811, "word": "bat", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 812, "word": "bow", "verdict": "incomplete", "problem": "Skips Proto-West Germanic *bogō between Old English and Proto-Germanic.", "fix": [["enm", "bowe", "inh"], ["ang", "boga", "inh"], ["gmw-pro", "*bogō", "inh"], ["gem-pro", "*bugô", "inh"]]}
+{"n": 813, "word": "calendar", "verdict": "correct", "problem": "", "fix": null}
+{"n": 814, "word": "cape", "verdict": "correct", "problem": "", "fix": null}
+{"n": 815, "word": "collective", "verdict": "correct", "problem": "", "fix": null}
+{"n": 816, "word": "cooperation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 817, "word": "craft", "verdict": "correct", "problem": "", "fix": null}
+{"n": 818, "word": "darkness", "verdict": "correct", "problem": "", "fix": null}
+{"n": 819, "word": "devil", "verdict": "correct", "problem": "", "fix": null}
+{"n": 820, "word": "edit", "verdict": "wrong-step", "problem": "Text says back-formation from editor (only influenced by French éditer), not borrowed from French.", "fix": {"note": "Back-formation from editor, influenced by French éditer and Latin editus.", "kind": "note"}}
+{"n": 821, "word": "enable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 822, "word": "equity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 823, "word": "fortune", "verdict": "correct", "problem": "", "fix": null}
+{"n": 824, "word": "goodbye", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 825, "word": "graham", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 826, "word": "hardware", "verdict": "correct", "problem": "", "fix": null}
+{"n": 827, "word": "hillary", "verdict": "correct", "problem": "", "fix": null}
+{"n": 828, "word": "intellectual", "verdict": "correct", "problem": "", "fix": null}
+{"n": 829, "word": "invite", "verdict": "correct", "problem": "", "fix": null}
+{"n": 830, "word": "involvement", "verdict": "correct", "problem": "", "fix": null}
+{"n": 831, "word": "kentucky", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 832, "word": "madrid", "verdict": "incomplete", "problem": "Text gives a clear one-step source but a NOTE is shown instead of a chain.", "fix": [["es", "Madrid", "bor"]]}
+{"n": 833, "word": "mi", "verdict": "incomplete", "problem": "Skips Glover's solmization and Italian mi between Middle English mi and Latin mīra.", "fix": [["enm", "mi", "inh"], ["it", "mi", "bor"], ["la", "mīra", "bor"]]}
+{"n": 834, "word": "oregon", "verdict": "wrong-step", "problem": "Origin is obscure with several proposals; note presents one proposal (clipping of Ouariconsint) as fact.", "fix": {"note": "Of obscure origin; earlier Ouragon (1765); several etymologies proposed.", "kind": "unknown"}}
+{"n": 835, "word": "partly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 836, "word": "petition", "verdict": "correct", "problem": "", "fix": null}
+{"n": 837, "word": "phrase", "verdict": "correct", "problem": "", "fix": null}
+{"n": 838, "word": "physically", "verdict": "correct", "problem": "", "fix": null}
+{"n": 839, "word": "racial", "verdict": "correct", "problem": "", "fix": null}
+{"n": 840, "word": "regime", "verdict": "correct", "problem": "", "fix": null}
+{"n": 841, "word": "sauce", "verdict": "correct", "problem": "", "fix": null}
+{"n": 842, "word": "seal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 843, "word": "shield", "verdict": "correct", "problem": "", "fix": null}
+{"n": 844, "word": "similarly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 845, "word": "slide", "verdict": "correct", "problem": "", "fix": null}
+{"n": 846, "word": "stem", "verdict": "correct", "problem": "", "fix": null}
+{"n": 847, "word": "summit", "verdict": "incomplete", "problem": "Text continues Old French som from Latin summum, summus.", "fix": [["enm", "somet", "inh"], ["xno", "sumet", "bor"], ["fro", "somet", "inh"], ["fro", "som", "inh"], ["la", "summum", "inh"], ["la", "summus", "inh"], ["ine-pro", "*upér", "inh~"]]}
+{"n": 848, "word": "talented", "verdict": "correct", "problem": "", "fix": null}
+{"n": 849, "word": "throat", "verdict": "correct", "problem": "", "fix": null}
+{"n": 850, "word": "tiger", "verdict": "wrong-step", "problem": "Old English tigras and Anglo-Norman tigre are parallel sources, not a sequence; Iranian step omitted.", "fix": [["enm", "tygre", "inh"], ["xno", "tigre", "bor"], ["la", "tigris", "inh"], ["grc", "τίγρις", "bor"], ["Iranian", "tigri", "bor"], ["ine-pro", "*(s)teyg-", "inh~"]]}
+{"n": 851, "word": "toy", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 852, "word": "wisdom", "verdict": "correct", "problem": "", "fix": null}
+{"n": 853, "word": "alien", "verdict": "correct", "problem": "", "fix": null}
+{"n": 854, "word": "awkward", "verdict": "correct", "problem": "", "fix": null}
+{"n": 855, "word": "beast", "verdict": "correct", "problem": "", "fix": null}
+{"n": 856, "word": "beef", "verdict": "correct", "problem": "", "fix": null}
+{"n": 857, "word": "candy", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 858, "word": "carrier", "verdict": "correct", "problem": "", "fix": null}
+{"n": 859, "word": "celebration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 860, "word": "celebrity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 861, "word": "certificate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 862, "word": "clay", "verdict": "correct", "problem": "", "fix": null}
+{"n": 863, "word": "default", "verdict": "incomplete", "problem": "Text says ultimately from Latin de- + fallo; chain stops at Old French.", "fix": [["enm", "defaute", "inh"], ["fro", "defaute", "bor"], ["la", "fallo", "bor~"]]}
+{"n": 864, "word": "delhi", "verdict": "wrong-step", "problem": "Text: corrupted from Hindustani dihlī, from Classical Persian dihlī; Hindustani step missing and Persian shown as direct source.", "fix": [["Hindustani", "دہلی", "bor"], ["fa", "دهلی", "bor?"]]}
+{"n": 865, "word": "dialogue", "verdict": "correct", "problem": "", "fix": null}
+{"n": 866, "word": "distinct", "verdict": "correct", "problem": "", "fix": null}
+{"n": 867, "word": "drag", "verdict": "correct", "problem": "", "fix": null}
+{"n": 868, "word": "eligible", "verdict": "correct", "problem": "", "fix": null}
+{"n": 869, "word": "estimate", "verdict": "incomplete", "problem": "Text continues: borrowed from Latin aestimātus, from aestimō.", "fix": [["enm", "estimat", "inh"], ["la", "aestimātus", "bor"], ["la", "aestimō", "inh"]]}
+{"n": 870, "word": "execution", "verdict": "correct", "problem": "", "fix": null}
+{"n": 871, "word": "fifty", "verdict": "correct", "problem": "", "fix": null}
+{"n": 872, "word": "fool", "verdict": "correct", "problem": "", "fix": null}
+{"n": 873, "word": "framework", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 874, "word": "franchise", "verdict": "correct", "problem": "", "fix": null}
+{"n": 875, "word": "furniture", "verdict": "correct", "problem": "", "fix": null}
+{"n": 876, "word": "intelligent", "verdict": "correct", "problem": "", "fix": null}
+{"n": 877, "word": "interaction", "verdict": "incomplete", "problem": "Text gives a clear one-step source but a NOTE is shown instead of a chain.", "fix": [["la-med", "interāctiō", "bor"]]}
+{"n": 878, "word": "jet", "verdict": "correct", "problem": "", "fix": null}
+{"n": 879, "word": "lifestyle", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 880, "word": "lisa", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 881, "word": "loop", "verdict": "correct", "problem": "", "fix": null}
+{"n": 882, "word": "mall", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 883, "word": "mp", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 884, "word": "overseas", "verdict": "correct", "problem": "", "fix": null}
+{"n": 885, "word": "philippines", "verdict": "correct", "problem": "", "fix": null}
+{"n": 886, "word": "polish", "verdict": "incomplete", "problem": "Skips Old French poliss-/polir between Middle English and Latin polīre.", "fix": [["enm", "polishen", "inh"], ["fro", "polir", "bor"], ["la", "polīre", "inh"], ["ine-pro", "*pelh₂-", "inh"]]}
+{"n": 887, "word": "recover", "verdict": "correct", "problem": "", "fix": null}
+{"n": 888, "word": "relax", "verdict": "correct", "problem": "", "fix": null}
+{"n": 889, "word": "reliable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 890, "word": "rely", "verdict": "correct", "problem": "", "fix": null}
+{"n": 891, "word": "remarkable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 892, "word": "sacrifice", "verdict": "correct", "problem": "", "fix": null}
+{"n": 893, "word": "se", "verdict": "incomplete", "problem": "Text gives a clear one-step source (Mandarin 瑟) but a NOTE is shown instead of a chain.", "fix": [["cmn", "瑟", "bor"]]}
+{"n": 894, "word": "sole", "verdict": "correct", "problem": "", "fix": null}
+{"n": 895, "word": "succeed", "verdict": "correct", "problem": "", "fix": null}
+{"n": 896, "word": "tale", "verdict": "correct", "problem": "", "fix": null}
+{"n": 897, "word": "ton", "verdict": "wrong-step", "problem": "Text says variant of tun (cask), only influenced by Old French tonne; not borrowed from it.", "fix": {"note": "Variant of tun (cask), influenced by Old French tonne.", "kind": "note"}}
+{"n": 898, "word": "worship", "verdict": "correct", "problem": "", "fix": null}
+{"n": 899, "word": "worthy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 900, "word": "alarm", "verdict": "correct", "problem": "", "fix": null}
+{"n": 901, "word": "bass", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 902, "word": "bloody", "verdict": "correct", "problem": "", "fix": null}
+{"n": 903, "word": "butt", "verdict": "correct", "problem": "", "fix": null}
+{"n": 904, "word": "cnn", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 905, "word": "collaboration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 906, "word": "con", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 907, "word": "consideration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 908, "word": "crucial", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 909, "word": "dependent", "verdict": "correct", "problem": "", "fix": null}
+{"n": 910, "word": "dual", "verdict": "correct", "problem": "", "fix": null}
+{"n": 911, "word": "edinburgh", "verdict": "incomplete", "problem": "Compound of Old Welsh Eidyn + Old English burg; burg is left out.", "fix": [["enm", "Edynburgh", "inh"], ["owl", "Eidyn", "bor?"], ["ang", "burg", "inh"]]}
+{"n": 912, "word": "experimental", "verdict": "correct", "problem": "", "fix": null}
+{"n": 913, "word": "filter", "verdict": "correct", "problem": "", "fix": null}
+{"n": 914, "word": "galaxy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 915, "word": "globe", "verdict": "correct", "problem": "", "fix": null}
+{"n": 916, "word": "greece", "verdict": "correct", "problem": "", "fix": null}
+{"n": 917, "word": "gulf", "verdict": "incomplete", "problem": "Skips Italian golfo between Old French golf and Late Latin colfos.", "fix": [["enm", "gulf", "inh"], ["fro", "golf", "bor"], ["it", "golfo", "bor"], ["la-lat", "colfos", "bor"], ["grc", "κόλπος", "bor"], ["ine-pro", "*kʷelp-", "inh?"]]}
+{"n": 918, "word": "intent", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 919, "word": "involve", "verdict": "incomplete", "problem": "Text gives Latin involvere/involvō (from in- + volvō, ultimately PIE *welH-) as the etymon; chain stops at Old French.", "fix": [["enm", "involven", "inh"], ["fro", "involver", "bor"], ["la", "involvō", "inh"], ["la", "volvō", "inh"], ["ine-pro", "*welH-", "inh~"]]}
+{"n": 920, "word": "judgment", "verdict": "correct", "problem": "", "fix": null}
+{"n": 921, "word": "kennedy", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 922, "word": "knight", "verdict": "correct", "problem": "", "fix": null}
+{"n": 923, "word": "larry", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 924, "word": "lmao", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 925, "word": "logo", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 926, "word": "malaysia", "verdict": "correct", "problem": "", "fix": null}
+{"n": 927, "word": "mature", "verdict": "correct", "problem": "", "fix": null}
+{"n": 928, "word": "moore", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 929, "word": "nazi", "verdict": "correct", "problem": "", "fix": null}
+{"n": 930, "word": "netherlands", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 931, "word": "peaceful", "verdict": "correct", "problem": "", "fix": null}
+{"n": 932, "word": "philip", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 933, "word": "photographer", "verdict": "wrong-step", "problem": "Text: photograph + -er; Greek φωτός is only the root of photograph. English photograph step missing and Greek shown as direct source.", "fix": [["en", "photograph", "inh"], ["grc", "φωτός", "bor"]]}
+{"n": 934, "word": "pin", "verdict": "correct", "problem": "", "fix": null}
+{"n": 935, "word": "prevention", "verdict": "correct", "problem": "", "fix": null}
+{"n": 936, "word": "publicly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 937, "word": "pump", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 938, "word": "revenge", "verdict": "correct", "problem": "", "fix": null}
+{"n": 939, "word": "satisfied", "verdict": "correct", "problem": "", "fix": null}
+{"n": 940, "word": "slip", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 941, "word": "spare", "verdict": "correct", "problem": "", "fix": null}
+{"n": 942, "word": "specialist", "verdict": "correct", "problem": "", "fix": null}
+{"n": 943, "word": "stranger", "verdict": "correct", "problem": "", "fix": null}
+{"n": 944, "word": "submit", "verdict": "correct", "problem": "", "fix": null}
+{"n": 945, "word": "tap", "verdict": "correct", "problem": "", "fix": null}
+{"n": 946, "word": "thompson", "verdict": "correct", "problem": "", "fix": null}
+{"n": 947, "word": "tourism", "verdict": "correct", "problem": "", "fix": null}
+{"n": 948, "word": "turkish", "verdict": "correct", "problem": "", "fix": null}
+{"n": 949, "word": "volunteer", "verdict": "correct", "problem": "", "fix": null}
+{"n": 950, "word": "acceptable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 951, "word": "auction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 952, "word": "challenging", "verdict": "correct", "problem": "", "fix": null}
+{"n": 953, "word": "chaos", "verdict": "incomplete", "problem": "Text gives a clear learned borrowing from Ancient Greek χάος but a NOTE is shown.", "fix": [["grc", "χάος", "bor"]]}
+{"n": 954, "word": "cleveland", "verdict": "correct", "problem": "", "fix": null}
+{"n": 955, "word": "cm", "verdict": "wrong-word", "problem": "Shown history is for the sense commercial (from Japanese CM); the common meaning of cm is centimetre.", "fix": "Use the etymology for cm = centimetre (abbreviation), not the commercial sense."}
+{"n": 956, "word": "concentration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 957, "word": "copper", "verdict": "correct", "problem": "", "fix": null}
+{"n": 958, "word": "corps", "verdict": "correct", "problem": "", "fix": null}
+{"n": 959, "word": "dawn", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 960, "word": "dispute", "verdict": "correct", "problem": "", "fix": null}
+{"n": 961, "word": "earnings", "verdict": "correct", "problem": "", "fix": null}
+{"n": 962, "word": "frequent", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 963, "word": "hilarious", "verdict": "incomplete", "problem": "Text continues Latin hilaris from Ancient Greek ἱλαρός.", "fix": [["la", "hilaris", "bor"], ["grc", "ἱλαρός", "bor"]]}
+{"n": 964, "word": "huh", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 965, "word": "isis", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 966, "word": "margin", "verdict": "correct", "problem": "", "fix": null}
+{"n": 967, "word": "mars", "verdict": "correct", "problem": "", "fix": null}
+{"n": 968, "word": "maryland", "verdict": "wrong-word", "problem": "Mary is shown with the history of the verb marry (Latin marito); text only says Mary + -land, named for Henrietta Maria.", "fix": "Show formed from Mary + -land (the name Mary), not marry."}
+{"n": 969, "word": "mechanism", "verdict": "correct", "problem": "", "fix": null}
+{"n": 970, "word": "moderate", "verdict": "incomplete", "problem": "Text continues: borrowed from Latin moderātus, from moderor, from modus.", "fix": [["enm", "moderat", "inh"], ["la", "moderātus", "bor"], ["la", "moderor", "inh"]]}
+{"n": 971, "word": "murray", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 972, "word": "oklahoma", "verdict": "correct", "problem": "", "fix": null}
+{"n": 973, "word": "opera", "verdict": "correct", "problem": "", "fix": null}
+{"n": 974, "word": "overcome", "verdict": "correct", "problem": "", "fix": null}
+{"n": 975, "word": "parallel", "verdict": "incomplete", "problem": "Text continues Middle French parallèle from its etymon Latin parallēlus.", "fix": [["frm", "parallèle", "bor"], ["la", "parallēlus", "bor"]]}
+{"n": 976, "word": "passage", "verdict": "correct", "problem": "", "fix": null}
+{"n": 977, "word": "pit", "verdict": "correct", "problem": "", "fix": null}
+{"n": 978, "word": "psychological", "verdict": "correct", "problem": "", "fix": null}
+{"n": 979, "word": "quest", "verdict": "incomplete", "problem": "Text also gives source Latin quaesta, from quaerō.", "fix": [["enm", "quest", "inh"], ["xno", "queste", "bor"], ["la", "quaesta", "bor"], ["la", "quaerō", "inh"]]}
+{"n": 980, "word": "radiation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 981, "word": "stroke", "verdict": "correct", "problem": "", "fix": null}
+{"n": 982, "word": "stunning", "verdict": "correct", "problem": "", "fix": null}
+{"n": 983, "word": "tokyo", "verdict": "incomplete", "problem": "Text: borrowed from Japanese 東京, from Middle Chinese 東 + 京; Japanese step missing.", "fix": [["ja", "東京", "bor"], ["ltc", "東", "bor"]]}
+{"n": 984, "word": "tune", "verdict": "correct", "problem": "", "fix": null}
+{"n": 985, "word": "utility", "verdict": "correct", "problem": "", "fix": null}
+{"n": 986, "word": "vessel", "verdict": "correct", "problem": "", "fix": null}
+{"n": 987, "word": "weed", "verdict": "correct", "problem": "", "fix": null}
+{"n": 988, "word": "acquisition", "verdict": "correct", "problem": "", "fix": null}
+{"n": 989, "word": "alabama", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 990, "word": "alice", "verdict": "correct", "problem": "", "fix": null}
+{"n": 991, "word": "anime", "verdict": "correct", "problem": "", "fix": null}
+{"n": 992, "word": "announce", "verdict": "correct", "problem": "", "fix": null}
+{"n": 993, "word": "autumn", "verdict": "correct", "problem": "", "fix": null}
+{"n": 994, "word": "backed", "verdict": "correct", "problem": "", "fix": null}
+{"n": 995, "word": "barry", "verdict": "wrong-step", "problem": "Text says From French barré; shown Irish Bairre is not in the text.", "fix": [["fr", "barré", "bor"]]}
+{"n": 996, "word": "bold", "verdict": "correct", "problem": "", "fix": null}
+{"n": 997, "word": "breathe", "verdict": "correct", "problem": "", "fix": null}
+{"n": 998, "word": "cameron", "verdict": "correct", "problem": "", "fix": null}
+{"n": 999, "word": "clip", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1000, "word": "conspiracy", "verdict": "correct", "problem": "", "fix": null}

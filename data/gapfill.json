@@ -1,0 +1,46 @@
+{
+ "_about": "Steps filled into \"ultimately\" jumps from the earlier language's own Wiktionary entry (MediaWiki API, scripts/gapfill.mjs). CC BY-SA 4.0, Wiktionary contributors.",
+ "bid": {
+  "after": "enm",
+  "insert": [
+   [
+    "ang",
+    "bēodan",
+    "inh"
+   ],
+   [
+    "gmw-pro",
+    "*beudan",
+    "inh"
+   ]
+  ],
+  "source": "en.wiktionary.org: beden (Middle English section)"
+ },
+ "malcolm": {
+  "after": "gd",
+  "insert": [
+   [
+    "sga",
+    "máel",
+    "inh"
+   ]
+  ],
+  "source": "en.wiktionary.org: maol (Scottish Gaelic section)"
+ },
+ "sixty": {
+  "after": "enm",
+  "insert": [
+   [
+    "ang",
+    "sixtiġ",
+    "inh"
+   ],
+   [
+    "gmw-pro",
+    "*sehs tigiwi",
+    "inh"
+   ]
+  ],
+  "source": "en.wiktionary.org: sixty (Middle English section)"
+ }
+}

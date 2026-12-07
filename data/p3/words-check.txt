@@ -1,0 +1,28 @@
+never       [ok] enm:nevere < ang:nǣfre "never"
+down        [ok] enm:doun < ang:dūne < ang:adūne < ang:ofdūne < ang:dūn
+de          [ok] fr:de(bor) "of"
+hey         [ok] enm:hey < ang:*hē
+complete    [ok] enm:compleet "full, complete" < fro:complet(bor)? < la:completus? < la:compleō? "to fill up, to complete" < la:pleō? "to fill, to fulfill" < ine-
+popular     [ok] enm:populer < fro:populaire(bor)? < la:populāris(bor)?
+access      [ok] enm:accesse < frm:acces(bor)? "attack, onslaught" < la:accessus? < la:accēdō? "approach; accede" < la:cēdō? "move, yield"
+involved    [ok] enm:involven < fro:involver(bor)? < la:involvō? "to roll to or upon something; to envelop" < la:volvō? "to roll; to tumble" < ine-pro:*welH-~? "t
+group       [ok] fr:groupe(bor) "cluster" < it:gruppo(bor)
+groups      [ok] fr:groupe(bor) "cluster" < it:gruppo(bor)
+perfect     [ok] enm:perfit < fro:parfit(bor) < la:perfectus < la:perficere "to finish" < la:facere "to do, to make"
+rock        [ok] enm:rocke "rock formation" < ang:*rocc "rock"
+control     [ok] enm:controllen < fro:contrerole(bor) < la-med:contrārotulus(bor) "a counter-roll or register used to verify accounts" < la-med:rotulus < la:rotul
+role        [ok] fr:rôle(bor) < frm:rolle < fro:role < la-med:rotulus(bor)
+research    [ok] fr:rechercher(bor) "to examine closely" < fro:recerchier "to seek, to look for"
+score       [ok] enm:score < ang:scoru "notch; tally; score" < non:skor(bor) < gem-pro:*skurō "incision; tear; rift"
+letter      [ok] enm:letter < fro:letre(bor) < la:littera "letter of the alphabet"; in plural"
+risk        [ok] frm:risque(bor) < roa-oit:risco(bor) "risk" < la-vul:*resecum?
+please      [ok] en:if you please(root) "short for “if you please”" < enm:plesen < fro:plaise(bor) < la:placeō "to please" < ine-pro:*pleHk- "pleasingness"
+check       [ok] enm:chekken < fro:eschequier(bor)
+march       [ok] enm:marchen < frm:marcher(bor) "to march" < fro:marchier "to stride" < frk:*markōn(bor) "to mark" < gem-pro:*markōną "to mark"
+co          [note] Short for company.
+perhaps     [ok] enm:perhappes < en:hap(root) "per- + hap + -s" < enm:hap
+washington  [ok] ang:Hwæssingatūn? "a settlement of the household of *Hwæssa" < ang:tūn? "homestead, settlement"
+across      [ok] enm:acros < enm:a-croiz < xno:croiz(bor)
+above       [ok] enm:above < ang:ābufan < ang:bufan
+buck        [ok] enm:bukke
+tour        [ok] fro:tour(bor)

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Babel Atlas — where your words come from</title>
+    <meta name="description" content="Type a sentence and watch each word travel back through time across the globe, along its history as recorded in Wiktionary. Places and dates are approximate; some paths are uncertain." />
+    <meta name="theme-color" content="#05060A" />
+    <meta property="og:title" content="Babel Atlas" />
+    <meta property="og:description" content="Type a sentence. Watch every word travel back through time, as its history is recorded in Wiktionary." />
+    <meta property="og:image" content="og.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <!-- Phase 2 item 16: a browser too old for the app gets a plain message, not a blank page. This classic
+         script runs before anything else and uses nothing newer than 2015; the app's own code loads after. -->
+    <style>
+      .unsupported { display: none; }
+      html.is-unsupported .unsupported { display: block; position: fixed; inset: 0; z-index: 99; background: #05060a; color: #e8e2d4; font: 17px/1.6 Georgia, 'Times New Roman', serif; padding: 12vh 8vw; }
+      html.is-unsupported .unsupported h1 { font-weight: normal; font-size: 32px; margin: 0 0 16px; }
+      html.is-unsupported .unsupported p { max-width: 34em; margin: 0 0 12px; color: #c9c2b2; }
+      html.is-unsupported #app, html.is-unsupported #gl, html.is-unsupported .topbar { display: none !important; }
+    </style>
+    <script>
+      (function () {
+        var ok = false;
+        try {
+          ok = 'noModule' in HTMLScriptElement.prototype && typeof Promise === 'function' && typeof fetch === 'function' &&
+            typeof DecompressionStream === 'function' && typeof TextDecoder === 'function' && typeof Map === 'function' &&
+            !!(window.CSS && CSS.supports && CSS.supports('display', 'grid'));
+          if (ok) new Function('a', 'return a?.b ?? 1');
+        } catch (e) {
+          ok = false;
+        }
+        window.__babelOk = ok;
+        if (!ok) document.documentElement.className += ' is-unsupported';
+      })();
+    </script>
+  </head>
+  <body>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="mark" href="./" aria-label="Babel Atlas, start over"><span class="mark__glyph" aria-hidden="true"></span>Babel Atlas</a>
+      <nav class="topbar__nav">
+        <button type="button" class="btn btn--ghost btn--small topbar__new" id="new-btn">New sentence</button>
+        <button type="button" class="link-btn" id="about-btn" aria-haspopup="dialog">About &amp; sources</button>
+      </nav>
+    </header>
+
+    <main id="app">
+      <section class="intro" id="intro" aria-labelledby="title">
+        <p class="eyebrow" data-reveal>An atlas of the English language</p>
+        <h1 class="title" id="title" data-reveal>Every word<br /><em>has travelled.</em></h1>
+        <p class="lede" data-reveal>Type a sentence. Watch each word journey back through time, as its history is recorded in Wiktionary.</p>
+      </section>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <label for="sentence" class="visually-hidden">Your sentence</label>
+        <input id="sentence" name="sentence" type="text" maxlength="140" spellcheck="false" enterkeyhint="go" />
+        <span class="composer__count" id="count" aria-live="polite"></span>
+        <button type="submit" class="btn btn--primary" id="trace-btn">Trace<span aria-hidden="true"> →</span></button>
+        <p class="composer__hint" id="hint" aria-live="polite"></p>
+      </form>
+
+      <div class="sentence-line" id="sentence-line" aria-live="polite"></div>
+      <div class="labels" id="labels" aria-hidden="true"></div>
+
+      <div class="timeline" id="timeline" hidden>
+        <div class="timeline__year" aria-live="off"><span id="year-num">today</span><span id="year-era"></span></div>
+        <div class="timeline__track" id="track" role="slider" tabindex="0" aria-label="Timeline" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="timeline__ticks" id="ticks"></div>
+          <div class="timeline__fill" id="track-fill"></div>
+          <div class="timeline__knob" id="track-knob"></div>
+        </div>
+        <div class="timeline__actions">
+          <button type="button" class="btn btn--ghost" id="pause-btn" aria-label="Pause">Pause</button>
+          <button type="button" class="btn btn--ghost" id="skip-btn">Skip to atlas</button>
+        </div>
+      </div>
+
+      <section class="atlas" id="atlas" hidden aria-labelledby="atlas-title" tabindex="-1">
+        <h2 class="visually-hidden" id="atlas-title">Your sentence as an atlas</h2>
+        <p class="atlas__sentence" id="atlas-sentence"></p>
+        <p class="atlas__stats" id="atlas-stats"></p>
+        <p class="atlas__entry" id="atlas-entry"></p>
+        <ul class="atlas__legend" id="atlas-legend"></ul>
+        <p class="atlas__hint" id="drag-hint" hidden>Drag to turn the globe</p>
+        <p class="atlas__noglobe" id="no-globe" hidden>The globe needs 3D graphics, which this browser is not providing.</p>
+        <div class="atlas__actions">
+          <button type="button" class="btn btn--primary" id="save-btn">Save image</button>
+          <span class="atlas__shape" id="save-shape" role="group" aria-label="Image shape"><button type="button" data-shape="tall" aria-pressed="true">Portrait</button><button type="button" data-shape="wide" aria-pressed="false">Landscape</button></span>
+          <button type="button" class="btn btn--ghost" id="copy-btn">Copy link</button>
+          <button type="button" class="btn btn--ghost" id="share-btn" hidden>Share</button>
+          <button type="button" class="btn btn--ghost" id="again-btn">Try another</button>
+          <button type="button" class="btn btn--ghost" id="replay-btn">Replay</button>
+        </div>
+        <p class="atlas__credit">Etymology from <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a> contributors (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>), shortened and adapted. Places and dates approximate; some paths are uncertain.</p>
+      </section>
+
+      <aside class="wordcard" id="wordcard" hidden aria-labelledby="wc-word" role="dialog" aria-modal="false">
+        <button type="button" class="wordcard__close" id="wc-close" aria-label="Close word card">×</button>
+        <p class="eyebrow" id="wc-family"></p>
+        <h3 class="wordcard__word" id="wc-word"></h3>
+        <ol class="wordcard__chain" id="wc-chain"></ol>
+        <p class="wordcard__note" id="wc-note"></p>
+        <a class="wordcard__link" id="wc-link" target="_blank" rel="noopener">Read the full etymology on Wiktionary ↗</a>
+      </aside>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <dialog class="about" id="about" aria-labelledby="about-title">
+      <form method="dialog"><button class="wordcard__close" aria-label="Close">×</button></form>
+      <h2 id="about-title">About Babel Atlas</h2>
+      <p>Each word you type is traced back through the languages it passed through, <strong>as recorded in Wiktionary</strong> by its volunteer editors. Arrows go from today back to the oldest form the entry gives. Places and dates are approximate, and some paths are uncertain: etymology is a field of evidence and argument, and Wiktionary entries change.</p>
+      <h3>How to read it</h3>
+      <ul>
+        <li><strong>Solid line</strong> — inherited: the word was passed down within a language family (Old English → English).</li>
+        <li><strong>Dashed line</strong> — borrowed: the word was taken from another language (Old French → Middle English).</li>
+        <li><strong>Faint dashes</strong> — uncertain ("perhaps", "possibly") or "modelled on": a loan translation that copies a foreign word's parts (whisky is Gaelic "water of life", modelled on Latin <em>aqua vitae</em>); the colour of a word never comes from a model.</li>
+        <li><strong>Dotted line</strong> — "ultimately": the entry skips stages in between, so the step is drawn as a gap, not a confident line.</li>
+        <li><strong>*word</strong> — reconstructed: no written record exists; linguists have rebuilt the form by comparing descendant languages.</li>
+        <li>Some words show a sentence instead of a journey: the origin as Wiktionary states it ("Clipping of photograph").</li>
+        <li>Words whose origin is unknown or not in our data stay put in England.</li>
+      </ul>
+      <h3>Places and dates are approximate</h3>
+      <p>A language has no single point on a map or a single year. Each is drawn at one representative historical centre. A step shows a specific year only when the sources give one for that word (Czech <em>robot</em>, 1920); otherwise it shows the period the language was spoken in ("Old French, 9th–14th c."), and the clock counts in centuries. Places of reconstructed proto-languages are scholarly hypotheses, not facts.</p>
+      <h3>How it was checked</h3>
+      <p>The journeys are built by a program from the Wiktionary entries' etymology text, then corrected by rule and by hand where it had gone wrong. A step is shown only when the word's own entry text states it; where the text stops, the journey stops, even if the word is older. What was measured, in December 2026, by AI assistants (Claude Sonnet) reading the dictionary entries:</p>
+      <ul>
+        <li><strong>The 1,000 most common English words</strong>, each shown alone, were judged by two assistants separately against the word's full entry (journey, meaning, colour): 956 of 1,000 were right by both. Most of the other 44 claimed a step the entry does not state, or stopped early.</li>
+        <li><strong>100 fresh everyday sentences</strong> that had not been used to find mistakes, every word looked up in its entry by one assistant: 46 were right in every word, 39 had at least one wrong word, and 15 were left undecided. A frequent fault was a word with several meanings shown with the wrong one (a marker after such a word lets you switch).</li>
+        <li><strong>Since then</strong> the unstated steps were removed and the known wrong words corrected. Those changes were checked by rule and by reading the entries, not judged again, so the two figures above are the last independent measurement, not a claim about today's data.</li>
+        <li><strong>What the data holds:</strong> of the 30,000 most common words, 24,125 show a journey, 5,411 show the origin as a sentence from the entry, 181 are of unknown origin and 283 are not covered. Among the 10,000 most common, 988 journeys end at Old or Middle English or another in-between language because the entry's text goes no further.</li>
+      </ul>
+      <p>So expect mistakes, most often in less common words and in words with several meanings: every word card links to its Wiktionary entry.</p>
+      <h3>Sources &amp; licences</h3>
+      <p>Etymology data: © <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary contributors</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, taken from the English dictionary extract made by <a href="https://kaikki.org/" target="_blank" rel="noopener">kaikki.org (Wiktextract)</a> from the October 2026 Wiktionary dump. <strong>Changes were made:</strong> the entries' etymology text was reduced by a program to a chain of steps per word, shortened, given approximate places and dates, and in places corrected by hand. Wiktionary's contributors do not endorse this site. Word frequencies: <a href="https://github.com/rspeer/wordfreq" target="_blank" rel="noopener">wordfreq</a> (CC BY-SA 4.0). Map: Natural Earth via world-atlas (public domain). Fonts: Fraunces, Inter, JetBrains Mono (SIL OFL). Code: three.js (MIT), GSAP (GreenSock standard licence), topojson-client (ISC).</p>
+      <p>The word data shown here is derived from Wiktionary and is itself offered under the same licence, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (<a href="./data/LICENSE.txt" target="_blank" rel="noopener">data licence note</a>).</p>
+      <!--licences-->
+    </dialog>
+
+    <div class="unsupported" role="alert">
+      <h1>Babel Atlas</h1>
+      <p>This browser is too old to draw the map. Babel Atlas works in current versions of Chrome, Edge, Firefox and Safari (from 2023 on).</p>
+      <p>It traces each word of a sentence back through the languages it passed through, as recorded in Wiktionary.</p>
+    </div>
+    <noscript><p class="noscript">Babel Atlas needs JavaScript to draw its map.</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

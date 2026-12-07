@@ -1,0 +1,6 @@
+{"word": "as", "base": "a", "verdict": "wrong-word", "problem": "'as' (conjunction/adverb) is its own word, not a form of the letter/article 'a'.", "fix": "own entry"}
+{"word": "these", "base": "thi", "verdict": "wrong-word", "problem": "'thi' is not the dictionary word; 'these' is the plural of 'this'.", "fix": "this"}
+{"word": "non", "base": "none", "verdict": "wrong-word", "problem": "'non' (prefix/word meaning not) is not a form of 'none'.", "fix": "own entry"}
+{"word": "founded", "base": "find", "verdict": "wrong-word", "problem": "'founded' (established) is the past tense of 'found' (from Latin fundare), not of 'find'.", "fix": "found"}
+{"word": "mm", "base": "m", "verdict": "wrong-word", "problem": "'mm' (millimetre / interjection) is not the letter 'm'.", "fix": "own entry"}
+{"word": "left", "base": "leave", "verdict": "wrong-word", "problem": "'left' (opposite of right) is a different word from the past tense of 'leave'; ambiguous homograph.", "fix": "own entry"}

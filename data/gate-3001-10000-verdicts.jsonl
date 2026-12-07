@@ -1,0 +1,100 @@
+{"n": 1, "word": "meetings", "verdict": "correct", "problem": "", "fix": null}
+{"n": 2, "word": "accused", "verdict": "correct", "problem": "", "fix": null}
+{"n": 3, "word": "rome", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4, "word": "whoever", "verdict": "correct", "problem": "", "fix": null}
+{"n": 5, "word": "consists", "verdict": "correct", "problem": "", "fix": null}
+{"n": 6, "word": "fallen", "verdict": "correct", "problem": "", "fix": null}
+{"n": 7, "word": "gary", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 8, "word": "commonly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 9, "word": "discount", "verdict": "correct", "problem": "", "fix": null}
+{"n": 10, "word": "outcome", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 11, "word": "dropping", "verdict": "correct", "problem": "", "fix": null}
+{"n": 12, "word": "gen", "verdict": "correct", "problem": "", "fix": null}
+{"n": 13, "word": "cure", "verdict": "correct", "problem": "", "fix": null}
+{"n": 14, "word": "timing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 15, "word": "signals", "verdict": "correct", "problem": "", "fix": null}
+{"n": 16, "word": "corps", "verdict": "correct", "problem": "", "fix": null}
+{"n": 17, "word": "opera", "verdict": "correct", "problem": "", "fix": null}
+{"n": 18, "word": "publications", "verdict": "correct", "problem": "", "fix": null}
+{"n": 19, "word": "requirement", "verdict": "correct", "problem": "", "fix": null}
+{"n": 20, "word": "rip", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 21, "word": "refers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 22, "word": "copyright", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 23, "word": "mama", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 24, "word": "robot", "verdict": "wrong-step", "problem": "Proto-Slavic and PIE steps are not in the text; text gives Czech robot from robota", "fix": [["cs", "robot", "bor"], ["cs", "robota", "inh", "drudgery, servitude"]]}
+{"n": 25, "word": "denver", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 26, "word": "differently", "verdict": "correct", "problem": "", "fix": null}
+{"n": 27, "word": "thailand", "verdict": "incomplete", "problem": "Text continues from Thai ไทย to ไท", "fix": [["th", "ไทย", "bor"], ["th", "ไท", "inh", "Tai, or 'free' via folk etymology"]]}
+{"n": 28, "word": "ranking", "verdict": "correct", "problem": "", "fix": null}
+{"n": 29, "word": "ukrainian", "verdict": "correct", "problem": "", "fix": null}
+{"n": 30, "word": "apologize", "verdict": "correct", "problem": "", "fix": null}
+{"n": 31, "word": "harsh", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 32, "word": "instruction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 33, "word": "mt", "verdict": "wrong-word", "problem": "mt (everyday: abbreviation e.g. Mount/Malta/metric ton) shown with microtubule history", "fix": "Use the everyday abbreviation meaning, not microtubule"}
+{"n": 34, "word": "eleven", "verdict": "correct", "problem": "", "fix": null}
+{"n": 35, "word": "drum", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 36, "word": "openly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 37, "word": "outta", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 38, "word": "pockets", "verdict": "wrong-step", "problem": "Anglo-Norman form shown as 'fro' instead of poket", "fix": [["enm", "pocket", "inh"], ["xno", "poket", "bor"], ["frk", "*pokō", "bor"], ["gem-pro", "*puhô", "inh"], ["ine-pro", "*bew-", "inh"]]}
+{"n": 39, "word": "provincial", "verdict": "correct", "problem": "", "fix": null}
+{"n": 40, "word": "horizon", "verdict": "correct", "problem": "", "fix": null}
+{"n": 41, "word": "streak", "verdict": "correct", "problem": "", "fix": null}
+{"n": 42, "word": "crops", "verdict": "correct", "problem": "", "fix": null}
+{"n": 43, "word": "frankly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 44, "word": "graph", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 45, "word": "penis", "verdict": "correct", "problem": "", "fix": null}
+{"n": 46, "word": "intermediate", "verdict": "wrong-word", "problem": "Noun sub-entry used; everyday word is the adjective (Etymology 1), shown only a note referencing it", "fix": "Use the adjective's etymology"}
+{"n": 47, "word": "orlando", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 48, "word": "puerto", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 49, "word": "transform", "verdict": "correct", "problem": "", "fix": null}
+{"n": 50, "word": "supplement", "verdict": "incomplete", "problem": "Text continues from Latin supplere", "fix": [["la", "supplementum", "bor"], ["la", "supplere", "inh"]]}
+{"n": 51, "word": "thereby", "verdict": "correct", "problem": "", "fix": null}
+{"n": 52, "word": "altered", "verdict": "correct", "problem": "", "fix": null}
+{"n": 53, "word": "starter", "verdict": "correct", "problem": "", "fix": null}
+{"n": 54, "word": "relaxed", "verdict": "wrong-step", "problem": "Text says formed from relax + -ed, only modelled on Latin relaxātus", "fix": [["en", "relax", "root"]]}
+{"n": 55, "word": "timber", "verdict": "correct", "problem": "", "fix": null}
+{"n": 56, "word": "transparent", "verdict": "wrong-step", "problem": "Text gives transpareō (from trans + pareō), not trans, as the Latin source", "fix": [["la-med", "trānspārēns", "bor"], ["la", "transpareō", "inh"]]}
+{"n": 57, "word": "upside", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 58, "word": "wheat", "verdict": "incomplete", "problem": "Text continues from Proto-Germanic *hwaitijaz to *hwītaz (white)", "fix": [["enm", "whete", "inh"], ["ang", "hwǣte", "inh"], ["gmw-pro", "*hwaitī", "inh"], ["gem-pro", "*hwaitijaz", "inh"], ["gem-pro", "*hwītaz", "inh", "white"]]}
+{"n": 59, "word": "deaf", "verdict": "correct", "problem": "", "fix": null}
+{"n": 60, "word": "geography", "verdict": "correct", "problem": "", "fix": null}
+{"n": 61, "word": "reduces", "verdict": "correct", "problem": "", "fix": null}
+{"n": 62, "word": "joel", "verdict": "correct", "problem": "", "fix": null}
+{"n": 63, "word": "remembers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 64, "word": "reunion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 65, "word": "illustration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 66, "word": "journals", "verdict": "correct", "problem": "", "fix": null}
+{"n": 67, "word": "papa", "verdict": "correct", "problem": "", "fix": null}
+{"n": 68, "word": "renewable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 69, "word": "sack", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 70, "word": "discretion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 71, "word": "gibson", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 72, "word": "sudan", "verdict": "wrong-word", "problem": "Sudan the country is shown with the Korean 수단 punch history", "fix": "Use the etymology of Sudan the country"}
+{"n": 73, "word": "vault", "verdict": "correct", "problem": "", "fix": null}
+{"n": 74, "word": "mosque", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 75, "word": "voyage", "verdict": "correct", "problem": "", "fix": null}
+{"n": 76, "word": "ferrari", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 77, "word": "blades", "verdict": "correct", "problem": "", "fix": null}
+{"n": 78, "word": "sodium", "verdict": "correct", "problem": "", "fix": null}
+{"n": 79, "word": "swallow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 80, "word": "containers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 81, "word": "lynn", "verdict": "wrong-word", "problem": "Looked up as flynn; lynn should have its own etymology", "fix": "Use the etymology of the name Lynn"}
+{"n": 82, "word": "pickup", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 83, "word": "andre", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 84, "word": "superhero", "verdict": "correct", "problem": "", "fix": null}
+{"n": 85, "word": "rifles", "verdict": "correct", "problem": "", "fix": null}
+{"n": 86, "word": "olivia", "verdict": "incomplete", "problem": "Text continues: Olīva from olīva (olive)", "fix": [["la", "Olīva", "bor"], ["la", "olīva", "inh", "olive; olive branch"]]}
+{"n": 87, "word": "infinity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 88, "word": "tunes", "verdict": "correct", "problem": "", "fix": null}
+{"n": 89, "word": "coding", "verdict": "correct", "problem": "", "fix": null}
+{"n": 90, "word": "myanmar", "verdict": "correct", "problem": "", "fix": null}
+{"n": 91, "word": "sausage", "verdict": "correct", "problem": "", "fix": null}
+{"n": 92, "word": "encouragement", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 93, "word": "nz", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 94, "word": "patriotic", "verdict": "correct", "problem": "", "fix": null}
+{"n": 95, "word": "probable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 96, "word": "alignment", "verdict": "correct", "problem": "", "fix": null}
+{"n": 97, "word": "faint", "verdict": "correct", "problem": "", "fix": null}
+{"n": 98, "word": "queue", "verdict": "correct", "problem": "", "fix": null}
+{"n": 99, "word": "busted", "verdict": "correct", "problem": "", "fix": null}
+{"n": 100, "word": "evolving", "verdict": "correct", "problem": "", "fix": null}

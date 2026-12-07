@@ -1,0 +1,171 @@
+about        enm:aboute(inh) < ang:abūtan(inh){or onbūtan} < ang:būtan(inh){with on (“in, on”)} < ang:ūtan(inh){with be (“by”)}
+access       enm:accesse(inh) < frm:acces(bor?){or Latin accessus} < la:accessus(inh) < la:accēdō(inh) < la:cēdō(inh){with ad (“to, toward, at”)}
+ago          enm:ago(inh) < enm:agon(inh) < ang:āgān(inh) < gem-pro:*gāną(inh){with *uz- (“out”)}
+allow        enm:allowen(inh) < xno:allouer(bor){or alouer} < la-med:allaudāre(inh){merged with alouer, from Medieval Latin allocō (“to assign”)}
+along        enm:along(inh) < ang:andlang(inh) < ang:lang(inh){with prefix and-}
+although     enm:althagh(inh) < ang:þēah(inh){with eall (“all (emphatic)”)}
+amaze        enm:*amasen(inh) < ang:āmasian(inh) < ang:*masian(inh){with ā- (perfective prefix)} < ine-pro:*(s)meh₂-(inh~?)
+america      KEEP
+among        enm:among(inh) < ang:amang(inh){or onġemang} < ang:ġemang(inh){with on (“on, among, in”)} < ang:mængan(inh){mang- in ġemang, with ġe- (prefix)} < ine-pro:*menk-(inh~)
+answer       enm:answere(inh) < ang:andswaru(inh) < ang:swaru(inh){with and- (“against”)} < ang:swerian(inh) < ine-pro:*swer-(inh)
+applause     la:applausus(bor) < la:applaudō(inh)
+appreciate   la-med:appreciātus(bor) < la-lat:appretiātus(inh) < la-lat:appretiō(inh) < la:pretium(inh){with ad (“toward”)}
+approved     KEEP
+ate          enm:et(inh?) < ang:ǣt(inh) < gmw-pro:*āt(inh) < gem-pro:*ēt(inh)
+avalanche    fr:avalanche(bor) < frp:avalançhe(bor) < frp:lavençhe(inh){blend with aval (“downhill”)} < la-vul:*labanka(inh) < la-lat:lābīna(inh?) < la:lābēs(inh) < la:lābor(inh)
+ball         enm:bal(inh) < ang:*beall(inh) < gem-pro:*balluz(inh) < ine-pro:*bʰol-n-(inh)
+been         enm:been(inh) < ang:ġebēon(inh) < ang:bēon(inh){with ġe-} < gem-pro:*beuną(inh) < ine-pro:*bʰuH-yé-ti(inh)
+between      enm:betwene(inh) < ang:betwēonum(inh) < gem-pro:*twīhnaz(inh){with *bi- (“be-”)}
+blew         enm:blew(inh) < ang:blēow(inh) < gmw-pro:*blē(inh)
+board        enm:bord(inh) < ang:bord(inh) < gmw-pro:*bord(inh) < gem-pro:*burdą(inh) < ine-pro:*bʰers-(inh?){with *-dʰeti, or *bʰerH- (“to pierce; to strike”)}
+brazil       pt:Brasil(bor) < pt:brasil(inh){with -il (“-ile, -like, -y”)} < pt:brasa(inh) < gem-pro:*brasō(inh?)
+bread        enm:bred(inh) < ang:brēad(inh) < gmw-pro:*braud(inh) < gem-pro:*braudą(inh) < ine-pro:*bʰrewh₁-(inh?){or, via Proto-Germanic *braudaz (“broken piece, fragment”), *bʰera- (“to split, beat, hew, struggle”)}
+brush        enm:brusshe(inh) < fro:broisse(bor) < la-vul:*brustia(inh){or Vulgar Latin *bruscia, from Proto-Germanic *bruskaz (“tuft, thicket, underbrush”), perhaps from PIE *bʰrusgo-} < frk:*bursti(bor) < gem-pro:*burstiz(inh)
+car          KEEP
+career       fr:carrière(bor) < it:carriera(bor?){or Middle French carriere, directly from Old Occitan} < pro:carreira(bor) < la-lat:carrāria(bor) < la:carrus(inh) < ine-pro:*ḱr̥sós(inh~)
+check        enm:chek(inh) < fro:eschec(bor) < la-med:scaccus(inh) < ar:شَاه(bor) < fa-cls:شَاه(bor) < pal:𐭬𐭫𐭪𐭠(inh) < peo:𐏋(inh) < iir-pro:*kšáyati(inh) < ine-pro:*tek-(inh~)
+chicken      enm:chiken(inh) < ang:ċicen(inh) < gmw-pro:*kiukīn(inh?){or *kukkīn (equivalent to cock + -en)}
+chopped      en:chop(root){with -ed}
+close        enm:closen(inh) < ang:clȳsan(inh){and Middle English clos (“close, shut up, confined, secret”), from Old French clos, from Latin clausus, from claudō, from PIE *kleh₂w-}
+complete     enm:compleet(inh) < fro:complet(bor?){or Latin completus} < la:completus(inh) < la:compleō(inh) < la:pleō(inh){with com-} < ine-pro:*pleh₁-(inh~)
+control      enm:controllen(inh) < fro:contrerole(bor) < la-med:contrārotulus(bor) < la-med:rotulus(inh){with Latin contrā (“against, opposite”)} < la:rotula(inh) < la:rota(inh)
+cook         enm:coken(inh) < enm:cook(inh) < ang:cōc(inh) < la:cocus(bor) < ine-pro:*pekʷ-(inh~)
+cool         enm:cool(inh) < ang:cōl(inh) < gmw-pro:*kōl(ī)(inh) < gem-pro:*kōluz(inh) < gem-pro:*kalaną(inh) < ine-pro:*gel-(inh)
+could        enm:coude(inh) < ang:cūþe(inh) < ang:cunnan(inh)
+crazy        KEEP
+cream        enm:creme(inh) < fro:creme(bor) < la-lat:crāmum(bor){blended with Late Latin chrisma (“ointment”), from Ancient Greek χρῖσμα (khrîsma, “unguent”)} < cel-gau:*crama(bor) < ine-pro:*(s)krama-(inh)
+crust        enm:cruste(inh) < xno:cruste(bor){and Old French cruste} < la:crusta(inh) < ine-pro:*krustós(inh)
+culture      frm:culture(bor) < la:cultūra(inh) < la:cultus(inh) < la:colō(inh) < ine-pro:*kʷel-(inh)
+cup          enm:cuppe(inh) < ang:cuppe(inh){merged with Old English copp (“cup, vessel”), from Proto-West Germanic *kopp, from Proto-Germanic *kuppaz} < la-lat:cuppa(bor) < la:cūpa(inh?) < ine-pro:*kewp-(inh)
+delay        enm:delaien(inh) < xno:delaier(bor){or Old French deslaier} < fro:deslaier(inh){with des-} < fro:laier(inh){conflation of Old Frankish *lattjan and Old Frankish *laibijan (“to leave”), from Proto-Germanic *laibijaną (“to leave, cause to stay”), from Proto-Indo
+difficult    enm:difficult(inh) < enm:difficulte(inh) < fro:difficulté(bor) < la:difficultas(inh) < la:difficul(inh) < la:difficilis(inh) < la:facilis(inh){with dis-}
+discuss      enm:discussen(inh) < frm:discusser(bor){and Anglo-Norman discusser} < la:discussus(inh) < la:discutiō(inh) < la:quatiō(inh){with dis- (“apart”)}
+dozens       KEEP
+easy         enm:esy(inh){partly from Anglo-Norman eisé, from Old French aisié (“eased, at ease, at leisure”), from aisier (“to put at ease”), from aise} < enm:ese(inh) < xno:ese(bor) < fro:eise(inh){or aise}
+electricity  en:electric(root) < la-new:ēlectricus(bor) < la:ēlectrum(inh) < grc:ἤλεκτρον(bor)
+european     fr:européen(bor) < la-new:Eurōpaeānus(bor) < la:Eurōpaeus(inh){with -ānus (“-an”)} < grc:Εὐρωπαῖος(bor) < grc:Εὐρώπᾱ(inh)
+even         enm:evene(inh) < ang:efne(inh) < ang:efn(inh){with -e (adverbial suffix)} < gmw-pro:*ebn(inh) < gem-pro:*ebnaz(inh) < ine-pro:*(h₁)em-no-(inh)
+fans         KEEP
+february     enm:februari(inh) < la:Februārius(bor) < la:Februa(inh){with -arius (“-ary”)} < la:februum(inh) < ine-pro:*dʰewh₂-(inh~?){or *dʰegʷʰris}
+field        enm:feld(inh) < ang:feld(inh) < gmw-pro:*felþu(inh) < gem-pro:*felþuz(inh) < ine-pro:*pleh₂-(inh~?){or *pleth₂- (“flat”)}
+fish         enm:fisch(inh) < ang:fisċ(inh) < gmw-pro:*fisk(inh) < gem-pro:*fiskaz(inh) < ine-pro:*piskós(inh)
+flour        SENSE same word as flower (etymology 1 noun, the plant/bloom word); the text only says flour is a spelling of flower, doublet of fleur, flor, flower
+fluffy       en:fluff(root) < en:floow(inh) < vls:vluwe(bor)
+foot         KEEP
+friday       enm:Friday(inh) < ang:frīġedæġ(inh){compound of Frīġ + dæġ (“day”)} < gmw-pro:*Frījā dag(inh){equivalent to Frigg + day} < la:diēs Veneris(cal)
+funny        en:fun(root) < enm:fonne(inh){or fonnen (“make a fool of”)} < non:fáni(bor?)
+garlic       enm:garlek(inh) < ang:gārlēac(inh) < ang:lēac(inh){with gār (“spear”)}
+george       NOTE[note] A male given name, from Ancient Greek Γεώργιος (Geṓrgios), from γεωργός (geōrgós, “farmer”).
+give         enm:given(inh) < ang:ġefan(inh){and Old Norse gefa (“to give”)} < gem-pro:*gebaną(inh) < ine-pro:*gʰebʰ-(inh)
+go           en:going(root){with to} < en:go(root) < enm:gon(inh) < ang:gān(inh) < gmw-pro:*gān(inh) < gem-pro:*gāną(inh) < ine-pro:*ǵʰeh₁-(inh)
+guy          en:Guy(root) < fro:Gui(bor) < gmw-pro:*Widō(bor~) < gem-pro:*widuz(inh)
+happen       enm:hapnen(inh) < enm:happen(inh) < non:*happa(bor?){and/or Old English hæppan (“to move accidentally, slip”)} < gem-pro:*hampijaną(inh)
+happy        enm:happy(inh) < en:hap(root?){or perhaps from Old Norse heppinn (“fortunate, happy”)} < enm:hap(inh)
+harbour      SENSE the lowercase entry harbour (etymology -, noun and verb: standard spelling of harbor) for 'a view of the harbour'; use the harbor entry's chain, not the capitalised surname Harbour
+here         enm:her(inh) < ang:hēr(inh) < gmw-pro:*hēr(inh) < gem-pro:*hē₂r(inh) < gem-pro:*hiz(inh){with *-r} < ine-pro:*kís(inh)
+hundred      enm:hundred(inh) < ang:hundred(inh) < gem-pro:*hundaradą(inh) < gem-pro:*hundą(inh){with *radą (“count”)} < ine-pro:*ḱm̥tóm(inh)
+i            KEEP
+internet     en:internetwork(root){from inter- + network}
+involve      enm:involven(inh) < fro:involver(bor?){or directly from Latin involvere} < la:involvō(inh) < la:volvō(inh){with in- (“in, inside, within”)} < ine-pro:*welH-(inh~)
+john         en:John(root) < enm:John(inh) < xno:Jehan(bor){and also Old English Iohannes} < la-lat:Iōhannēs(bor) < grc:Ἰωάννης(bor) < hbo:יוֹחָנָן(bor)
+level        enm:levelen(inh) < enm:level(inh) < fro:livel(bor) < la:libella(inh)
+lights       KEEP
+links        KEEP
+lock         SENSE etymology 1 verb (to fasten with a lock) for 'lock the door'; its line is ME locken < OE lūcan < PWG *lūkan < PGmc *lūkaną
+lonely       en:lone(root?){or from an apheretic shortening of alonely} < en:alone(root) < enm:allone(inh) < ang:eall ān(inh)
+lord         enm:lord(inh) < ang:hlāford(inh) < ang:hlāfweard(inh){from hlāf (“bread”) + weard (“guardian”)}
+love         enm:loven(inh) < ang:lufian(inh){derived from the noun lufu} < gmw-pro:*lubōn(inh) < gmw-pro:*lubu(inh) < gem-pro:*lubō(inh) < ine-pro:*lewbʰ-(inh)
+main         enm:main(inh) < ang:mæġen(inh) < gem-pro:*maginą(inh) < ine-pro:*megʰ-(inh)
+make         enm:maken(inh) < ang:macian(inh) < gmw-pro:*makōn(inh) < gmw-pro:*mak(inh) < gem-pro:*makaz(inh) < ine-pro:*meh₂ǵ-(inh?){or *meg- (“to be comfortable, pleasant”)}
+manchester   ang:Mameċeaster(inh) < ang:ċeaster(inh){with Brythonic Mamucium (maybe related to Proto-Brythonic *mamm “mother; breast-shaped hill”)} < la:castra(bor)
+many         enm:many(inh) < ang:maniġ(inh) < gmw-pro:*manag(inh) < gem-pro:*managaz(inh) < ine-pro:*menegʰ-(inh?){or *méǵh₂- (“big, great”)}
+marinate     fr:mariner(bor?){or Italian marinare (“to pickle, marinate”)} < la-lat:marina(bor) < la:marinus(inh) < la:mare(inh) < ine-pro:*móri(inh)
+media        en:medium(root) < la:media(bor) < la:medius(inh) < itc-pro:*meðjos(inh) < ine-pro:*médʰyos(inh)
+military     enm:militari(inh) < fro:militaire(bor) < la:mīlitāris(inh){from mīles (“soldier”) + -āris} < la:mīles(inh)
+morning      KEEP
+mounting     en:mount(root){with -ing} < enm:mounten(inh) < fro:monter(bor) < la-vul:*montāre(inh) < la:mōns(inh) < itc-pro:*monts(inh) < ine-pro:*móntis(inh)
+music        enm:musik(inh) < xno:musik(bor){and Old French musique} < la:mūsica(bor) < grc:μουσική(bor) < grc:Μοῦσα(inh)
+need         enm:neden(inh) < ang:nēodian(inh) < ang:nēod(inh) < gmw-pro:*niudi(inh) < ine-pro:*new-(inh)
+next         enm:nexte(inh) < ang:nīehsta(inh){inflected form of nīehst} < ang:nīehst(inh){superlative of nēah, equivalent to nigh + -est} < ang:nēah(inh)
+non          KEEP
+not          enm:not(inh) < enm:noght(inh) < ang:*nōht(inh) < ang:nōwiht(inh) < gmw-pro:*naiwwiht(inh)
+november     enm:Novembre(inh) < fro:novembre(bor) < la:November(bor) < la:novem(inh) < ine-pro:*h₁néwn̥(inh)
+nuts         KEEP
+offer        enm:offren(inh){in religious senses from Old English offrian} < fro:ofrir(bor) < la:offerō(inh) < la:ferō(inh) < ine-pro:*bʰer-(inh)
+oh           KEEP
+ok           NOTE[abbr] Short for OK, a word of disputed origin (an 1839 jokey spelling of 'all correct' is the usual story).
+or           enm:or(inh){partly contracted from Middle English other, from Old English āþor} < enm:oththe(inh) < ang:oþþe(inh) < gem-pro:*efþau(inh)
+our          enm:oure(inh) < ang:ūre(inh) < gem-pro:*unseraz(inh) < ine-pro:*n̥-s-ero-(inh)
+out          enm:out(inh) < ang:ūt(inh){combined with ūte (“outside; without”), from Proto-Germanic *ūtai} < gmw-pro:*ūt(inh) < gem-pro:*ūt(inh) < ine-pro:*úd(inh)
+park         enm:park(inh) < fro:parc(bor) < la-med:parcus(bor){or parricus} < frk:*parrik(bor)
+past         enm:passed(inh) < enm:passen(inh)
+pastry       enm:pastre(inh?){or paste + -ri} < enm:pastree(inh) < enm:pasterie(inh) < fro:pastaierie(bor) < la-med:pasteria(bor) < la-lat:pasta(inh) < grc:παστά(bor)
+person       KEEP
+phone        en:telephone(root) < fr:téléphone(bor) < fr:-phone(inh){with télé- (from Ancient Greek τῆλε)} < grc:φωνή(bor) < grk-pro:*pʰōnā́(inh) < ine-pro:*bʰeh₂-(inh)
+pinch        enm:pinchen(inh) < fro-nor:*pinchier(bor) < la-vul:*pinciāre(bor?){merger of *punctiāre and *piccāre (from Frankish *pikkōn, Proto-Germanic *pikkōną)} < la-vul:*punctiāre(inh) < la:punctiō(inh)
+place        enm:place(inh){conflated with Old English plæċe (“place, an open space, street”)} < fro:place(bor) < la:platēa(bor) < grc:πλατεῖα(bor) < ine-pro:*pleth₂-(inh)
+political    en:politic(root){with -al} < frm:politique(bor) < la:polīticus(bor) < grc:πολιτικός(bor) < grc:πολίτης(inh) < grc:πόλις(inh) < grk-pro:*ptólis(inh) < ine-pro:*tpelH-(inh)
+popular      enm:populer(inh) < fro:populaire(bor?) < la:populāris(bor)
+power        enm:power(inh) < fro:poeir(bor) < la-vul:potēre(inh) < la:posse(inh)
+press        enm:pressen(inh) < fro:presser(bor) < la:pressāre(inh) < la:pressus(inh) < la:premere(inh)
+promise      enm:promis(inh) < fro:promesse(bor) < la-med:prōmissa(bor){and Latin prōmissum (“a promise”)} < la:prōmittō(inh){from pro (“forth”) + mittere (“to send”)}
+protest      enm:protesten(inh) < fro:protester(bor) < la:prōtestārī(bor) < la:testor(inh){with prō} < la:testis(inh)
+raining      KEEP
+reckless     enm:rekles(inh) < ang:rēcelēas(inh){equivalent to reck + -less}
+record       enm:recorde(inh) < fro:record(bor) < fro:recorder(inh) < la:recordārī(inh){from re- (“back, again”) + cor (“heart; mind”)}
+refused      KEEP
+rescue       enm:rescouen(inh) < fro:rescoure(bor) < la:excutere(inh){with re- (“re-”)} < la:quatiō(inh){with ex (“out”)}
+research     fr:rechercher(bor) < fro:recerchier(inh)
+researcher   en:research(root) < fr:rechercher(bor) < fro:recerchier(inh) < fro:cerchier(inh){with re-} < la-lat:circō(inh) < la:circus(inh) < grc:κίρκος(bor) < ine-pro:*(s)ker-(inh)
+result       enm:resulten(inh) < la-med:resultare(bor) < la:resilio(inh) < la:salio(inh){with re- (“back”)}
+river        enm:ryver(inh) < xno:rivere(bor) < la-med:rīpāria(bor) < la:rīpārius(inh) < la:rīpa(inh) < ine-pro:*h₁reyp-(inh)
+rock         enm:rocke(inh) < ang:*rocc(inh){and later Anglo-Norman roque (from Medieval Latin rocca, of uncertain origin)}
+rounds       KEEP
+run          enm:runnen(inh) < enm:rinnen(inh) < ang:rinnan(inh){and Old Norse rinna (“to run”)} < gem-pro:*rinnaną(inh) < ine-pro:*h₃reyH-(inh)
+sense        enm:sense(inh) < fro:sens(bor) < la:sēnsus(inh){and partly Frankish *sinn (“reason, judgement, mental faculty, way, direction”) via Vulgar Latin *sennus} < la:sentiō(inh) < ine-pro:*sent-(inh)
+should       enm:scholde(inh) < ang:sċolde(inh) < ang:sċulan(inh)
+size         enm:sise(inh) < fro:cise(bor) < fro:assise(inh) < fro:asseoir(inh) < la:assidēre(inh) < la:sedeō(inh){with ad- (“to, towards, at”)} < ine-pro:*sed-(inh~)
+slept        KEEP
+soy          nl:soja(bor) < ja:醤油(bor) < ltc:醬油(bor){from 醬 (“bean paste”) + 油 (“oil”)}
+species      la:speciēs(bor) < la:speciō(inh){with -iēs (abstract noun suffix)}
+stall        enm:stallen(inh) < fro:estaler(bor){and partly Middle English stalle (“fixed position, stall”)} < gem-pro:*stallaz(bor~) < ine-pro:*stel-(inh)
+stocks       KEEP
+stuff        enm:stuf(inh) < la-med:stuffa(bor) < fro:estofe(bor) < fro:estoffer(inh) < goh:stoffōn(bor) < gmw-pro:*stoppōn(inh)
+sunday       enm:Sonday(inh) < ang:sunnandæġ(inh) < gmw-pro:*Sunnōn dag(inh) < la:diēs Sōlis(cal)
+surge        enm:surgen(inh) < frm:sourgir(bor?) < fro:surgir(inh) < roa-oca:surgir(bor) < la:surgō(inh) < la:surrigō(inh) < la:regō(inh){with sub (“from below; up”)} < ine-pro:*h₃réǵeti(inh~)
+surprise     enm:surprise(inh) < frm:surprise(bor) < fro:sorprendre(inh) < fro:prendre(inh){with sor- (“over”)} < la:prendere(inh){with super-} < la:prehendere(inh)
+system       frm:sisteme(bor){and partly directly Late Latin systēma} < la-lat:systēma(bor) < grc:σύστημα(bor) < grc:σῠνίστημῐ(inh){with -μᾰ (-mă, resultative suffix)} < grc:ἵστημι(inh){with σῠν- (sŭn-, “with, together”)} < ine-pro:*steh₂-(inh)
+table        enm:table(bor) < fro:table(inh) < la:tabula(inh)
+taught       enm:taught(inh) < ang:tāhte(inh) < gem-pro:*taihtē(inh)
+tax          enm:taxe(inh) < frm:taxe(bor) < la-med:taxa(bor) < la:taxō(inh)
+taxi         en:taximeter(root){via taximeter cab} < fr:taximètre(bor) < de:Taxameter(bor) < la-med:taxa(bor)
+tech         NOTE[abbr] Clipping of technology, technician, and technique.
+that         enm:thos(inh) < enm:tho(inh){with -s (plural ending)}
+the          enm:þe(inh) < ang:þē(inh) < ang:sē(inh) < gmw-pro:*siz(inh) < gem-pro:*sa(inh) < ine-pro:*só(inh~)
+them         enm:þem(inh) < non:þeim(bor) < gem-pro:*þaimaz(inh)
+this         enm:þes(inh) < ang:þas(inh) < gmw-pro:*þes-(inh) < gem-pro:*sa(inh) < ine-pro:*só(inh)
+thursday     enm:Thursday(inh) < ang:þursdæġ(inh) < gmw-pro:*Þunras dag(inh?) < la:diēs Iovis(cal){also diēs Jovis}
+tired        KEEP
+together     enm:together(inh) < ang:tōgædere(inh) < gmw-pro:*tōgadura(inh) < gem-pro:*gadar(inh){with *tō (“to”)} < ine-pro:*gʰedʰ-(inh)
+trade        enm:trade(inh) < gml:trade(bor) < osx:trada(inh) < gmw-pro:*tradu(inh) < gem-pro:*tradō(inh) < ine-pro:*dreh₂-(inh~)
+trust        enm:trust(inh) < ang:*trust(inh?) < ine-pro:*deru-(inh~)
+ttyl         NOTE[abbr] Short for talk to you later.
+tuesday      enm:Tewesday(inh) < ang:tīwesdæġ(inh) < gmw-pro:*Tīwas dag(inh) < la:diēs Mārtis(cal){itself a translation of Ancient Greek Ἄρεως ἡμέρα}
+tv           NOTE[abbr] Short for television.
+tyre         enm:tir(inh?) < enm:atir(inh)
+u            NOTE[abbr] Short for you.
+ubiquitous   en:ubiquity(root){with -ous} < la-med:ubīquitās(bor) < la:ubīque(inh){from ubī (“where”) + -que (“each, ever”)}
+until        enm:until(inh) < en:till(root?){or a northern variant of unto} < enm:til(inh) < ang:til(inh) < gem-pro:*til(inh) < gem-pro:*tilą(inh)
+use          enm:usen(inh) < fro:user(bor) < la-med:usare(bor) < la:uti(inh)
+walked       KEEP
+want         KEEP
+warm         enm:warm(inh) < ang:wearm(inh) < gmw-pro:*warm(inh) < gem-pro:*warmaz(inh) < ine-pro:*wór-mo-s(inh?){or *gʷʰor-mo-s}
+washington   ang:Hwæssingatūn(inh?){from *Hwæssa + -ing (“belonging to”)} < ang:tūn(inh)
+wasted       KEEP
+waves        KEEP
+wednesday    enm:Wednesday(inh) < ang:*wēdnesdæġ(inh) < gmw-pro:*Wōdinas dag(inh) < la:diēs Mercuriī(cal){and Ancient Greek ἡμέρα Ἑρμοῦ (“day of Hermes”)}
+were         enm:were(inh) < ang:wǣre(inh) < gmw-pro:*wāʀun(inh) < gem-pro:*wēzun(inh) < ine-pro:*h₂wes-(inh)
+wooden       en:wood(root){with -en}
+wore         KEEP
+yeah         en:yes(root?){or yea, with -h} < enm:yes(inh) < ang:ġīese(inh)
+yours        KEEP

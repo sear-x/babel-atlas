@@ -1,0 +1,5 @@
+{
+  "_about": "Planner's review round 2: hand fixes (data/fixes-p3.json) and old overrides (data/overrides.json) that a rule now replaces. The word then shows what the rules produce. Each entry says which rule and why.",
+  "about": "R2/R3: the round-1 fix drew Old English būtan as descending from ūtan; the entry says about = on + būtan (but), būtan itself be + ūtan. The Old English compound rule now draws about through on and but.",
+  "every": "R2: the old override stopped at the phrase ǣfre ǣlċ; the entry's own analysis ever + each is now drawn through both parts (and everyone = every + one through ever, each and one)."
+}

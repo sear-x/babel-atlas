@@ -1,0 +1,200 @@
+{"n": 4001, "word": "accompany", "verdict": "incomplete", "problem": "Text continues Old French acompagner from compaing / compaignon (“companion”).", "fix": [["enm","accompanien","inh"],["fro","acompagner","bor"],["fro","compaing","inh"]]}
+{"n": 4002, "word": "accord", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4003, "word": "advancement", "verdict": "incomplete", "problem": "Text also gives Old French avancement as a source; chain stops at Middle English.", "fix": [["enm","avancement","inh"],["fro","avancement","bor"]]}
+{"n": 4004, "word": "albany", "verdict": "wrong-step", "problem": "Skips Scottish Gaelic Alba between Medieval Latin Albania and Old Irish Albu; PIE form should be *h₂elbʰos.", "fix": [["la-med","Albania","bor"],["gd","Alba","bor"],["sga","Albu","inh"],["cel-pro","*albiyū","inh"],["ine-pro","*h₂elbʰos","inh"]]}
+{"n": 4005, "word": "alternatively", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4006, "word": "anglo", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4007, "word": "archer", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4008, "word": "asap", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4009, "word": "assurance", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4010, "word": "barber", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4011, "word": "bash", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 4012, "word": "battalion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4013, "word": "boycott", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4014, "word": "bruno", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4015, "word": "carpenter", "verdict": "incomplete", "problem": "Omits Latin carpentum between carpentārius and Gaulish carbantos.", "fix": [["enm","carpenter","inh"],["xno","carpenter","bor"],["la-lat","carpentārius","bor"],["la","carpentārius","inh"],["la","carpentum","inh"],["cel-gau","carbantos","bor"],["cel-pro","*karbantos","inh"]]}
+{"n": 4016, "word": "chester", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4017, "word": "competitor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4018, "word": "cuisine", "verdict": "incomplete", "problem": "Text continues Late Latin cocīna from earlier coquīna.", "fix": [["fr","cuisine","bor"],["la-lat","cocīna","bor"],["la","coquīna","inh"]]}
+{"n": 4019, "word": "dioxide", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4020, "word": "doom", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4021, "word": "ea", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4022, "word": "eclipse", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4023, "word": "eighteen", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4024, "word": "eleanor", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 4025, "word": "enjoyment", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4026, "word": "exhaust", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4027, "word": "flee", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4028, "word": "forbes", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4029, "word": "fundraising", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4030, "word": "gal", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4031, "word": "glimpse", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 4032, "word": "hahaha", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4033, "word": "hawk", "verdict": "wrong-step", "problem": "Text says PIE *kopuǵos is controversial/perhaps; the PIE step is shown as certain.", "fix": [["enm","hauk","inh"],["ang","hafoc","inh"],["gmw-pro","*habuk","inh"],["gem-pro","*habukaz","inh"],["ine-pro","*kopuǵos","inh?"]]}
+{"n": 4034, "word": "homemade", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4035, "word": "honorable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4036, "word": "infectious", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4037, "word": "inferior", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4038, "word": "injustice", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4039, "word": "insulin", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4040, "word": "interpret", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4041, "word": "intro", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 4042, "word": "kindle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4043, "word": "lid", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4044, "word": "lindsay", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4045, "word": "manor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4046, "word": "masterpiece", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4047, "word": "melody", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4048, "word": "memo", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4049, "word": "mic", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 4050, "word": "myanmar", "verdict": "correct", "problem": "", "fix": null}
+{"n":4051,"word":"narrator","verdict":"correct","problem":"","fix":null}
+{"n":4052,"word":"nate","verdict":"note-ok","problem":"","fix":null}
+{"n":4053,"word":"nsw","verdict":"note-ok","problem":"","fix":null}
+{"n":4054,"word":"obesity","verdict":"correct","problem":"","fix":null}
+{"n":4055,"word":"partisan","verdict":"correct","problem":"","fix":null}
+{"n":4056,"word":"pony","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4057,"word":"protestant","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4058,"word":"pupil","verdict":"correct","problem":"","fix":null}
+{"n":4059,"word":"reliance","verdict":"correct","problem":"","fix":null}
+{"n":4060,"word":"reluctant","verdict":"correct","problem":"","fix":null}
+{"n":4061,"word":"respiratory","verdict":"correct","problem":"","fix":null}
+{"n":4062,"word":"retention","verdict":"correct","problem":"","fix":null}
+{"n":4063,"word":"ribbon","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4064,"word":"rochester","verdict":"correct","problem":"","fix":null}
+{"n":4065,"word":"roommate","verdict":"correct","problem":"","fix":null}
+{"n":4066,"word":"rotten","verdict":"correct","problem":"","fix":null}
+{"n":4067,"word":"shah","verdict":"correct","problem":"","fix":null}
+{"n":4068,"word":"shawn","verdict":"correct","problem":"","fix":null}
+{"n":4069,"word":"shotgun","verdict":"note-ok","problem":"","fix":null}
+{"n":4070,"word":"sofa","verdict":"wrong-step","problem":"Ottoman Turkish is only a possible route (may have entered via Turkish); text says French sofa, ultimately from Arabic.","fix":[["fr","sofa","bor"],["ar","صُفَّة","bor~"]]}
+{"n":4071,"word":"solomon","verdict":"correct","problem":"","fix":null}
+{"n":4072,"word":"southampton","verdict":"correct","problem":"","fix":null}
+{"n":4073,"word":"spoil","verdict":"correct","problem":"","fix":null}
+{"n":4074,"word":"stephanie","verdict":"correct","problem":"","fix":null}
+{"n":4075,"word":"suburb","verdict":"correct","problem":"","fix":null}
+{"n":4076,"word":"sympathetic","verdict":"correct","problem":"","fix":null}
+{"n":4077,"word":"taxation","verdict":"correct","problem":"","fix":null}
+{"n":4078,"word":"temper","verdict":"correct","problem":"","fix":null}
+{"n":4079,"word":"undergo","verdict":"correct","problem":"","fix":null}
+{"n":4080,"word":"venus","verdict":"correct","problem":"","fix":null}
+{"n":4081,"word":"wu","verdict":"correct","problem":"","fix":null}
+{"n":4082,"word":"afl","verdict":"note-ok","problem":"","fix":null}
+{"n":4083,"word":"altar","verdict":"correct","problem":"","fix":null}
+{"n":4084,"word":"atlas","verdict":"wrong-step","problem":"Text says borrowed from Latin Atlas, from Greek Ἄτλας; a New Latin step is not stated.","fix":[["la","Atlas","bor"],["grc","Ἄτλας","bor"]]}
+{"n":4085,"word":"austrian","verdict":"correct","problem":"","fix":null}
+{"n":4086,"word":"automation","verdict":"correct","problem":"","fix":null}
+{"n":4087,"word":"awe","verdict":"correct","problem":"","fix":null}
+{"n":4088,"word":"boeing","verdict":"note-ok","problem":"","fix":null}
+{"n":4089,"word":"burton","verdict":"note-ok","problem":"","fix":null}
+{"n":4090,"word":"caesar","verdict":"correct","problem":"","fix":null}
+{"n":4091,"word":"cavalry","verdict":"correct","problem":"","fix":null}
+{"n":4092,"word":"clara","verdict":"correct","problem":"","fix":null}
+{"n":4093,"word":"coffin","verdict":"correct","problem":"","fix":null}
+{"n":4094,"word":"colorful","verdict":"correct","problem":"","fix":null}
+{"n":4095,"word":"combo","verdict":"correct","problem":"","fix":null}
+{"n":4096,"word":"communism","verdict":"correct","problem":"","fix":null}
+{"n":4097,"word":"conductor","verdict":"correct","problem":"","fix":null}
+{"n":4098,"word":"confront","verdict":"correct","problem":"","fix":null}
+{"n":4099,"word":"crow","verdict":"correct","problem":"","fix":null}
+{"n":4100,"word":"davidson","verdict":"correct","problem":"","fix":null}
+{"n":4101,"word":"decisive","verdict":"correct","problem":"","fix":null}
+{"n":4102,"word":"decorative","verdict":"correct","problem":"","fix":null}
+{"n":4103,"word":"definitive","verdict":"correct","problem":"","fix":null}
+{"n":4104,"word":"diy","verdict":"note-ok","problem":"","fix":null}
+{"n":4105,"word":"epidemic","verdict":"correct","problem":"","fix":null}
+{"n":4106,"word":"eternity","verdict":"correct","problem":"","fix":null}
+{"n":4107,"word":"eugene","verdict":"correct","problem":"","fix":null}
+{"n":4108,"word":"evolve","verdict":"correct","problem":"","fix":null}
+{"n":4109,"word":"explode","verdict":"incomplete","problem":"NOTE shown but text gives a source: Latin explōdere (from ex- + plaudere).","fix":[["la","explōdere","bor"]]}
+{"n":4110,"word":"extraction","verdict":"correct","problem":"","fix":null}
+{"n":4111,"word":"fatty","verdict":"correct","problem":"","fix":null}
+{"n":4112,"word":"filthy","verdict":"correct","problem":"","fix":null}
+{"n":4113,"word":"fletcher","verdict":"correct","problem":"","fix":null}
+{"n":4114,"word":"flush","verdict":"note-ok","problem":"","fix":null}
+{"n":4115,"word":"font","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4116,"word":"freestyle","verdict":"note-ok","problem":"","fix":null}
+{"n":4117,"word":"glue","verdict":"correct","problem":"","fix":null}
+{"n":4118,"word":"grandpa","verdict":"correct","problem":"","fix":null}
+{"n":4119,"word":"hairy","verdict":"correct","problem":"","fix":null}
+{"n":4120,"word":"homicide","verdict":"correct","problem":"","fix":null}
+{"n":4121,"word":"inheritance","verdict":"correct","problem":"","fix":null}
+{"n":4122,"word":"ironic","verdict":"correct","problem":"","fix":null}
+{"n":4123,"word":"lin","verdict":"correct","problem":"","fix":null}
+{"n":4124,"word":"luggage","verdict":"correct","problem":"","fix":null}
+{"n":4125,"word":"madame","verdict":"note-ok","problem":"","fix":null}
+{"n":4126,"word":"maggie","verdict":"note-ok","problem":"","fix":null}
+{"n":4127,"word":"marion","verdict":"correct","problem":"","fix":null}
+{"n":4128,"word":"mel","verdict":"correct","problem":"","fix":null}
+{"n":4129,"word":"midwest","verdict":"correct","problem":"","fix":null}
+{"n":4130,"word":"minimize","verdict":"correct","problem":"","fix":null}
+{"n":4131,"word":"morocco","verdict":"note-ok","problem":"","fix":null}
+{"n":4132,"word":"natalie","verdict":"incomplete","problem":"NOTE shown but text gives a chain: French form of Late Latin Natalia, from nātālis.","fix":[["fr","Natalie","bor"],["la-lat","Natalia","bor"],["la","nātālis","inh"]]}
+{"n":4133,"word":"ounce","verdict":"correct","problem":"","fix":null}
+{"n":4134,"word":"pablo","verdict":"correct","problem":"","fix":null}
+{"n":4135,"word":"peel","verdict":"correct","problem":"","fix":null}
+{"n":4136,"word":"performer","verdict":"correct","problem":"","fix":null}
+{"n":4137,"word":"picnic","verdict":"incomplete","problem":"NOTE shown but text gives a clear source: French pique-nique.","fix":[["fr","pique-nique","bor"]]}
+{"n":4138,"word":"predominantly","verdict":"correct","problem":"","fix":null}
+{"n":4139,"word":"primitive","verdict":"correct","problem":"","fix":null}
+{"n":4140,"word":"providence","verdict":"note-ok","problem":"","fix":null}
+{"n":4141,"word":"psychic","verdict":"correct","problem":"","fix":null}
+{"n":4142,"word":"psychologist","verdict":"note-ok","problem":"","fix":null}
+{"n":4143,"word":"puppet","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4144,"word":"reproductive","verdict":"correct","problem":"","fix":null}
+{"n":4145,"word":"restrict","verdict":"correct","problem":"","fix":null}
+{"n":4146,"word":"righteous","verdict":"correct","problem":"","fix":null}
+{"n":4147,"word":"rivalry","verdict":"correct","problem":"","fix":null}
+{"n":4148,"word":"rosa","verdict":"note-ok","problem":"","fix":null}
+{"n":4149,"word":"royalty","verdict":"correct","problem":"","fix":null}
+{"n":4150,"word":"sandra","verdict":"note-ok","problem":"","fix":null}
+{"n":4151,"word":"sausage","verdict":"correct","problem":"","fix":null}
+{"n":4152,"word":"seize","verdict":"correct","problem":"","fix":null}
+{"n":4153,"word":"sim","verdict":"note-ok","problem":"","fix":null}
+{"n":4154,"word":"skeleton","verdict":"correct","problem":"","fix":null}
+{"n":4155,"word":"spicy","verdict":"note-ok","problem":"","fix":null}
+{"n":4156,"word":"sticky","verdict":"correct","problem":"","fix":null}
+{"n":4157,"word":"sting","verdict":"correct","problem":"","fix":null}
+{"n":4158,"word":"sufficiently","verdict":"correct","problem":"","fix":null}
+{"n":4159,"word":"thankfully","verdict":"correct","problem":"","fix":null}
+{"n":4160,"word":"tick","verdict":"correct","problem":"","fix":null}
+{"n":4161,"word":"trent","verdict":"wrong-step","problem":"Proto-Celtic origin is only Koch's derivation; text also gives a traditional Brythonic one, but step is shown as certain.","fix":[["enm","Trent","inh"],["ang","Trēonte","inh"],["cel-pro","*tri-sent(o)-on-ā-","bor?"]]}
+{"n":4162,"word":"tutorial","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4163,"word":"twentieth","verdict":"correct","problem":"","fix":null}
+{"n":4164,"word":"unpleasant","verdict":"correct","problem":"","fix":null}
+{"n":4165,"word":"unrelated","verdict":"correct","problem":"","fix":null}
+{"n":4166,"word":"ussr","verdict":"note-ok","problem":"","fix":null}
+{"n":4167,"word":"vacant","verdict":"correct","problem":"","fix":null}
+{"n":4168,"word":"vent","verdict":"correct","problem":"","fix":null}
+{"n":4169,"word":"vicinity","verdict":"correct","problem":"","fix":null}
+{"n":4170,"word":"wan","verdict":"correct","problem":"","fix":null}
+{"n":4171,"word":"wardrobe","verdict":"correct","problem":"","fix":null}
+{"n":4172,"word":"warmth","verdict":"correct","problem":"","fix":null}
+{"n":4173,"word":"axe","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":4174,"word":"baldwin","verdict":"correct","problem":"","fix":null}
+{"n":4175,"word":"belle","verdict":"correct","problem":"","fix":null}
+{"n":4176,"word":"brexit","verdict":"note-ok","problem":"","fix":null}
+{"n":4177,"word":"buddha","verdict":"correct","problem":"","fix":null}
+{"n":4178,"word":"bulletin","verdict":"correct","problem":"","fix":null}
+{"n":4179,"word":"capitalist","verdict":"correct","problem":"","fix":null}
+{"n":4180,"word":"cautious","verdict":"correct","problem":"","fix":null}
+{"n":4181,"word":"constable","verdict":"correct","problem":"","fix":null}
+{"n":4182,"word":"cooperate","verdict":"correct","problem":"","fix":null}
+{"n":4183,"word":"counselor","verdict":"correct","problem":"","fix":null}
+{"n":4184,"word":"curb","verdict":"correct","problem":"","fix":null}
+{"n":4185,"word":"darren","verdict":"note-ok","problem":"","fix":null}
+{"n":4186,"word":"distribute","verdict":"correct","problem":"","fix":null}
+{"n":4187,"word":"dong","verdict":"correct","problem":"","fix":null}
+{"n":4188,"word":"edgar","verdict":"correct","problem":"","fix":null}
+{"n":4189,"word":"efficiently","verdict":"correct","problem":"","fix":null}
+{"n":4190,"word":"elliott","verdict":"incomplete","problem":"NOTE says clipping of Elie, but text gives: Middle English diminutive of Elie, Old French form of Elias/Elijah.","fix":[["enm","Elie","inh"],["fro","Elie","bor"]]}
+{"n":4191,"word":"encouragement","verdict":"incomplete","problem":"NOTE shown but text gives a clear source: Middle French encoragement.","fix":[["frm","encoragement","bor"]]}
+{"n":4192,"word":"evan","verdict":"correct","problem":"","fix":null}
+{"n":4193,"word":"faction","verdict":"correct","problem":"","fix":null}
+{"n":4194,"word":"fascist","verdict":"correct","problem":"","fix":null}
+{"n":4195,"word":"fuller","verdict":"note-ok","problem":"","fix":null}
+{"n":4196,"word":"gamble","verdict":"correct","problem":"","fix":null}
+{"n":4197,"word":"goalkeeper","verdict":"note-ok","problem":"","fix":null}
+{"n":4198,"word":"gt","verdict":"correct","problem":"","fix":null}
+{"n":4199,"word":"harmless","verdict":"correct","problem":"","fix":null}
+{"n":4200,"word":"hesitate","verdict":"correct","problem":"","fix":null}

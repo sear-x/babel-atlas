@@ -1,0 +1,200 @@
+{"n":1,"word":"bush","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":2,"word":"cabinet","verdict":"wrong-step","problem":"Text says cabin + -et (only influenced by French cabinet), not borrowed from French","fix":[["en","cabin + -et","root"]]}
+{"n":3,"word":"celebrate","verdict":"incomplete","problem":"Stops at Middle English; text continues borrowed from Latin celebrātus, from celebrō, from celeber","fix":[["enm","celebraten","inh"],["la","celebrātus","bor"],["la","celebrō","inh"],["la","celeber","inh"]]}
+{"n":4,"word":"chocolate","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":5,"word":"coal","verdict":"correct","problem":"","fix":null}
+{"n":6,"word":"contemporary","verdict":"correct","problem":"","fix":null}
+{"n":7,"word":"criticism","verdict":"correct","problem":"","fix":null}
+{"n":8,"word":"davis","verdict":"note-ok","problem":"","fix":null}
+{"n":9,"word":"dna","verdict":"note-ok","problem":"","fix":null}
+{"n":10,"word":"effectively","verdict":"correct","problem":"","fix":null}
+{"n":11,"word":"eric","verdict":"correct","problem":"","fix":null}
+{"n":12,"word":"extensive","verdict":"correct","problem":"","fix":null}
+{"n":13,"word":"formation","verdict":"incomplete","problem":"Text continues Latin fōrmātiō from fōrmō","fix":[["enm","formacioun","inh"],["fro","formacion","bor"],["la","fōrmātiō","inh"],["la","fōrmō","inh"]]}
+{"n":14,"word":"gallery","verdict":"correct","problem":"","fix":null}
+{"n":15,"word":"highway","verdict":"correct","problem":"","fix":null}
+{"n":16,"word":"historic","verdict":"correct","problem":"","fix":null}
+{"n":17,"word":"hunt","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":18,"word":"improvement","verdict":"correct","problem":"","fix":null}
+{"n":19,"word":"inch","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":20,"word":"initially","verdict":"correct","problem":"","fix":null}
+{"n":21,"word":"junior","verdict":"incomplete","problem":"Text continues: contraction of iuvenior, comparative of iuvenis","fix":[["la","junior","bor"],["la","iuvenior","inh"],["la","iuvenis","inh"]]}
+{"n":22,"word":"jury","verdict":"correct","problem":"","fix":null}
+{"n":23,"word":"kong","verdict":"correct","problem":"","fix":null}
+{"n":24,"word":"korean","verdict":"correct","problem":"","fix":null}
+{"n":25,"word":"monster","verdict":"correct","problem":"","fix":null}
+{"n":26,"word":"olympic","verdict":"incomplete","problem":"Text continues: from Ὄλυμπος (Olympus)","fix":[["grc","Ὀλυμπικός","bor"],["grc","Ὄλυμπος","inh"]]}
+{"n":27,"word":"philosophy","verdict":"correct","problem":"","fix":null}
+{"n":28,"word":"pride","verdict":"correct","problem":"","fix":null}
+{"n":29,"word":"repeat","verdict":"correct","problem":"","fix":null}
+{"n":30,"word":"riding","verdict":"correct","problem":"","fix":null}
+{"n":31,"word":"rough","verdict":"correct","problem":"","fix":null}
+{"n":32,"word":"santa","verdict":"note-ok","problem":"","fix":null}
+{"n":33,"word":"settlement","verdict":"correct","problem":"","fix":null}
+{"n":34,"word":"smell","verdict":"correct","problem":"","fix":null}
+{"n":35,"word":"speaker","verdict":"correct","problem":"","fix":null}
+{"n":36,"word":"tone","verdict":"incomplete","problem":"Text continues Greek τόνος from τείνω","fix":[["enm","ton","inh"],["la","tonus","bor"],["grc","τόνος","bor"],["grc","τείνω","inh"]]}
+{"n":37,"word":"topic","verdict":"incomplete","problem":"Text continues Greek τοπικός from τόπος","fix":[["la","topica","bor"],["grc","τοπικός","bor"],["grc","τόπος","inh"]]}
+{"n":38,"word":"toronto","verdict":"correct","problem":"","fix":null}
+{"n":39,"word":"universal","verdict":"correct","problem":"","fix":null}
+{"n":40,"word":"vast","verdict":"correct","problem":"","fix":null}
+{"n":41,"word":"wanting","verdict":"correct","problem":"","fix":null}
+{"n":42,"word":"consistent","verdict":"incomplete","problem":"Text continues: Latin cōnsistēntem from cōnsistō, from con- + sistō (PIE root)","fix":[["la","consistens","bor"],["la","cōnsistō","inh"],["la","sistō","inh~"],["ine-pro","*stísteh₂ti","inh"]]}
+{"n":43,"word":"earn","verdict":"correct","problem":"","fix":null}
+{"n":44,"word":"finger","verdict":"correct","problem":"","fix":null}
+{"n":45,"word":"grey","verdict":"correct","problem":"","fix":null}
+{"n":46,"word":"guitar","verdict":"correct","problem":"","fix":null}
+{"n":47,"word":"howard","verdict":"correct","problem":"","fix":null}
+{"n":48,"word":"ignore","verdict":"incomplete","problem":"Text continues Latin ignōrō from ignārus, from gnārus, from gnōscō","fix":[["fr","ignorer","bor"],["la","ignōrō","inh"],["la","ignārus","inh"],["la","gnārus","inh"],["la","gnōscō","inh"]]}
+{"n":49,"word":"latin","verdict":"correct","problem":"","fix":null}
+{"n":50,"word":"lewis","verdict":"correct","problem":"","fix":null}
+{"n":51,"word":"meal","verdict":"correct","problem":"","fix":null}
+{"n":52,"word":"meanwhile","verdict":"correct","problem":"","fix":null}
+{"n":53,"word":"naturally","verdict":"correct","problem":"","fix":null}
+{"n":54,"word":"necessarily","verdict":"correct","problem":"","fix":null}
+{"n":55,"word":"pants","verdict":"incomplete","problem":"Text says shortened from pantaloons (the English step is missing), then French pantalon, Italian Pantalone","fix":[["en","pantaloons","root"],["fr","pantalon","bor"],["it","Pantalone","bor"]]}
+{"n":56,"word":"partnership","verdict":"correct","problem":"","fix":null}
+{"n":57,"word":"percentage","verdict":"incomplete","problem":"Text says from percent + -age; chain skips the English step percent","fix":[["en","percent + -age","root"],["la","per centum","bor"]]}
+{"n":58,"word":"pocket","verdict":"correct","problem":"","fix":null}
+{"n":59,"word":"practical","verdict":"correct","problem":"","fix":null}
+{"n":60,"word":"primarily","verdict":"correct","problem":"","fix":null}
+{"n":61,"word":"rape","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":62,"word":"regardless","verdict":"correct","problem":"","fix":null}
+{"n":63,"word":"relative","verdict":"incomplete","problem":"Text continues Latin relātus from referō","fix":[["frm","relatif","bor"],["la-lat","relātīvus","bor"],["la","relātus","inh"],["la","referō","inh"]]}
+{"n":64,"word":"rescue","verdict":"correct","problem":"","fix":null}
+{"n":65,"word":"rush","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":66,"word":"sarah","verdict":"correct","problem":"","fix":null}
+{"n":67,"word":"sharp","verdict":"correct","problem":"","fix":null}
+{"n":68,"word":"simon","verdict":"note-ok","problem":"","fix":null}
+{"n":69,"word":"soccer","verdict":"wrong-step","problem":"Text says abbreviation assoc. (of association football) + -er; Middle English associat is not stated","fix":{"note":"From assoc. (abbreviation of association football) + -er; earlier socker (1885).","kind":"note"}}
+{"n":70,"word":"stable","verdict":"correct","problem":"","fix":null}
+{"n":71,"word":"temporary","verdict":"incomplete","problem":"Text continues: Latin temporarius from tempus","fix":[["la","temporarius","bor"],["la","tempus","inh"]]}
+{"n":72,"word":"trick","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":73,"word":"audio","verdict":"correct","problem":"","fix":null}
+{"n":74,"word":"bone","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":75,"word":"brian","verdict":"wrong-word","problem":"Shown history is for the dialect verb 'to brian' (keep fire at oven mouth), not the given name Brian","fix":"Use the etymology of Brian, the given name (Celtic)"}
+{"n":76,"word":"bullshit","verdict":"note-ok","problem":"","fix":null}
+{"n":77,"word":"chamber","verdict":"correct","problem":"","fix":null}
+{"n":78,"word":"chart","verdict":"correct","problem":"","fix":null}
+{"n":79,"word":"circuit","verdict":"incomplete","problem":"Text continues Latin circuitus from circuire","fix":[["enm","circuit","inh"],["fro","circuit","bor"],["la","circuitus","inh"],["la","circuire","inh"]]}
+{"n":80,"word":"clothing","verdict":"correct","problem":"","fix":null}
+{"n":81,"word":"confused","verdict":"incomplete","problem":"Text continues Anglo-Norman confus from Latin cōnfūsus, from cōnfundō","fix":[["enm","confused","inh"],["xno","confus","bor"],["la","cōnfūsus","inh"],["la","cōnfundō","inh"]]}
+{"n":82,"word":"defend","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":83,"word":"divided","verdict":"correct","problem":"","fix":null}
+{"n":84,"word":"elizabeth","verdict":"correct","problem":"","fix":null}
+{"n":85,"word":"everyday","verdict":"correct","problem":"","fix":null}
+{"n":86,"word":"extent","verdict":"correct","problem":"","fix":null}
+{"n":87,"word":"fishing","verdict":"correct","problem":"","fix":null}
+{"n":88,"word":"format","verdict":"incomplete","problem":"Text goes via French and German from New Latin liber fōrmātus, from fōrmō; chain stops early and drops fōrmātus","fix":[["fr","format","bor"],["de","Format","bor"],["la-new","liber fōrmātus","bor"],["la","fōrmō","inh"]]}
+{"n":89,"word":"gap","verdict":"correct","problem":"","fix":null}
+{"n":90,"word":"gate","verdict":"correct","problem":"","fix":null}
+{"n":91,"word":"harm","verdict":"correct","problem":"","fix":null}
+{"n":92,"word":"healthcare","verdict":"note-ok","problem":"","fix":null}
+{"n":93,"word":"household","verdict":"correct","problem":"","fix":null}
+{"n":94,"word":"immigration","verdict":"correct","problem":"","fix":null}
+{"n":95,"word":"impressive","verdict":"correct","problem":"","fix":null}
+{"n":96,"word":"killer","verdict":"correct","problem":"","fix":null}
+{"n":97,"word":"lesson","verdict":"incomplete","problem":"Text continues Latin lēctiō from legō","fix":[["enm","lessoun","inh"],["fro","leçon","bor"],["la","lēctiō","inh"],["la","legō","inh"]]}
+{"n":98,"word":"loving","verdict":"correct","problem":"","fix":null}
+{"n":99,"word":"membership","verdict":"correct","problem":"","fix":null}
+{"n":100,"word":"miami","verdict":"correct","problem":"","fix":null}
+{"n":101,"word":"mirror","verdict":"incomplete","problem":"Skips Old French mirer and Latin mīrus between mīror and PIE","fix":[["enm","mirour","inh"],["fro","mireor","bor"],["fro","mirer","inh"],["la","mīror","bor"],["la","mīrus","inh"],["ine-pro","*smey-","inh"]]}
+{"n":102,"word":"mount","verdict":"correct","problem":"","fix":null}
+{"n":103,"word":"occur","verdict":"correct","problem":"","fix":null}
+{"n":104,"word":"proposal","verdict":"correct","problem":"","fix":null}
+{"n":105,"word":"province","verdict":"correct","problem":"","fix":null}
+{"n":106,"word":"recognition","verdict":"incomplete","problem":"Text adds Latin recognitiōnem from recognitus (recognōscere)","fix":[["enm","recognicion","inh"],["frm","recognicion","bor"],["la","recognitiōnem","inh"],["la","recognitus","inh"],["la","recognōscere","inh"]]}
+{"n":107,"word":"reputation","verdict":"incomplete","problem":"Text adds Latin reputātiōnem from reputō","fix":[["enm","reputacion","inh"],["xno","reputacion","bor"],["la","reputātiōnem","inh"],["la","reputō","inh"]]}
+{"n":108,"word":"shortly","verdict":"correct","problem":"","fix":null}
+{"n":109,"word":"strongly","verdict":"correct","problem":"","fix":null}
+{"n":110,"word":"technique","verdict":"incomplete","problem":"Text continues Greek τεχνικός from τέχνη","fix":[["fr","technique","bor"],["grc","τεχνικός","bor"],["grc","τέχνη","inh"]]}
+{"n":111,"word":"thin","verdict":"incomplete","problem":"Text continues from Proto-Germanic *þunnuz to PIE *ténh₂us","fix":[["enm","thinne","inh"],["ang","þynne","inh"],["gmw-pro","*þunnī","inh"],["gem-pro","*þunnuz","inh"],["ine-pro","*ténh₂us","inh"]]}
+{"n":112,"word":"adventure","verdict":"incomplete","problem":"Text continues Latin adventūrus from adveniō","fix":[["enm","aventure","inh"],["fro","aventure","bor"],["la-vul","*adventūra","inh"],["la","adventūrus","inh"],["la","adveniō","inh"]]}
+{"n":113,"word":"argue","verdict":"correct","problem":"","fix":null}
+{"n":114,"word":"assessment","verdict":"correct","problem":"","fix":null}
+{"n":115,"word":"atmosphere","verdict":"correct","problem":"","fix":null}
+{"n":116,"word":"awful","verdict":"correct","problem":"","fix":null}
+{"n":117,"word":"bedroom","verdict":"note-ok","problem":"","fix":null}
+{"n":118,"word":"belief","verdict":"correct","problem":"","fix":null}
+{"n":119,"word":"bound","verdict":"incomplete","problem":"Text continues to Old English bunden, ġebunden (see bind)","fix":[["enm","bounden","inh"],["ang","bunden","inh"]]}
+{"n":120,"word":"carefully","verdict":"correct","problem":"","fix":null}
+{"n":121,"word":"ceo","verdict":"note-ok","problem":"","fix":null}
+{"n":122,"word":"cloud","verdict":"correct","problem":"","fix":null}
+{"n":123,"word":"colorado","verdict":"correct","problem":"","fix":null}
+{"n":124,"word":"contrast","verdict":"correct","problem":"","fix":null}
+{"n":125,"word":"donald","verdict":"incomplete","problem":"Text continues Old Irish Domnall from Proto-Celtic *Dubnowalos","fix":[["gd","Dòmhnall","bor"],["sga","Domnall","inh"],["cel-pro","*Dubnowalos","inh"]]}
+{"n":126,"word":"egg","verdict":"correct","problem":"","fix":null}
+{"n":127,"word":"element","verdict":"correct","problem":"","fix":null}
+{"n":128,"word":"elsewhere","verdict":"correct","problem":"","fix":null}
+{"n":129,"word":"establish","verdict":"incomplete","problem":"Skips Old French establir; text also gives Latin stabilis","fix":[["enm","establissen","inh"],["fro","establir","inh"],["la","stabiliō","inh"],["la","stabilis","inh"]]}
+{"n":130,"word":"extension","verdict":"correct","problem":"","fix":null}
+{"n":131,"word":"founder","verdict":"wrong-word","problem":"Shown history is for the horse-hoof/sink verb founder (from fondrer); everyday meaning is 'one who founds'","fix":"Use the etymology of founder = found (to establish) + -er"}
+{"n":132,"word":"gear","verdict":"correct","problem":"","fix":null}
+{"n":133,"word":"georgia","verdict":"correct","problem":"","fix":null}
+{"n":134,"word":"hip","verdict":"correct","problem":"","fix":null}
+{"n":135,"word":"infrastructure","verdict":"correct","problem":"","fix":null}
+{"n":136,"word":"jason","verdict":"incomplete","problem":"Text continues from ἰάομαι (I heal)","fix":[["grc","Ἰάσων","bor"],["grc","ἰάομαι","inh"]]}
+{"n":137,"word":"loose","verdict":"correct","problem":"","fix":null}
+{"n":138,"word":"moral","verdict":"incomplete","problem":"Text continues Latin mōrālis from mos","fix":[["enm","moral","inh"],["fro","moral","bor"],["la","mōrālis","inh"],["la","mos","inh"]]}
+{"n":139,"word":"offensive","verdict":"incomplete","problem":"Text adds offendre from Latin offendere","fix":[["frm","offensif","bor"],["frm","offendre","inh"],["la","offendere","inh"]]}
+{"n":140,"word":"pa","verdict":"correct","problem":"","fix":null}
+{"n":141,"word":"package","verdict":"wrong-step","problem":"Text says pack + -age; Anglo-Latin paccagium is only a possible influence","fix":[["en","pack + -age","root"]]}
+{"n":142,"word":"poverty","verdict":"correct","problem":"","fix":null}
+{"n":143,"word":"railway","verdict":"note-ok","problem":"","fix":null}
+{"n":144,"word":"reaching","verdict":"correct","problem":"","fix":null}
+{"n":145,"word":"ridiculous","verdict":"correct","problem":"","fix":null}
+{"n":146,"word":"sensitive","verdict":"correct","problem":"","fix":null}
+{"n":147,"word":"server","verdict":"correct","problem":"","fix":null}
+{"n":148,"word":"shock","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":149,"word":"silence","verdict":"incomplete","problem":"Text continues Latin silentium from silēns (silēre)","fix":[["enm","silence","inh"],["fro","silence","bor"],["la","silentium","inh"],["la","silēns","inh"],["la","silēre","inh"]]}
+{"n":150,"word":"soldier","verdict":"correct","problem":"","fix":null}
+{"n":151,"word":"superior","verdict":"correct","problem":"","fix":null}
+{"n":152,"word":"thick","verdict":"correct","problem":"","fix":null}
+{"n":153,"word":"transition","verdict":"correct","problem":"","fix":null}
+{"n":154,"word":"violent","verdict":"incomplete","problem":"Text continues Latin violentus from vīs","fix":[["enm","violent","inh"],["fro","violent","bor"],["la","violentus","inh"],["la","vīs","inh"]]}
+{"n":155,"word":"wash","verdict":"correct","problem":"","fix":null}
+{"n":156,"word":"acid","verdict":"incomplete","problem":"Text continues Latin acidus from aceō","fix":[["fr","acide","bor"],["la","acidus","inh"],["la","aceō","inh"]]}
+{"n":157,"word":"actress","verdict":"correct","problem":"","fix":null}
+{"n":158,"word":"administrative","verdict":"correct","problem":"","fix":null}
+{"n":159,"word":"alongside","verdict":"note-ok","problem":"","fix":null}
+{"n":160,"word":"angel","verdict":"incomplete","problem":"Chain stops at Middle English; text gives Old English anġel (from enġel after Latin, or reborrowed), Latin angelus, Greek ἄγγελος","fix":[["enm","aungel","inh"],["ang","anġel","inh?"],["la","angelus","bor"],["grc","ἄγγελος","bor"]]}
+{"n":161,"word":"anxiety","verdict":"incomplete","problem":"Text continues Latin ānxietās from ānxius from angō","fix":[["la","ānxietās","bor"],["la","ānxius","inh"],["la","angō","inh"]]}
+{"n":162,"word":"bonus","verdict":"correct","problem":"","fix":null}
+{"n":163,"word":"castle","verdict":"correct","problem":"","fix":null}
+{"n":164,"word":"charity","verdict":"correct","problem":"","fix":null}
+{"n":165,"word":"compare","verdict":"incomplete","problem":"Text continues Latin comparare from compar","fix":[["enm","comparen","inh"],["fro","comparer","bor"],["la","comparare","inh"],["la","compar","inh"]]}
+{"n":166,"word":"covering","verdict":"correct","problem":"","fix":null}
+{"n":167,"word":"curious","verdict":"correct","problem":"","fix":null}
+{"n":168,"word":"discovery","verdict":"correct","problem":"","fix":null}
+{"n":169,"word":"duke","verdict":"wrong-step","problem":"Order is reversed: Middle English duk comes from Old French duc, which comes from Latin dux (shown has Old French derived from Middle English)","fix":[["enm","duk","inh"],["fro","duc","bor"],["la","dux","bor"],["ine-pro","*dewk-","inh~"]]}
+{"n":170,"word":"egypt","verdict":"correct","problem":"","fix":null}
+{"n":171,"word":"encourage","verdict":"correct","problem":"","fix":null}
+{"n":172,"word":"enforcement","verdict":"correct","problem":"","fix":null}
+{"n":173,"word":"flash","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":174,"word":"formal","verdict":"correct","problem":"","fix":null}
+{"n":175,"word":"formula","verdict":"incomplete","problem":"Text continues: diminutive of forma","fix":[["la","fōrmula","bor"],["la","forma","inh"]]}
+{"n":176,"word":"fort","verdict":"correct","problem":"","fix":null}
+{"n":177,"word":"gray","verdict":"correct","problem":"","fix":null}
+{"n":178,"word":"gross","verdict":"correct","problem":"","fix":null}
+{"n":179,"word":"hungry","verdict":"correct","problem":"","fix":null}
+{"n":180,"word":"innocent","verdict":"correct","problem":"","fix":null}
+{"n":181,"word":"jeff","verdict":"wrong-word","problem":"Shown is the obscure 'gamble with em quads / rope' entry with a bare '1837.'; everyday meaning is the male given name Jeff (short for Jeffrey)","fix":"Use the etymology of Jeff = given name, short form of Jeffrey/Geoffrey"}
+{"n":182,"word":"luke","verdict":"correct","problem":"","fix":null}
+{"n":183,"word":"mac","verdict":"note-ok","problem":"","fix":null}
+{"n":184,"word":"mystery","verdict":"incomplete","problem":"Text continues Greek μυστήριον from μύστης from μυέω from μύω","fix":[["enm","mysterie","inh"],["xno","misterie","bor"],["la","mysterium","inh"],["grc","μυστήριον","bor"],["grc","μύστης","inh"],["grc","μυέω","inh"],["grc","μύω","inh"]]}
+{"n":185,"word":"olympics","verdict":"correct","problem":"","fix":null}
+{"n":186,"word":"palace","verdict":"correct","problem":"","fix":null}
+{"n":187,"word":"penalty","verdict":"incomplete","problem":"Skips pénal and Latin poena between poenālis and Greek","fix":[["frm","pénalité","inh"],["frm","pénal","inh"],["la","poenālis","bor"],["la","poena","inh"],["grc","ποινή","bor"],["grk-pro","*kʷoinā́","inh"],["ine-pro","*kʷoynéh₂","inh"]]}
+{"n":188,"word":"pet","verdict":"uncertain-ok","problem":"","fix":null}
+{"n":189,"word":"photography","verdict":"correct","problem":"","fix":null}
+{"n":190,"word":"protest","verdict":"correct","problem":"","fix":null}
+{"n":191,"word":"publication","verdict":"correct","problem":"","fix":null}
+{"n":192,"word":"refer","verdict":"correct","problem":"","fix":null}
+{"n":193,"word":"respectively","verdict":"correct","problem":"","fix":null}
+{"n":194,"word":"rome","verdict":"correct","problem":"","fix":null}
+{"n":195,"word":"select","verdict":"incomplete","problem":"Text continues Latin sēlēctus from sēligō","fix":[["la","sēlēctus","bor"],["la","sēligō","inh"],["la","legō","inh"]]}
+{"n":196,"word":"silent","verdict":"incomplete","problem":"Skips Latin sileō between silēns and PIE","fix":[["la","silēns","bor"],["la","sileō","inh"],["ine-pro","*seyl-","inh"]]}
+{"n":197,"word":"successfully","verdict":"correct","problem":"","fix":null}
+{"n":198,"word":"suffer","verdict":"incomplete","problem":"Text continues Latin sufferre from ferō from PIE *bʰer-","fix":[["enm","suffren","inh"],["xno","suffrir","bor"],["la","sufferre","inh"],["la","ferō","inh"],["ine-pro","*bʰer-","inh"]]}
+{"n":199,"word":"temple","verdict":"correct","problem":"","fix":null}
+{"n":200,"word":"trail","verdict":"correct","problem":"","fix":null}

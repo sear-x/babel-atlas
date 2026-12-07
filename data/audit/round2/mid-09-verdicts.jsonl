@@ -1,0 +1,200 @@
+{"n": 1601, "word": "satisfaction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1602, "word": "scratch", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1603, "word": "shade", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1604, "word": "sheriff", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1605, "word": "shy", "verdict": "wrong-step", "problem": "Shown Proto-Germanic form *skeuhwaz is not in the text, which gives *skeuhaz.", "fix": [["enm", "shy", "inh"], ["ang", "sċēoh", "inh"], ["gmw-pro", "*skeuh", "inh"], ["gem-pro", "*skeuhaz", "inh"]]}
+{"n": 1606, "word": "sometime", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1607, "word": "strictly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1608, "word": "sunshine", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1609, "word": "thou", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1610, "word": "tier", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1611, "word": "tommy", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1612, "word": "vancouver", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1613, "word": "vocal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1614, "word": "warrior", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1615, "word": "yield", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1616, "word": "admission", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1617, "word": "aka", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1618, "word": "bacon", "verdict": "incomplete", "problem": "Anglo-Norman bacon is stated between Middle English and Frankish but is left out.", "fix": [["enm", "bacoun", "inh"], ["xno", "bacon", "bor"], ["frk", "*bakō", "bor"], ["gem-pro", "*bakô", "inh"], ["ine-pro", "*bʰeg-", "inh~"]]}
+{"n": 1619, "word": "barrier", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1620, "word": "belgium", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1621, "word": "believing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1622, "word": "burst", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1623, "word": "casting", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1624, "word": "cattle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1625, "word": "classroom", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1626, "word": "collins", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1627, "word": "compromise", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1628, "word": "convenient", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1629, "word": "costa", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1630, "word": "crop", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1631, "word": "earthquake", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1632, "word": "elderly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1633, "word": "eliminate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1634, "word": "farmer", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1635, "word": "harbor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1636, "word": "harvey", "verdict": "incomplete", "problem": "Text says the name comes from Breton saint's name Haerviu, which is left out before Old Breton hoiarn.", "fix": [["Breton", "Haerviu", "bor"], ["obt", "hoiarn", "inh"]]}
+{"n": 1637, "word": "inform", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1638, "word": "ion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1639, "word": "jeremy", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1640, "word": "lesbian", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1641, "word": "mathematics", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1642, "word": "medication", "verdict": "incomplete", "problem": "Text names Latin medicātiō as the etymon of Middle French médication, which is left out.", "fix": [["enm", "medicacioun", "inh"], ["frm", "médication", "bor"], ["la", "medicātiō", "bor"], ["la", "medicārī", "inh"], ["la", "medicus", "inh"], ["la", "medērī", "inh"]]}
+{"n": 1643, "word": "morris", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1644, "word": "norway", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1645, "word": "par", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1646, "word": "podcast", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1647, "word": "portfolio", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1648, "word": "productivity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1649, "word": "protocol", "verdict": "incomplete", "problem": "Text continues from Late Latin protocollum to Medieval Greek πρωτόκολλον.", "fix": [["frm", "protocolle, protocole", "bor"], ["la-lat", "protocollum", "bor"], ["gkm", "πρωτόκολλον", "bor"]]}
+{"n": 1650, "word": "quietly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1651, "word": "rachel", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1652, "word": "salad", "verdict": "incomplete", "problem": "Text says Old French borrowed from Northern Italian salada, and gives Vulgar Latin *salāre between *salāta and saliō; both left out.", "fix": [["enm", "salade", "inh"], ["fro", "salade", "inh"], ["Northern Italian", "salada", "bor"], ["la-vul", "*salāta", "inh"], ["la-vul", "*salāre", "inh"], ["la", "saliō", "inh"], ["la", "sal", "inh"]]}
+{"n": 1653, "word": "scholarship", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1654, "word": "soup", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1655, "word": "southeast", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1656, "word": "stake", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1657, "word": "strain", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1658, "word": "swift", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1659, "word": "tackle", "verdict": "incomplete", "problem": "Text says Middle English takel is from Middle Dutch or Middle Low German takel; chain stops at Middle English.", "fix": [["enm", "takel", "inh"], ["Middle Dutch", "takel", "bor?"]]}
+{"n": 1660, "word": "timeline", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1661, "word": "torture", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1662, "word": "urgent", "verdict": "incomplete", "problem": "Text gives Latin urgēre between urgēns and PIE *werǵʰ-, but chain jumps directly to PIE.", "fix": [["frm", "urgent", "bor"], ["la", "urgēns", "inh"], ["la", "urgēre", "inh"], ["ine-pro", "*werǵʰ-", "inh"]]}
+{"n": 1663, "word": "vertical", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1664, "word": "violation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1665, "word": "wallet", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1666, "word": "welsh", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1667, "word": "workshop", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1668, "word": "aboard", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1669, "word": "abstract", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1670, "word": "accent", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1671, "word": "addiction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1672, "word": "awake", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1673, "word": "beam", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1674, "word": "binding", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1675, "word": "blank", "verdict": "incomplete", "problem": "Anglo-Norman blonc/blaunc is stated between Middle English and Old French but left out.", "fix": [["enm", "blank", "inh"], ["xno", "blonc", "bor"], ["fro", "blanc", "inh"], ["frk", "*blank", "bor"], ["gem-pro", "*blankaz", "inh"], ["ine-pro", "*bʰleyǵ-", "inh"]]}
+{"n": 1676, "word": "buffalo", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1677, "word": "cbs", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1678, "word": "conviction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1679, "word": "corrupt", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1680, "word": "cow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1681, "word": "curve", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1682, "word": "duration", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1683, "word": "eddie", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1684, "word": "emily", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1685, "word": "fifteen", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1686, "word": "ga", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1687, "word": "grandmother", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1688, "word": "harsh", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1689, "word": "horn", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1690, "word": "hurry", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1691, "word": "immune", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1692, "word": "inflation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1693, "word": "inspection", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1694, "word": "install", "verdict": "incomplete", "problem": "Text continues from Medieval Latin īnstallō to stallum, Frankish *stall, Proto-Germanic *stallaz and Proto-Indo-European *stel-.", "fix": [["enm", "installen", "inh"], ["fro", "installer", "bor"], ["la-med", "īnstallō", "bor"], ["la-med", "stallum", "inh"], ["frk", "*stall", "bor"], ["gem-pro", "*stallaz", "inh"], ["ine-pro", "*stel-", "inh"]]}
+{"n": 1695, "word": "instruction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1696, "word": "intensity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1697, "word": "inventory", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1698, "word": "invitation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1699, "word": "judicial", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1700, "word": "justify", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1701, "word": "kyle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1702, "word": "lean", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1703, "word": "lecture", "verdict": "incomplete", "problem": "Medieval/Late Latin lectura is stated between Middle English and Latin lectus but left out.", "fix": [["enm", "lecture", "inh"], ["la-med", "lectura", "bor"], ["la", "lectus", "inh"], ["la", "legō", "inh"]]}
+{"n": 1704, "word": "logical", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1705, "word": "mason", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1706, "word": "meaningful", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1707, "word": "migration", "verdict": "incomplete", "problem": "Text gives Latin migrātiō as the source of Middle French migration, which is left out.", "fix": [["frm", "migration", "bor"], ["la", "migrātiō", "inh"], ["la", "migrō", "inh"]]}
+{"n": 1708, "word": "missile", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1709, "word": "nancy", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1710, "word": "norman", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1711, "word": "northwest", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1712, "word": "organ", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1713, "word": "patrol", "verdict": "incomplete", "problem": "Old French patrouiller and patte are stated between patrouille and Vulgar Latin *patta but left out.", "fix": [["fr", "patrouille", "bor"], ["fro", "patrouille", "inh"], ["fro", "patrouiller", "inh"], ["fro", "patte", "inh"], ["la-vul", "*patta", "inh"], ["frk", "*patta", "bor"], ["gem-pro", "*paþjaną", "inh"], ["ine-pro", "*(s)pent-", "inh?"]]}
+{"n": 1714, "word": "pearl", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1715, "word": "peer", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1716, "word": "pepper", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1717, "word": "pig", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1718, "word": "pile", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1719, "word": "plug", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1720, "word": "provision", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1721, "word": "rod", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1722, "word": "scream", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1723, "word": "statistical", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1724, "word": "sweat", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1725, "word": "syrian", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1726, "word": "tattoo", "verdict": "wrong-step", "problem": "Text says a borrowing from a Polynesian language, e.g. Samoan tatau; Tahitian is not mentioned.", "fix": [["en", "tattaow", "inh"], ["Samoan", "tatau", "bor"]]}
+{"n": 1727, "word": "teenage", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1728, "word": "thunder", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1729, "word": "tragedy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1730, "word": "trauma", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1731, "word": "vincent", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1732, "word": "wrestling", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1733, "word": "accordance", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1734, "word": "acquire", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1735, "word": "activist", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1736, "word": "alike", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1737, "word": "applicable", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1738, "word": "arrow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1739, "word": "availability", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1740, "word": "aw", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1741, "word": "ba", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1742, "word": "bend", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1743, "word": "boundary", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1744, "word": "breach", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1745, "word": "cabin", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1746, "word": "cage", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1747, "word": "chancellor", "verdict": "incomplete", "problem": "Text continues from Latin cancellī to cancellus, cancer, Proto-Italic *karkros and PIE *(s)ker-.", "fix": [["enm", "chaunceler", "inh"], ["fro", "cancelier", "bor"], ["la-lat", "cancellārius", "bor"], ["la", "cancellī", "inh"], ["la", "cancer", "inh"], ["itc-pro", "*karkros", "inh"], ["ine-pro", "*(s)ker-", "inh~"]]}
+{"n": 1748, "word": "closet", "verdict": "incomplete", "problem": "Text continues: Old French closet from clos, from Latin clausum.", "fix": [["enm", "closet", "inh"], ["fro", "closet", "bor"], ["fro", "clos", "inh"], ["la", "clausum", "inh"]]}
+{"n": 1749, "word": "combine", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1750, "word": "companion", "verdict": "incomplete", "problem": "Text continues from Old French compaignon to Late Latin compāniōn-, Frankish *galaibo and Proto-Germanic *gahlaibô.", "fix": [["enm", "companion", "inh"], ["fro", "compaignon", "bor"], ["la-lat", "compāniōn-", "inh"], ["frk", "*galaibo", "cal"], ["gem-pro", "*gahlaibô", "inh"]]}
+{"n": 1751, "word": "consciousness", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1752, "word": "consultant", "verdict": "wrong-step", "problem": "Shown Latin form consulto is not in the text; text says French consulter from Latin cōnsultāre, from cōnsulere.", "fix": [["fr", "consultant", "bor"], ["fr", "consulter", "inh"], ["la", "cōnsultāre", "inh"], ["la", "cōnsulere", "inh"]]}
+{"n": 1753, "word": "controller", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1754, "word": "courtesy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1755, "word": "cuba", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1756, "word": "disc", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1757, "word": "eagle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1758, "word": "embassy", "verdict": "incomplete", "problem": "Text continues from Late Latin ambactia to Proto-Germanic, Gaulish, Proto-Celtic and PIE.", "fix": [["frm", "ambassee", "bor"], ["fro", "ambascee", "inh"], ["roa-oit", "ambasciata", "bor"], ["pro", "ambaissada", "bor"], ["la-lat", "ambactia", "bor"], ["gem-pro", "*ambahtiją", "bor"], ["Gaulish", "ambaxtos", "bor"], ["cel-pro", "*ambaxtos", "inh"], ["ine-pro", "*h₂m̥bʰi-h₂eǵ-", "inh"]]}
+{"n": 1759, "word": "flexible", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1760, "word": "goodness", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1761, "word": "guilt", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1762, "word": "haven", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1763, "word": "helicopter", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1764, "word": "homework", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1765, "word": "iconic", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1766, "word": "keen", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1767, "word": "kenya", "verdict": "wrong-step", "problem": "Text lists several competing theories for the name of Mount Kenya; app presents one (Kikuyu) as settled.", "fix": {"note": "From the name of Mount Kenya, about which several theories exist (e.g. Kikuyu kere nyaga 'white mountain', Kamba kii nyaa 'ostrich mountain', Kikuyu kĩrĩma 'mountain').", "kind": "note"}}
+{"n": 1768, "word": "lesser", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1769, "word": "lip", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1770, "word": "mandatory", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1771, "word": "mechanics", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1772, "word": "mere", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1773, "word": "miracle", "verdict": "incomplete", "problem": "Text gives Latin mīror and mīrus between mīrāculum and PIE, but chain jumps directly to PIE.", "fix": [["enm", "miracle", "inh"], ["fro", "miracle", "bor"], ["la", "mīrāculum", "inh"], ["la", "mīror", "inh"], ["la", "mīrus", "inh"], ["ine-pro", "*(s)meyh₂-", "inh"]]}
+{"n": 1774, "word": "mud", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1775, "word": "murphy", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1776, "word": "nathan", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1777, "word": "observation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1778, "word": "owe", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1779, "word": "phenomenon", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1780, "word": "pittsburgh", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1781, "word": "playoff", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1782, "word": "precise", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1783, "word": "profession", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1784, "word": "prospect", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1785, "word": "protective", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1786, "word": "publisher", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1787, "word": "putin", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1788, "word": "reportedly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1789, "word": "retreat", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1790, "word": "rookie", "verdict": "wrong-step", "problem": "Text gives several competing possible origins (recruit + -ie, rook + -ie, Dutch broekie, Irish rúca); app presents Dutch broekie as the sole source.", "fix": {"note": "Thought to be an alteration of recruit + -ie, or from rook + -ie; other possible origins are Dutch broekie or Irish rúca.", "kind": "note"}}
+{"n": 1791, "word": "sandwich", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 1792, "word": "separation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1793, "word": "sexually", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1794, "word": "ski", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1795, "word": "skilled", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1796, "word": "sterling", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 1797, "word": "surgeon", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1798, "word": "theft", "verdict": "incomplete", "problem": "Old English þīefþ is stated between Middle English and Proto-West Germanic but left out.", "fix": [["enm", "theft", "inh"], ["ang", "þīefþ", "inh"], ["gmw-pro", "*þiubīþu", "inh"], ["gem-pro", "*þiubīþō", "inh"]]}
+{"n": 1799, "word": "valve", "verdict": "correct", "problem": "", "fix": null}
+{"n": 1800, "word": "visa", "verdict": "correct", "problem": "", "fix": null}

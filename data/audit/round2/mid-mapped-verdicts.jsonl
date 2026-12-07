@@ -1,0 +1,206 @@
+{"word":"bc","base":"because","verdict":"doubtful","problem":"Chat abbreviation of because, not the same entry","fix":"own entry"}
+{"word":"auto","base":"automatic","verdict":"wrong-word","problem":"auto is its own word (car/short for automobile), not a form of automatic","fix":"own entry"}
+{"word":"alan","base":"alaunt","verdict":"wrong-word","problem":"First name Alan is not the rare word alaunt","fix":"own entry"}
+{"word":"math","base":"mathematics","verdict":"doubtful","problem":"Clipped form of mathematics, an everyday word of its own","fix":"own entry"}
+{"word":"gym","base":"gymnasium","verdict":"doubtful","problem":"Clipped form, everyday word of its own","fix":"own entry"}
+{"word":"ny","base":"nigh","verdict":"wrong-word","problem":"NY (New York) is not nigh","fix":"own entry"}
+{"word":"op","base":"opponent","verdict":"wrong-word","problem":"op is not opponent (op-ed, operation etc.)","fix":"own entry"}
+{"word":"vegas","base":"vega","verdict":"wrong-word","problem":"Vegas (city) is not the star Vega","fix":"own entry"}
+{"word":"trans","base":"trans*","verdict":"doubtful","problem":"Prefix/adjective mapped to a wildcard entry","fix":"own entry"}
+{"word":"ap","base":"anteroposterior","verdict":"wrong-word","problem":"Abbreviation unrelated to everyday use (AP, Associated Press)","fix":"own entry"}
+{"word":"allen","base":"alaunt","verdict":"wrong-word","problem":"Name Allen is not the rare word alaunt","fix":"own entry"}
+{"word":"sec","base":"second","verdict":"doubtful","problem":"Informal clipping of second","fix":"own entry"}
+{"word":"iv","base":"intravenous","verdict":"wrong-word","problem":"Roman numeral/abbreviation, not intravenous in everyday sense","fix":"own entry"}
+{"word":"pp","base":"pee-pee","verdict":"wrong-word","problem":"pp is the abbreviation for pages, not pee-pee","fix":"own entry"}
+{"word":"phil","base":"phil.","verdict":"wrong-word","problem":"Phil is a first name/abbreviation, not the dotted abbreviation","fix":"own entry"}
+{"word":"cd","base":"cross-dress","verdict":"wrong-word","problem":"cd is compact disc, not cross-dress","fix":"own entry"}
+{"word":"headquarters","base":"headquarter","verdict":"doubtful","problem":"Headquarters is the standard form, singular headquarter is rare","fix":"own entry"}
+{"word":"rep","base":"reputation","verdict":"wrong-word","problem":"rep means representative/repetition, a word of its own","fix":"own entry"}
+{"word":"maria","base":"mare","verdict":"wrong-word","problem":"Maria is a name; mare is different","fix":"own entry"}
+{"word":"il","base":"interleukin","verdict":"wrong-word","problem":"Abbreviation (Illinois/Italian), not interleukin","fix":"own entry"}
+{"word":"ongoing","base":"ongo","verdict":"wrong-word","problem":"ongoing is an adjective; ongo is not a real base","fix":"own entry"}
+{"word":"jon","base":"john","verdict":"doubtful","problem":"Name variant of Jon, not the toilet word john","fix":"own entry"}
+{"word":"sean","base":"seine","verdict":"wrong-word","problem":"Name Sean is not seine (fishing net)","fix":"own entry"}
+{"word":"sa","base":"sinoatrial","verdict":"wrong-word","problem":"Abbreviation unrelated to sinoatrial in everyday use","fix":"own entry"}
+{"word":"dec","base":"decrement","verdict":"wrong-word","problem":"dec is December, not decrement","fix":"own entry"}
+{"word":"las","base":"la","verdict":"doubtful","problem":"Spanish article las (and Las Vegas), not la","fix":"own entry"}
+{"word":"wherever","base":"where","verdict":"doubtful","problem":"wherever is a separate word from where","fix":"own entry"}
+{"word":"classical","base":"classical music","verdict":"doubtful","problem":"Adjective mapped to a phrase","fix":"classical"}
+{"word":"exam","base":"examination","verdict":"doubtful","problem":"Clipped form, everyday word of its own","fix":"own entry"}
+{"word":"hd","base":"head","verdict":"wrong-word","problem":"hd is high definition, not head","fix":"own entry"}
+{"word":"va","base":"virginia","verdict":"wrong-word","problem":"va is an abbreviation, not Virginia in everyday sense","fix":"own entry"}
+{"word":"ac","base":"acre","verdict":"wrong-word","problem":"ac is air conditioning/AC, not acre","fix":"own entry"}
+{"word":"des","base":"de","verdict":"wrong-word","problem":"des is a French article, not a form of de","fix":"own entry"}
+{"word":"dj","base":"disc jockey","verdict":"doubtful","problem":"Abbreviation mapped to a phrase","fix":"own entry"}
+{"word":"leo","base":"leotard","verdict":"wrong-word","problem":"Leo is a name/zodiac sign, not leotard","fix":"own entry"}
+{"word":"furthermore","base":"further","verdict":"wrong-word","problem":"furthermore is a separate adverb","fix":"own entry"}
+{"word":"settings","base":"set","verdict":"doubtful","problem":"Plural of setting, not of set","fix":"setting"}
+{"word":"shed","base":"woodshed","verdict":"wrong-word","problem":"shed is an everyday word; woodshed is a different word","fix":"own entry"}
+{"word":"com","base":"committee","verdict":"wrong-word","problem":"com is .com/commerce, not committee","fix":"own entry"}
+{"word":"evans","base":"evan","verdict":"wrong-word","problem":"Evans is a surname, not the name Evan","fix":"own entry"}
+{"word":"lightning","base":"lighten","verdict":"wrong-word","problem":"lightning is a different word from lighten","fix":"own entry"}
+{"word":"cia","base":"cha","verdict":"wrong-word","problem":"CIA is an agency, not cha","fix":"own entry"}
+{"word":"hr","base":"haryana","verdict":"wrong-word","problem":"hr is hour/human resources, not Haryana","fix":"own entry"}
+{"word":"md","base":"maryland","verdict":"wrong-word","problem":"md is doctor/Maryland abbreviation, not an everyday form","fix":"own entry"}
+{"word":"th","base":"the","verdict":"wrong-word","problem":"th is an ordinal suffix, not the","fix":"own entry"}
+{"word":"pr","base":"paraná","verdict":"wrong-word","problem":"pr is public relations, not Paraná","fix":"own entry"}
+{"word":"beings","base":"be","verdict":"doubtful","problem":"Plural noun of being, not the verb be","fix":"being"}
+{"word":"bored","base":"bear","verdict":"wrong-word","problem":"bored is from bore, not bear","fix":"bore"}
+{"word":"bits","base":"bite","verdict":"wrong-word","problem":"bits is the plural of bit, not bite","fix":"bit"}
+{"word":"basement","base":"semi-basement","verdict":"wrong-word","problem":"basement is the base word, not a form of semi-basement","fix":"own entry"}
+{"word":"parliamentary","base":"parliamentary train","verdict":"wrong-word","problem":"Adjective mapped to an odd phrase entry","fix":"own entry"}
+{"word":"sc","base":"subcosta","verdict":"wrong-word","problem":"Abbreviation unrelated to subcosta in everyday use","fix":"own entry"}
+{"word":"hiv","base":"human immunodeficiency virus","verdict":"doubtful","problem":"Abbreviation mapped to its phrase","fix":"own entry"}
+{"word":"savings","base":"save","verdict":"doubtful","problem":"savings is a noun of its own (plural of saving)","fix":"saving"}
+{"word":"gm","base":"gold master","verdict":"wrong-word","problem":"gm is an abbreviation (gram, general manager), not gold master","fix":"own entry"}
+{"word":"maine","base":"main","verdict":"wrong-word","problem":"Maine (US state) is not main","fix":"own entry"}
+{"word":"cc","base":"chapter","verdict":"wrong-word","problem":"cc is carbon copy/cubic centimetre, not chapter","fix":"own entry"}
+{"word":"lt","base":"leukotriene","verdict":"wrong-word","problem":"Abbreviation unrelated to leukotriene in everyday use","fix":"own entry"}
+{"word":"zoo","base":"zoophile","verdict":"wrong-word","problem":"zoo is an everyday word, not a form of zoophile","fix":"own entry"}
+{"word":"hp","base":"horsepower","verdict":"doubtful","problem":"Abbreviation (also Hewlett-Packard, Harry Potter)","fix":"own entry"}
+{"word":"mt","base":"microtubule","verdict":"wrong-word","problem":"mt is Mount/abbreviation, not microtubule","fix":"own entry"}
+{"word":"stuart","base":"stewart","verdict":"wrong-word","problem":"Stuart is a distinct name from Stewart","fix":"own entry"}
+{"word":"um","base":"mmm","verdict":"wrong-word","problem":"um is a filler word, not mmm","fix":"own entry"}
+{"word":"ios","base":"io","verdict":"wrong-word","problem":"iOS is the operating system, not Io","fix":"own entry"}
+{"word":"pete","base":"peter","verdict":"doubtful","problem":"Pete is a nickname/name, own entry","fix":"own entry"}
+{"word":"sri","base":"shri","verdict":"doubtful","problem":"Honorific variant, own entry (also Sri Lanka)","fix":"own entry"}
+{"word":"rd","base":"road","verdict":"doubtful","problem":"Abbreviation mapped to road","fix":"own entry"}
+{"word":"les","base":"let's","verdict":"wrong-word","problem":"les is not let's","fix":"own entry"}
+{"word":"ss","base":"s","verdict":"wrong-word","problem":"ss is an abbreviation (SS, steamship), not s","fix":"own entry"}
+{"word":"carlos","base":"carlo","verdict":"wrong-word","problem":"Carlos is a different name from Carlo","fix":"own entry"}
+{"word":"fl","base":"florida","verdict":"wrong-word","problem":"fl is an abbreviation (fl. oz, FL), not Florida in everyday sense","fix":"own entry"}
+{"word":"jeans","base":"jean","verdict":"doubtful","problem":"jeans is its own word (trousers); jean is rare fabric","fix":"own entry"}
+{"word":"rogers","base":"roger","verdict":"wrong-word","problem":"Rogers is a surname, not the word roger","fix":"own entry"}
+{"word":"todd","base":"tod","verdict":"wrong-word","problem":"Todd is a name, tod is a rare word","fix":"own entry"}
+{"word":"acknowledged","base":"acknowledg","verdict":"wrong-word","problem":"Base is a truncated non-word","fix":"acknowledge"}
+{"word":"hughes","base":"howells","verdict":"wrong-word","problem":"Different surnames","fix":"own entry"}
+{"word":"kg","base":"kindergarten","verdict":"wrong-word","problem":"kg is kilogram, not kindergarten","fix":"own entry"}
+{"word":"imagined","base":"imagin","verdict":"wrong-word","problem":"Base is a truncated non-word","fix":"imagine"}
+{"word":"bio","base":"biography","verdict":"doubtful","problem":"Clipped form of biography/biology","fix":"own entry"}
+{"word":"ab","base":"abort","verdict":"wrong-word","problem":"ab is an abbreviation (abdominal, Alberta), not abort","fix":"own entry"}
+{"word":"btw","base":"between","verdict":"wrong-word","problem":"btw means by the way, not between","fix":"own entry"}
+{"word":"chile","base":"chili","verdict":"wrong-word","problem":"Chile is the country; chili is a pepper","fix":"own entry"}
+{"word":"holmes","base":"holme","verdict":"wrong-word","problem":"Holmes is a surname, holme is a rare word","fix":"own entry"}
+{"word":"nc","base":"nitrocellulose","verdict":"wrong-word","problem":"Abbreviation unrelated to nitrocellulose in everyday use","fix":"own entry"}
+{"word":"spam","base":"spam account","verdict":"wrong-word","problem":"spam is its own word, not the phrase spam account","fix":"own entry"}
+{"word":"sophisticated","base":"sophisticate","verdict":"doubtful","problem":"Everyday adjective with a different sense from rare verb","fix":"own entry"}
+{"word":"cum","base":"come","verdict":"wrong-word","problem":"cum is a different word (Latin preposition/vulgar)","fix":"own entry"}
+{"word":"brooks","base":"brook","verdict":"doubtful","problem":"Mostly a surname/name; plural of brook is rare","fix":"own entry"}
+{"word":"edwards","base":"edward","verdict":"wrong-word","problem":"Edwards is a surname, not the name Edward","fix":"own entry"}
+{"word":"pt","base":"point","verdict":"wrong-word","problem":"pt is an abbreviation (pint, patient, part), not point","fix":"own entry"}
+{"word":"rt","base":"retweet","verdict":"doubtful","problem":"Abbreviation, own meaning","fix":"own entry"}
+{"word":"gps","base":"group","verdict":"wrong-word","problem":"GPS is the navigation system, not group","fix":"own entry"}
+{"word":"sr","base":"senior","verdict":"doubtful","problem":"Abbreviation mapped to senior","fix":"own entry"}
+{"word":"bs","base":"b","verdict":"wrong-word","problem":"bs is an abbreviation (bullshit/Bachelor of Science), not b","fix":"own entry"}
+{"word":"duncan","base":"donegan","verdict":"wrong-word","problem":"Duncan is a name unrelated to Donegan","fix":"own entry"}
+{"word":"nbc","base":"nuclear","verdict":"wrong-word","problem":"NBC is a TV network, not nuclear","fix":"own entry"}
+{"word":"pending","base":"pend","verdict":"doubtful","problem":"pending is an everyday adjective/preposition; pend is rare","fix":"own entry"}
+{"word":"ps","base":"p","verdict":"wrong-word","problem":"ps is postscript, not p","fix":"own entry"}
+{"word":"tl","base":"timeline","verdict":"wrong-word","problem":"tl is an abbreviation (TL;DR etc.), not timeline","fix":"own entry"}
+{"word":"gov","base":"government","verdict":"doubtful","problem":"Abbreviation mapped to government","fix":"own entry"}
+{"word":"roses","base":"rise","verdict":"wrong-word","problem":"roses is the plural of rose (flower), not rise","fix":"rose"}
+{"word":"tx","base":"texas","verdict":"wrong-word","problem":"tx is an abbreviation (TX, transmit), not Texas in everyday sense","fix":"own entry"}
+{"word":"exams","base":"examination","verdict":"doubtful","problem":"Clipped form, everyday word of its own","fix":"exam"}
+{"word":"flour","base":"flower","verdict":"wrong-word","problem":"flour and flower are different words","fix":"own entry"}
+{"word":"mc","base":"minecraft","verdict":"wrong-word","problem":"mc is an abbreviation (MC, master of ceremonies)","fix":"own entry"}
+{"word":"cr","base":"creditor","verdict":"wrong-word","problem":"cr is an abbreviation, not creditor","fix":"own entry"}
+{"word":"founding","base":"find","verdict":"wrong-word","problem":"founding comes from found (establish), not find","fix":"found"}
+{"word":"goddamn","base":"damn","verdict":"doubtful","problem":"Separate expletive word","fix":"own entry"}
+{"word":"reynolds","base":"reynold","verdict":"wrong-word","problem":"Reynolds is a surname, not a name Reynold","fix":"own entry"}
+{"word":"stevens","base":"steven","verdict":"wrong-word","problem":"Stevens is a surname, not Steven","fix":"own entry"}
+{"word":"bryan","base":"brian","verdict":"wrong-word","problem":"Bryan is a name distinct from Brian","fix":"own entry"}
+{"word":"cyber","base":"cyber-","verdict":"doubtful","problem":"Word mapped to its prefix form","fix":"own entry"}
+{"word":"glenn","base":"glen","verdict":"wrong-word","problem":"Glenn is a name, glen is a valley","fix":"own entry"}
+{"word":"ph","base":"phot","verdict":"wrong-word","problem":"ph is an abbreviation (pH, phone), not phot","fix":"own entry"}
+{"word":"hes","base":"he","verdict":"wrong-word","problem":"hes is he's, not he","fix":"he's"}
+{"word":"rapper","base":"music","verdict":"wrong-word","problem":"rapper is an everyday word of its own, not music","fix":"own entry"}
+{"word":"ag","base":"august","verdict":"wrong-word","problem":"ag is an abbreviation (agriculture, silver), not August","fix":"own entry"}
+{"word":"ch","base":"i","verdict":"wrong-word","problem":"ch is an abbreviation (chapter, church), not i","fix":"own entry"}
+{"word":"ref","base":"referee","verdict":"doubtful","problem":"Clipped form, also reference","fix":"own entry"}
+{"word":"wang","base":"whang","verdict":"wrong-word","problem":"Wang is a surname, not whang","fix":"own entry"}
+{"word":"barnes","base":"barne","verdict":"wrong-word","problem":"Barnes is a surname; barne is not a word","fix":"own entry"}
+{"word":"prep","base":"preposition","verdict":"doubtful","problem":"Clipped form, also preparation","fix":"own entry"}
+{"word":"risky","base":"risqué","verdict":"wrong-word","problem":"risky comes from risk, not risqué","fix":"risk"}
+{"word":"alot","base":"allot","verdict":"wrong-word","problem":"alot is a misspelling of a lot, not allot","fix":"own entry"}
+{"word":"andrews","base":"andrew","verdict":"wrong-word","problem":"Andrews is a surname, not Andrew","fix":"own entry"}
+{"word":"bore","base":"bear","verdict":"doubtful","problem":"bore is also a verb/noun of its own (to bore), not only past of bear","fix":"own entry"}
+{"word":"davies","base":"davy","verdict":"wrong-word","problem":"Davies is a surname, not Davy","fix":"own entry"}
+{"word":"han","base":"have","verdict":"wrong-word","problem":"Han is a name/ethnic group, not have","fix":"own entry"}
+{"word":"ibm","base":"intercontinental ballistic missile","verdict":"wrong-word","problem":"IBM is the company, mapped to an unrelated expansion","fix":"own entry"}
+{"word":"pac","base":"pack","verdict":"wrong-word","problem":"pac is an abbreviation (political action committee), not pack","fix":"own entry"}
+{"word":"ins","base":"in","verdict":"doubtful","problem":"ins is a noun (ins and outs), different from in","fix":"own entry"}
+{"word":"joey","base":"joey word","verdict":"wrong-word","problem":"Joey (name/young kangaroo) mapped to a non-word","fix":"own entry"}
+{"word":"su","base":"xu","verdict":"wrong-word","problem":"su is not xu","fix":"own entry"}
+{"word":"yay","base":"yea","verdict":"wrong-word","problem":"yay is an interjection of its own","fix":"own entry"}
+{"word":"gb","base":"gbit","verdict":"wrong-word","problem":"gb is gigabyte/Great Britain","fix":"own entry"}
+{"word":"mod","base":"modification","verdict":"doubtful","problem":"Clipped form with own senses (mod, mods)","fix":"own entry"}
+{"word":"sophie","base":"sophy","verdict":"wrong-word","problem":"Sophie is a name, not sophy","fix":"own entry"}
+{"word":"armstrong","base":"armstrong gun","verdict":"wrong-word","problem":"Armstrong is a surname/name, not the gun","fix":"own entry"}
+{"word":"champ","base":"champion","verdict":"doubtful","problem":"Clipped form, also verb champ","fix":"own entry"}
+{"word":"cs","base":"c","verdict":"wrong-word","problem":"cs is an abbreviation, not c","fix":"own entry"}
+{"word":"epa","base":"eicosapentaenoic acid","verdict":"wrong-word","problem":"EPA is the Environmental Protection Agency in everyday use","fix":"own entry"}
+{"word":"eva","base":"ever","verdict":"wrong-word","problem":"Eva is a name, not ever","fix":"own entry"}
+{"word":"ra","base":"rah","verdict":"wrong-word","problem":"ra is an abbreviation/Egyptian god, not rah","fix":"own entry"}
+{"word":"theres","base":"there","verdict":"doubtful","problem":"theres is there's, a contraction","fix":"there's"}
+{"word":"bikes","base":"bicycle","verdict":"doubtful","problem":"bike is an everyday word of its own","fix":"bike"}
+{"word":"hopkins","base":"hopkin","verdict":"wrong-word","problem":"Hopkins is a surname","fix":"own entry"}
+{"word":"mvp","base":"most vexing parse","verdict":"wrong-word","problem":"MVP is most valuable player","fix":"own entry"}
+{"word":"td","base":"today","verdict":"wrong-word","problem":"td is touchdown/abbreviation, not today","fix":"own entry"}
+{"word":"willie","base":"willy","verdict":"wrong-word","problem":"Willie is a name, not willy","fix":"own entry"}
+{"word":"beatles","base":"beatle","verdict":"doubtful","problem":"Beatles is the band name","fix":"own entry"}
+{"word":"bomber","base":"bomber jacket","verdict":"wrong-word","problem":"bomber is the aircraft/person; jacket is a specific phrase","fix":"own entry"}
+{"word":"bt","base":"biotite","verdict":"wrong-word","problem":"bt is an abbreviation (British Telecom), not biotite","fix":"own entry"}
+{"word":"dem","base":"them","verdict":"wrong-word","problem":"dem is dialect/abbreviation (Democrat), not them","fix":"own entry"}
+{"word":"dm","base":"diabetes mellitus","verdict":"wrong-word","problem":"dm is direct message, not diabetes mellitus","fix":"own entry"}
+{"word":"gp","base":"group","verdict":"wrong-word","problem":"gp is general practitioner, not group","fix":"own entry"}
+{"word":"med","base":"medical","verdict":"doubtful","problem":"Clipped form","fix":"own entry"}
+{"word":"pg","base":"postgraduate","verdict":"wrong-word","problem":"pg is parental guidance/abbreviation","fix":"own entry"}
+{"word":"pl","base":"plural","verdict":"wrong-word","problem":"pl is an abbreviation (plural/Poland/PL)","fix":"own entry"}
+{"word":"teddy","base":"teddy bear","verdict":"doubtful","problem":"Teddy is a name and a clipped form","fix":"own entry"}
+{"word":"whats","base":"what","verdict":"doubtful","problem":"whats is what's, a contraction","fix":"what's"}
+{"word":"yemen","base":"yeman","verdict":"wrong-word","problem":"Yemen is a country, yeman is not a word","fix":"own entry"}
+{"word":"reuters","base":"reuter","verdict":"wrong-word","problem":"Reuters is a news agency","fix":"own entry"}
+{"word":"abs","base":"abort","verdict":"wrong-word","problem":"abs is abdominals/absolute value, not abort","fix":"own entry"}
+{"word":"nsa","base":"no strings attached","verdict":"wrong-word","problem":"NSA is the National Security Agency in everyday use","fix":"own entry"}
+{"word":"pickup","base":"pickup truck","verdict":"doubtful","problem":"pickup is its own word","fix":"own entry"}
+{"word":"yourselves","base":"you","verdict":"doubtful","problem":"Reflexive of the plural you; base should be yourself","fix":"yourself"}
+{"word":"comp","base":"complimentary","verdict":"wrong-word","problem":"comp is an abbreviation (compensation, competition, computer)","fix":"own entry"}
+{"word":"lp","base":"loop","verdict":"wrong-word","problem":"lp is an abbreviation (long-playing record), not loop","fix":"own entry"}
+{"word":"bb","base":"baby","verdict":"doubtful","problem":"bb is an abbreviation (baby/bb gun)","fix":"own entry"}
+{"word":"dee","base":"d","verdict":"doubtful","problem":"Dee is a name; also letter D spelling","fix":"own entry"}
+{"word":"dems","base":"them","verdict":"wrong-word","problem":"dems is Democrats/dialect, not them","fix":"own entry"}
+{"word":"que","base":"barbeque","verdict":"wrong-word","problem":"que is a Spanish/French word, not barbeque","fix":"own entry"}
+{"word":"sox","base":"sock","verdict":"doubtful","problem":"Sox is team name/variant spelling","fix":"own entry"}
+{"word":"calif","base":"caliph","verdict":"wrong-word","problem":"calif is abbreviation of California in common use","fix":"own entry"}
+{"word":"ce","base":"cee","verdict":"wrong-word","problem":"ce is Common Era/abbreviation, not cee","fix":"own entry"}
+{"word":"katherine","base":"catherine","verdict":"doubtful","problem":"Name variant, own entry","fix":"own entry"}
+{"word":"vr","base":"virtual reality","verdict":"doubtful","problem":"Abbreviation mapped to a phrase","fix":"own entry"}
+{"word":"nm","base":"never mind","verdict":"wrong-word","problem":"nm is nanometre or 'never mind' slang, mapped oddly","fix":"own entry"}
+{"word":"alt","base":"alternate","verdict":"doubtful","problem":"Clipped form with own senses","fix":"own entry"}
+{"word":"bulgarian","base":"bulgarian split squat","verdict":"wrong-word","problem":"Bulgarian is the nationality/language","fix":"own entry"}
+{"word":"jill","base":"gill","verdict":"wrong-word","problem":"Jill is a name, not gill","fix":"own entry"}
+{"word":"promo","base":"promotion","verdict":"doubtful","problem":"Clipped form","fix":"own entry"}
+{"word":"qb","base":"quarterback","verdict":"doubtful","problem":"Abbreviation mapped to quarterback","fix":"own entry"}
+{"word":"rodgers","base":"rodger","verdict":"wrong-word","problem":"Rodgers is a surname","fix":"own entry"}
+{"word":"submarine","base":"submarine sandwich","verdict":"wrong-word","problem":"submarine is the vessel; sandwich is a specific phrase","fix":"own entry"}
+{"word":"allan","base":"alaunt","verdict":"wrong-word","problem":"Name Allan is not alaunt","fix":"own entry"}
+{"word":"amp","base":"ampere","verdict":"doubtful","problem":"amp is also amplifier, clipped form","fix":"own entry"}
+{"word":"carroll","base":"carol","verdict":"wrong-word","problem":"Carroll is a surname, not carol","fix":"own entry"}
+{"word":"lyon","base":"lion","verdict":"wrong-word","problem":"Lyon is a French city, not lion","fix":"own entry"}
+{"word":"microwave","base":"microwave oven","verdict":"doubtful","problem":"microwave is its own word","fix":"own entry"}
+{"word":"modi","base":"modus","verdict":"wrong-word","problem":"Modi is a name, not modus","fix":"own entry"}
+{"word":"ops","base":"opponent","verdict":"wrong-word","problem":"ops is operations, not opponent","fix":"own entry"}
+{"word":"bf","base":"boyfriend","verdict":"doubtful","problem":"Abbreviation","fix":"own entry"}
+{"word":"bombers","base":"bomber jacket","verdict":"wrong-word","problem":"bombers is the plural of bomber","fix":"bomber"}
+{"word":"cp","base":"codepage","verdict":"wrong-word","problem":"cp is an abbreviation, not codepage","fix":"own entry"}
+{"word":"iso","base":"isomorphism","verdict":"wrong-word","problem":"ISO is a standards body, not isomorphism","fix":"own entry"}
+{"word":"johnston","base":"johnson","verdict":"wrong-word","problem":"Johnston is a distinct surname","fix":"own entry"}
+{"word":"mls","base":"millilitre","verdict":"doubtful","problem":"mls is mixed (MLS league, millilitres)","fix":"own entry"}
+{"word":"res","base":"re","verdict":"wrong-word","problem":"res is not a form of re","fix":"own entry"}
+{"word":"jung","base":"djong","verdict":"wrong-word","problem":"Jung is a surname","fix":"own entry"}
+{"word":"mb","base":"megabyte","verdict":"doubtful","problem":"Abbreviation","fix":"own entry"}
+{"word":"soo","base":"sow","verdict":"wrong-word","problem":"soo is a spelling of so, not sow","fix":"own entry"}
+{"word":"carrie","base":"carry","verdict":"wrong-word","problem":"Carrie is a name, not carry","fix":"own entry"}
+{"word":"db","base":"database","verdict":"doubtful","problem":"Abbreviation (also decibel)","fix":"own entry"}
+{"word":"ff","base":"forfeit","verdict":"wrong-word","problem":"ff is an abbreviation (fast forward, following), not forfeit","fix":"own entry"}
+{"word":"lowered","base":"low","verdict":"wrong-word","problem":"lowered is from the verb lower, not the adjective low","fix":"lower"}

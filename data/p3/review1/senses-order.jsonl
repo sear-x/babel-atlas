@@ -1,0 +1,25 @@
+{"w":"like","order":[1,0],"why":"like as preposition/conjunction (like this, such as) is commoner in running text than the verb"}
+{"w":"kind","order":[1,0],"why":"kind of / a kind of / all kinds of is commoner than the adjective"}
+{"w":"march","order":[1,0],"labels":{"1":"the month of March"},"why":"the month (in March) outnumbers the verb in running text"}
+{"w":"cost","order":[1,0],"why":"the noun (the cost of) is commoner than the verb"}
+{"w":"rest","order":[2,0,1],"why":"the rest (the remainder) is by far the commonest use"}
+{"w":"lack","order":[1,0],"why":"lack of (noun) is far commoner than the verb"}
+{"w":"fat","order":[1,0],"why":"the noun (fat in food, body fat, low-fat) is commoner than the adjective"}
+{"w":"firm","order":[1,0],"why":"firm as a company is very frequent in news, slightly ahead of the adjective"}
+{"w":"handle","order":[1,0],"why":"the verb (handle a problem) is commoner than the part you hold"}
+{"w":"vice","order":[1,0],"labels":{"1":"deputy or next in rank (vice president)"},"why":"vice president / vice chair dominate running text; label was too narrow"}
+{"w":"tip","order":[2,0,1,3],"why":"tip as a useful hint (tips, top tips) is the commonest use"}
+{"w":"java","order":[1,0],"labels":{"1":"the Indonesian island, or the programming language"},"why":"Java (language/island) is commoner than coffee; label covered only part of the sense"}
+{"w":"cape","order":[1,0],"why":"Cape Town, Cape Cod, Cape of Good Hope: headland use is commoner than the cloak"}
+{"w":"tap","order":[1,0],"why":"the verb (tap here, tap into) is commoner in messages and news than the faucet"}
+{"w":"shed","order":[1,0],"why":"the verb (shed jobs, shed light, shed tears) is commoner than the outbuilding"}
+{"w":"deal","labels":{"0":"to handle or trade; an agreement","1":"an amount (a great deal)"},"why":"deal:n2 also covers the noun an agreement; labels made neutral"}
+{"w":"post","labels":{"0":"an upright pole; to put up a notice"},"why":"old label mixed in online publishing, which is not what this source covers; kept to the pole and its notice use"}
+{"w":"present","labels":{"1":"a gift; to give or show formally"},"why":"old label 'a gift or to show' mixed two meanings; the source covers the noun gift and the verb present"}
+{"w":"calling","labels":{"0":"present participle of call"},"why":"clearer label"}
+{"w":"opening","labels":{"1":"present participle of open"},"why":"clearer label"}
+{"w":"lay","labels":{"1":"past tense of lie (to rest flat)"},"why":"tells apart from lay (to put down) and the other lie"}
+{"w":"drone","labels":{"1":"to make a low humming sound"},"why":"label did not match the verb pos"}
+{"w":"bark","labels":{"0":"the sharp sound a dog makes; to make it"},"why":"label was a bare noun phrase on a verb entry and left out the noun use"}
+{"w":"press","labels":{"1":"the news media; a printing or pressing machine"},"why":"old label was circular (a press)"}
+{"w":"rose","order":[1,0],"why":"build session, planner's review A3: rose as the past of rise (prices rose, she rose) is commoner in running text than the flower; a/the rose and the rose bush still take the flower by the context rules"}

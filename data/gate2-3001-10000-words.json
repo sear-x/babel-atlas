@@ -1,0 +1,2089 @@
+{
+ "_about": "Seeded sample (seed 20261215) of 100 words from ranks 3001-10000, drawn after fixing stopped.",
+ "words": [
+  {
+   "rank": 3022,
+   "word": "highway",
+   "base": "highway",
+   "chain": [
+    [
+     "enm",
+     "heiȝwai",
+     "inh"
+    ],
+    [
+     "ang",
+     "hēahweġ",
+     "inh",
+     "main road, highway"
+    ]
+   ]
+  },
+  {
+   "rank": 3090,
+   "word": "rescue",
+   "base": "rescue",
+   "chain": [
+    [
+     "enm",
+     "rescouen",
+     "inh"
+    ],
+    [
+     "fro",
+     "rescoure",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 3126,
+   "word": "gate",
+   "base": "gate",
+   "chain": [
+    [
+     "enm",
+     "gate",
+     "inh"
+    ],
+    [
+     "ang",
+     "ġeat",
+     "inh"
+    ],
+    [
+     "gmw-pro",
+     "*gat",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*gatą",
+     "inh",
+     "hole, opening"
+    ]
+   ]
+  },
+  {
+   "rank": 3288,
+   "word": "respectively",
+   "base": "respectively",
+   "chain": [
+    [
+     "en",
+     "respective",
+     "root",
+     "respective + -ly"
+    ],
+    [
+     "la-med",
+     "respectivus",
+     "bor"
+    ],
+    [
+     "la",
+     "respectus",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 3314,
+   "word": "dave",
+   "base": "dave",
+   "chain": {
+    "note": "A short form of the given name David.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 3458,
+   "word": "jane",
+   "base": "jane",
+   "chain": [
+    [
+     "fr",
+     "Jeanne",
+     "bor"
+    ],
+    [
+     "frm",
+     "Jehanne",
+     "inh"
+    ],
+    [
+     "la-med",
+     "Johanna",
+     "bor"
+    ],
+    [
+     "la",
+     "Ioanna",
+     "inh"
+    ],
+    [
+     "grc",
+     "Ἰωάννα",
+     "bor"
+    ],
+    [
+     "he",
+     "יוֹחָנָה",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 3571,
+   "word": "decent",
+   "base": "decent",
+   "chain": [
+    [
+     "frm",
+     "décent",
+     "bor"
+    ],
+    [
+     "ine-pro",
+     "*deḱ-",
+     "inh~",
+     "to take, accept, to receive, greet, be suitable"
+    ]
+   ]
+  },
+  {
+   "rank": 3585,
+   "word": "hopes",
+   "base": "hopes",
+   "chain": [
+    [
+     "enm",
+     "hope",
+     "inh"
+    ],
+    [
+     "ang",
+     "hopa",
+     "inh",
+     "hope, expectation"
+    ]
+   ]
+  },
+  {
+   "rank": 3614,
+   "word": "sudden",
+   "base": "sudden",
+   "chain": [
+    [
+     "enm",
+     "sodeyn",
+     "inh"
+    ],
+    [
+     "xno",
+     "sodein",
+     "inh"
+    ],
+    [
+     "fro",
+     "sodain",
+     "inh"
+    ],
+    [
+     "la-vul",
+     "*subitānus",
+     "inh"
+    ],
+    [
+     "la",
+     "subitāneus",
+     "inh"
+    ],
+    [
+     "la",
+     "subitus",
+     "inh"
+    ],
+    [
+     "la",
+     "subīre",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 3625,
+   "word": "atlantic",
+   "base": "atlantic",
+   "chain": [
+    [
+     "enm",
+     "Atlantyke",
+     "inh"
+    ],
+    [
+     "la",
+     "ā̆tlanticus",
+     "bor"
+    ],
+    [
+     "grc",
+     "Ἀτλαντικός",
+     "bor",
+     "Atlantean, of Atlas"
+    ]
+   ]
+  },
+  {
+   "rank": 3696,
+   "word": "berlin",
+   "base": "berlin",
+   "chain": {
+    "note": "From the name of the German capital city Berlin, where it was invented in the 17th century.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 4054,
+   "word": "parks",
+   "base": "park",
+   "chain": [
+    [
+     "enm",
+     "park",
+     "inh"
+    ],
+    [
+     "fro",
+     "parc",
+     "bor",
+     "livestock pen"
+    ],
+    [
+     "la-med",
+     "parcus",
+     "bor"
+    ],
+    [
+     "frk",
+     "*parruk",
+     "bor",
+     "enclosure, pen, fence"
+    ]
+   ]
+  },
+  {
+   "rank": 4087,
+   "word": "ads",
+   "base": "ad",
+   "chain": {
+    "note": "Clipping of advertisement.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 4094,
+   "word": "bones",
+   "base": "bone",
+   "chain": [
+    [
+     "enm",
+     "bon",
+     "inh"
+    ],
+    [
+     "ang",
+     "bān",
+     "inh",
+     "bone, tusk; the bone of a limb"
+    ],
+    [
+     "gem-pro",
+     "*bainą",
+     "inh",
+     "bone"
+    ],
+    [
+     "gem-pro",
+     "*bainaz",
+     "inh",
+     "straight"
+    ],
+    [
+     "ine-pro",
+     "*bʰeyh₂-",
+     "inh?",
+     "to hit, strike, beat"
+    ]
+   ]
+  },
+  {
+   "rank": 4210,
+   "word": "packed",
+   "base": "packed",
+   "chain": [
+    [
+     "enm",
+     "pakken",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 4307,
+   "word": "celebrity",
+   "base": "celebrity",
+   "chain": [
+    [
+     "enm",
+     "celebritē",
+     "inh"
+    ],
+    [
+     "fro",
+     "celebrite",
+     "bor"
+    ],
+    [
+     "la",
+     "celēbritās",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 4342,
+   "word": "lifestyle",
+   "base": "lifestyle",
+   "chain": {
+    "note": "Formed in English from life + style.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 4581,
+   "word": "ruined",
+   "base": "ruin",
+   "chain": [
+    [
+     "enm",
+     "ruyne",
+     "inh"
+    ],
+    [
+     "fro",
+     "ruine",
+     "bor"
+    ],
+    [
+     "la",
+     "ruīna",
+     "inh",
+     "overthrow, ruin"
+    ],
+    [
+     "la",
+     "ruō",
+     "inh",
+     "to fall down, tumble, sink in ruin, rush"
+    ]
+   ]
+  },
+  {
+   "rank": 4663,
+   "word": "signature",
+   "base": "signature",
+   "chain": [
+    [
+     "frm",
+     "signature",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 4764,
+   "word": "actively",
+   "base": "actively",
+   "chain": [
+    [
+     "enm",
+     "actyvely",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 4882,
+   "word": "custody",
+   "base": "custody",
+   "chain": [
+    [
+     "la",
+     "custōdia",
+     "bor",
+     "a keeping, watch, guard, prison"
+    ],
+    [
+     "la",
+     "custōs",
+     "inh",
+     "a keeper, watchman, guard"
+    ]
+   ]
+  },
+  {
+   "rank": 4925,
+   "word": "reserves",
+   "base": "reserve",
+   "chain": [
+    [
+     "fro",
+     "reserver",
+     "bor"
+    ],
+    [
+     "la",
+     "reservō",
+     "inh",
+     "to reserve, retain"
+    ]
+   ]
+  },
+  {
+   "rank": 5057,
+   "word": "chronic",
+   "base": "chronic",
+   "chain": [
+    [
+     "fro",
+     "cronike",
+     "bor"
+    ],
+    [
+     "la",
+     "chronicus",
+     "inh"
+    ],
+    [
+     "grc",
+     "χρονικός",
+     "bor",
+     "of time"
+    ],
+    [
+     "grc",
+     "χρόνος",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5084,
+   "word": "influenced",
+   "base": "influence",
+   "chain": [
+    [
+     "enm",
+     "influence",
+     "inh"
+    ],
+    [
+     "fro",
+     "influence",
+     "bor"
+    ],
+    [
+     "la-med",
+     "īnfluentia",
+     "bor"
+    ],
+    [
+     "la",
+     "īnfluēns",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5103,
+   "word": "privilege",
+   "base": "privilege",
+   "chain": [
+    [
+     "enm",
+     "privilege",
+     "inh"
+    ],
+    [
+     "xno",
+     "privilege",
+     "bor"
+    ],
+    [
+     "la",
+     "prīvilēgium",
+     "inh",
+     "ordinance or law against or in favor of an individual"
+    ]
+   ]
+  },
+  {
+   "rank": 5108,
+   "word": "regards",
+   "base": "regard",
+   "chain": [
+    [
+     "enm",
+     "regard",
+     "inh"
+    ],
+    [
+     "xno",
+     "reguard",
+     "bor"
+    ],
+    [
+     "xno",
+     "regarder",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5224,
+   "word": "trace",
+   "base": "trace",
+   "chain": [
+    [
+     "enm",
+     "trace",
+     "inh"
+    ],
+    [
+     "fro",
+     "trace",
+     "bor",
+     "an outline, track, trace"
+    ]
+   ]
+  },
+  {
+   "rank": 5244,
+   "word": "bias",
+   "base": "bias",
+   "chain": [
+    [
+     "frm",
+     "biais",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 5406,
+   "word": "thai",
+   "base": "thai",
+   "chain": [
+    [
+     "th",
+     "ไทย",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 5479,
+   "word": "planes",
+   "base": "plane",
+   "chain": {
+    "note": "Clipping of airplane/aeroplane.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 5484,
+   "word": "reaches",
+   "base": "reach",
+   "chain": [
+    [
+     "enm",
+     "rechen",
+     "inh"
+    ],
+    [
+     "ang",
+     "rǣċan",
+     "inh",
+     "to reach"
+    ],
+    [
+     "gmw-pro",
+     "*raikijan",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*raikijaną",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*Hreyǵ-",
+     "inh",
+     "to bind, reach"
+    ]
+   ]
+  },
+  {
+   "rank": 5531,
+   "word": "classroom",
+   "base": "classroom",
+   "chain": {
+    "note": "Formed in English from class + room.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 5690,
+   "word": "thunder",
+   "base": "thunder",
+   "chain": [
+    [
+     "enm",
+     "thunder",
+     "inh"
+    ],
+    [
+     "ang",
+     "þunor",
+     "inh",
+     "thunder"
+    ],
+    [
+     "gmw-pro",
+     "*þunr",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*þunraz",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*(s)ten-",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5725,
+   "word": "cuba",
+   "base": "cuba",
+   "chain": [
+    [
+     "es",
+     "Cuba",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 5731,
+   "word": "eagle",
+   "base": "eagle",
+   "chain": [
+    [
+     "enm",
+     "egle",
+     "inh"
+    ],
+    [
+     "xno",
+     "egle",
+     "bor"
+    ],
+    [
+     "fro",
+     "aigle",
+     "inh"
+    ],
+    [
+     "la",
+     "aquila",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5837,
+   "word": "juan",
+   "base": "juan",
+   "chain": [
+    [
+     "cmn",
+     "卷",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 5854,
+   "word": "reflected",
+   "base": "reflect",
+   "chain": [
+    [
+     "fro",
+     "reflect",
+     "bor",
+     "to bend back, turn back"
+    ],
+    [
+     "la",
+     "reflectō",
+     "inh",
+     "to reflect"
+    ]
+   ]
+  },
+  {
+   "rank": 5857,
+   "word": "resume",
+   "base": "resume",
+   "chain": [
+    [
+     "frm",
+     "resumer",
+     "bor"
+    ],
+    [
+     "la",
+     "resumere",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 5961,
+   "word": "urge",
+   "base": "urge",
+   "chain": [
+    [
+     "la",
+     "urgeō",
+     "bor",
+     "urge"
+    ]
+   ]
+  },
+  {
+   "rank": 6241,
+   "word": "shaking",
+   "base": "shake",
+   "chain": [
+    [
+     "enm",
+     "schaken",
+     "inh"
+    ],
+    [
+     "ang",
+     "sċeacan",
+     "inh"
+    ],
+    [
+     "gmw-pro",
+     "*skakan",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*skakaną",
+     "inh",
+     "to shake, swing, escape"
+    ],
+    [
+     "ine-pro",
+     "*(s)keg-",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6338,
+   "word": "penny",
+   "base": "penny",
+   "chain": [
+    [
+     "enm",
+     "peny",
+     "inh"
+    ],
+    [
+     "ang",
+     "peniġ",
+     "inh"
+    ],
+    [
+     "gmw-pro",
+     "*panning",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*panningaz",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6345,
+   "word": "publishers",
+   "base": "publisher",
+   "chain": [
+    [
+     "en",
+     "publish",
+     "root",
+     "publish + -er"
+    ],
+    [
+     "enm",
+     "publicen",
+     "inh"
+    ],
+    [
+     "fro",
+     "publier",
+     "bor"
+    ],
+    [
+     "la",
+     "publicare",
+     "inh",
+     "to make public, show or tell to the people, make known, declare, also (and earlier) confiscate for public use"
+    ],
+    [
+     "la",
+     "publicus",
+     "inh",
+     "pertaining to the people, public"
+    ]
+   ]
+  },
+  {
+   "rank": 6380,
+   "word": "ambulance",
+   "base": "ambulance",
+   "chain": [
+    [
+     "fr",
+     "ambulance",
+     "bor"
+    ],
+    [
+     "la",
+     "ambulō",
+     "inh",
+     "to walk; to go about"
+    ]
+   ]
+  },
+  {
+   "rank": 6428,
+   "word": "insisted",
+   "base": "insist",
+   "chain": [
+    [
+     "frm",
+     "insister",
+     "bor"
+    ],
+    [
+     "la",
+     "īnsistō",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6510,
+   "word": "dresses",
+   "base": "dress",
+   "chain": [
+    [
+     "enm",
+     "dressen",
+     "inh"
+    ],
+    [
+     "fro",
+     "dresser",
+     "bor"
+    ],
+    [
+     "la-lat",
+     "*dīrēctiāre",
+     "bor",
+     "to guide, direct"
+    ],
+    [
+     "la",
+     "dīrēctus",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6685,
+   "word": "soda",
+   "base": "soda",
+   "chain": [
+    [
+     "it",
+     "soda",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 6717,
+   "word": "cloth",
+   "base": "cloth",
+   "chain": [
+    [
+     "enm",
+     "cloth",
+     "inh"
+    ],
+    [
+     "ang",
+     "clāþ",
+     "inh",
+     "cloth, clothes, covering, sail"
+    ],
+    [
+     "gmw-pro",
+     "*klaiþ",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*klaiþą",
+     "inh",
+     "garment"
+    ],
+    [
+     "ine-pro",
+     "*gleyt-",
+     "inh?",
+     "to cling to, cleave, stick"
+    ]
+   ]
+  },
+  {
+   "rank": 6739,
+   "word": "hudson",
+   "base": "hudson",
+   "chain": {
+    "note": "Formed in English from Hudd + -son.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 6783,
+   "word": "socks",
+   "base": "socks",
+   "chain": {
+    "note": "From socks (“a cat’s paws that are a different colour from the main body”).",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 6786,
+   "word": "suited",
+   "base": "suit",
+   "chain": [
+    [
+     "enm",
+     "sute",
+     "inh"
+    ],
+    [
+     "xno",
+     "suite",
+     "bor"
+    ],
+    [
+     "fro",
+     "siute",
+     "inh"
+    ],
+    [
+     "la-vul",
+     "*sequita",
+     "inh"
+    ],
+    [
+     "la-vul",
+     "*sequere",
+     "inh"
+    ],
+    [
+     "la-vul",
+     "sequor",
+     "inh"
+    ],
+    [
+     "itc-pro",
+     "*sekʷōr",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*sékʷetor",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6789,
+   "word": "thereby",
+   "base": "thereby",
+   "chain": [
+    [
+     "enm",
+     "therby",
+     "inh"
+    ],
+    [
+     "ang",
+     "ðǣrbig",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6803,
+   "word": "accordingly",
+   "base": "accordingly",
+   "chain": [
+    [
+     "enm",
+     "acordingli",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 6975,
+   "word": "messed",
+   "base": "mess",
+   "chain": [
+    [
+     "enm",
+     "mes",
+     "inh"
+    ],
+    [
+     "ang",
+     "mēse",
+     "inh"
+    ],
+    [
+     "la-lat",
+     "mēnsa",
+     "bor",
+     "table; meal"
+    ]
+   ]
+  },
+  {
+   "rank": 6995,
+   "word": "relaxed",
+   "base": "relaxed",
+   "chain": {
+    "note": "From relax + -ed, originally after Latin relaxātus.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 7062,
+   "word": "defended",
+   "base": "defend",
+   "chain": [
+    [
+     "enm",
+     "defenden",
+     "inh"
+    ],
+    [
+     "fro",
+     "defendre",
+     "bor"
+    ],
+    [
+     "la",
+     "dēfendō",
+     "inh",
+     "to ward off"
+    ],
+    [
+     "itc-pro",
+     "*fendō",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*gʷʰen-",
+     "inh~"
+    ]
+   ]
+  },
+  {
+   "rank": 7169,
+   "word": "facilitate",
+   "base": "facilitate",
+   "chain": [
+    [
+     "fr",
+     "faciliter",
+     "bor",
+     "facilitate"
+    ],
+    [
+     "la",
+     "facilis",
+     "inh~"
+    ]
+   ]
+  },
+  {
+   "rank": 7175,
+   "word": "generating",
+   "base": "generate",
+   "chain": [
+    [
+     "la",
+     "generō",
+     "bor",
+     "with English -ate"
+    ]
+   ]
+  },
+  {
+   "rank": 7236,
+   "word": "steep",
+   "base": "steep",
+   "chain": [
+    [
+     "enm",
+     "steep",
+     "inh"
+    ],
+    [
+     "ang",
+     "stēap",
+     "inh",
+     "high"
+    ],
+    [
+     "gem-pro",
+     "*staupaz",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*(s)tewp-",
+     "inh",
+     "to push, stick"
+    ]
+   ]
+  },
+  {
+   "rank": 7307,
+   "word": "mistaken",
+   "base": "mistake",
+   "chain": [
+    [
+     "enm",
+     "mistaken",
+     "inh"
+    ],
+    [
+     "non",
+     "mistaka",
+     "bor",
+     "to take in error, to miscarry"
+    ]
+   ]
+  },
+  {
+   "rank": 7555,
+   "word": "spa",
+   "base": "spa",
+   "chain": [
+    [
+     "la",
+     "spargō",
+     "bor~?",
+     "to scatter, sprinkle, or moisten"
+    ]
+   ]
+  },
+  {
+   "rank": 7633,
+   "word": "feast",
+   "base": "feast",
+   "chain": [
+    [
+     "enm",
+     "feeste",
+     "inh"
+    ],
+    [
+     "fro",
+     "feste",
+     "bor"
+    ],
+    [
+     "la-lat",
+     "festa",
+     "bor"
+    ],
+    [
+     "la",
+     "festum",
+     "inh",
+     "holiday, festival, feast"
+    ],
+    [
+     "itc-pro",
+     "*fēs-tos",
+     "inh"
+    ],
+    [
+     "ine-pro",
+     "*dʰéh₁s",
+     "inh~",
+     "god, godhead, deity"
+    ]
+   ]
+  },
+  {
+   "rank": 7641,
+   "word": "hollow",
+   "base": "hollow",
+   "chain": [
+    [
+     "enm",
+     "holowe",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 7767,
+   "word": "oppose",
+   "base": "oppose",
+   "chain": [
+    [
+     "enm",
+     "opposen",
+     "inh"
+    ],
+    [
+     "fro",
+     "opposer",
+     "bor"
+    ],
+    [
+     "la",
+     "ob + pono",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 7810,
+   "word": "unconscious",
+   "base": "unconscious",
+   "chain": [
+    [
+     "en",
+     "conscious",
+     "root",
+     "un- + conscious"
+    ],
+    [
+     "la",
+     "cōnscius",
+     "bor",
+     "conscious, conscious of guilt"
+    ]
+   ]
+  },
+  {
+   "rank": 7831,
+   "word": "berkeley",
+   "base": "berkeley",
+   "chain": [
+    [
+     "ang",
+     "beorc + lēah",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 8001,
+   "word": "lend",
+   "base": "lend",
+   "chain": [
+    [
+     "enm",
+     "lenen",
+     "inh"
+    ],
+    [
+     "ang",
+     "lǣnan",
+     "inh",
+     "to lend; give, grant, lease"
+    ],
+    [
+     "gmw-pro",
+     "*laihnijan",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*laihnijaną",
+     "inh",
+     "to loan"
+    ],
+    [
+     "ine-pro",
+     "*leykʷ-",
+     "inh",
+     "to leave, leave over"
+    ]
+   ]
+  },
+  {
+   "rank": 8014,
+   "word": "oakland",
+   "base": "oakland",
+   "chain": [
+    [
+     "en",
+     "oak",
+     "root",
+     "oak + -land"
+    ],
+    [
+     "enm",
+     "ake",
+     "inh"
+    ],
+    [
+     "ang",
+     "aac",
+     "inh"
+    ],
+    [
+     "gmw-pro",
+     "*aik",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*aiks",
+     "inh",
+     "oak"
+    ],
+    [
+     "ine-pro",
+     "*h₂eyǵ-",
+     "inh",
+     "oak"
+    ]
+   ]
+  },
+  {
+   "rank": 8060,
+   "word": "ammunition",
+   "base": "ammunition",
+   "chain": [
+    [
+     "fr",
+     "amunition",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 8260,
+   "word": "monument",
+   "base": "monument",
+   "chain": [
+    [
+     "enm",
+     "monument",
+     "inh"
+    ],
+    [
+     "fro",
+     "monument",
+     "bor"
+    ],
+    [
+     "la",
+     "monumentum",
+     "inh",
+     "memorial, monument, tomb"
+    ],
+    [
+     "la",
+     "monēre",
+     "inh",
+     "to remind"
+    ]
+   ]
+  },
+  {
+   "rank": 8517,
+   "word": "militia",
+   "base": "militia",
+   "chain": [
+    [
+     "la",
+     "mīlitia",
+     "bor",
+     "army, military force/service"
+    ],
+    [
+     "la",
+     "mīles",
+     "inh",
+     "soldier"
+    ]
+   ]
+  },
+  {
+   "rank": 8626,
+   "word": "marshal",
+   "base": "marshal",
+   "chain": [
+    [
+     "enm",
+     "marschal",
+     "inh"
+    ],
+    [
+     "xno",
+     "mareschal",
+     "bor",
+     "farrier; military commander"
+    ],
+    [
+     "la-med",
+     "mariscalcus",
+     "bor",
+     "groom, army commander, court dignitary"
+    ],
+    [
+     "frk",
+     "*marhaskalk",
+     "bor"
+    ],
+    [
+     "gmw-pro",
+     "*marh",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 8663,
+   "word": "salon",
+   "base": "salon",
+   "chain": [
+    [
+     "fr",
+     "salon",
+     "bor",
+     "reception room"
+    ],
+    [
+     "it",
+     "salone",
+     "bor",
+     "large hall"
+    ],
+    [
+     "lng",
+     "sala",
+     "bor",
+     "room, house, entrance hall"
+    ],
+    [
+     "gem-pro",
+     "*salą",
+     "inh",
+     "dwelling, house, hall"
+    ],
+    [
+     "ine-pro",
+     "*sel-",
+     "inh",
+     "human settlement, village, dwelling"
+    ]
+   ]
+  },
+  {
+   "rank": 8731,
+   "word": "fulfill",
+   "base": "fulfill",
+   "chain": [
+    [
+     "enm",
+     "fulfillen",
+     "inh"
+    ],
+    [
+     "ang",
+     "fullfyllan",
+     "inh",
+     "to fill full"
+    ]
+   ]
+  },
+  {
+   "rank": 8770,
+   "word": "nonprofit",
+   "base": "nonprofit",
+   "chain": [
+    [
+     "en",
+     "profit",
+     "root",
+     "non- + profit"
+    ],
+    [
+     "enm",
+     "profit",
+     "inh"
+    ],
+    [
+     "fro",
+     "profit",
+     "bor"
+    ],
+    [
+     "la",
+     "prōfectus",
+     "inh",
+     "advance, progress, growth, increase, profit"
+    ],
+    [
+     "la",
+     "proficiō",
+     "inh",
+     "to go forward, advance, make progress, be profitable or useful"
+    ]
+   ]
+  },
+  {
+   "rank": 8786,
+   "word": "relay",
+   "base": "relay",
+   "chain": [
+    [
+     "frm",
+     "relai",
+     "bor",
+     "reserve pack of hounds"
+    ],
+    [
+     "frm",
+     "relaier",
+     "inh",
+     "to exchange tired animals for fresh"
+    ],
+    [
+     "fro",
+     "relaier",
+     "inh",
+     "to leave behind"
+    ]
+   ]
+  },
+  {
+   "rank": 8796,
+   "word": "snakes",
+   "base": "snake",
+   "chain": [
+    [
+     "enm",
+     "snake",
+     "inh"
+    ],
+    [
+     "ang",
+     "snaca",
+     "inh",
+     "snake, serpent, reptile"
+    ],
+    [
+     "gmw-pro",
+     "*snakō",
+     "inh",
+     "slider, snake"
+    ],
+    [
+     "gmw-pro",
+     "*snakan",
+     "inh",
+     "to creep, slide"
+    ]
+   ]
+  },
+  {
+   "rank": 8840,
+   "word": "cakes",
+   "base": "cake",
+   "chain": [
+    [
+     "enm",
+     "cake",
+     "inh"
+    ],
+    [
+     "non",
+     "kaka",
+     "bor",
+     "cake"
+    ],
+    [
+     "gem-pro",
+     "*kakǭ",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 8870,
+   "word": "gasoline",
+   "base": "gasoline",
+   "chain": [
+    [
+     "el",
+     "ἔλαιον",
+     "bor",
+     "oil, olive oil"
+    ],
+    [
+     "el",
+     "ἐλαία",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 8896,
+   "word": "mlb",
+   "base": "mlb",
+   "chain": {
+    "note": "Short for Major League Baseball.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 9030,
+   "word": "sellers",
+   "base": "seller",
+   "chain": [
+    [
+     "enm",
+     "seller",
+     "inh"
+    ],
+    [
+     "ang",
+     "*sellere",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 9042,
+   "word": "supplier",
+   "base": "supplier",
+   "chain": [
+    [
+     "en",
+     "supply",
+     "root",
+     "supply + -er"
+    ],
+    [
+     "enm",
+     "supplien",
+     "inh"
+    ],
+    [
+     "fro",
+     "soupleer",
+     "bor"
+    ],
+    [
+     "la",
+     "suppleo",
+     "inh",
+     "to fill up, make full, complete, supply"
+    ]
+   ]
+  },
+  {
+   "rank": 9079,
+   "word": "breakthrough",
+   "base": "breakthrough",
+   "chain": {
+    "note": "Formed in English from break + through.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 9126,
+   "word": "imagery",
+   "base": "imagery",
+   "chain": [
+    [
+     "enm",
+     "ymagerie",
+     "inh"
+    ],
+    [
+     "frm",
+     "imagerie",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 9214,
+   "word": "accounted",
+   "base": "accounted",
+   "chain": [
+    [
+     "fro",
+     "acounter",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 9345,
+   "word": "timothy",
+   "base": "timothy",
+   "chain": {
+    "note": "Named after Timothy Hanson, who carried the seed from New England to Maryland about 1720.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 9406,
+   "word": "forwards",
+   "base": "forward",
+   "chain": [
+    [
+     "enm",
+     "foreward",
+     "inh"
+    ],
+    [
+     "ang",
+     "foreweard",
+     "inh",
+     "forward, inclined to the front, fore, early, former"
+    ],
+    [
+     "gem-pro",
+     "*fura-",
+     "inh",
+     "fore-"
+    ]
+   ]
+  },
+  {
+   "rank": 9432,
+   "word": "memo",
+   "base": "memo",
+   "chain": [
+    [
+     "en",
+     "memorandum",
+     "root",
+     "clipping of memorandum"
+    ],
+    [
+     "la",
+     "memorandum",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 9452,
+   "word": "pupil",
+   "base": "pupil",
+   "chain": [
+    [
+     "enm",
+     "pupille",
+     "inh"
+    ],
+    [
+     "xno",
+     "pupille",
+     "bor",
+     "orphan"
+    ],
+    [
+     "la",
+     "pūpillus",
+     "inh",
+     "orphan, minor"
+    ]
+   ]
+  },
+  {
+   "rank": 9493,
+   "word": "admitting",
+   "base": "admit",
+   "chain": [
+    [
+     "enm",
+     "admitten",
+     "inh"
+    ],
+    [
+     "fro",
+     "admettre",
+     "bor"
+    ],
+    [
+     "la",
+     "admittō",
+     "inh",
+     "to allow entrance, inlet"
+    ]
+   ]
+  },
+  {
+   "rank": 9525,
+   "word": "crow",
+   "base": "crow",
+   "chain": [
+    [
+     "enm",
+     "crowe",
+     "inh"
+    ],
+    [
+     "ang",
+     "crāwe",
+     "inh"
+    ],
+    [
+     "gmw-pro",
+     "*krāā",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*krēǭ",
+     "inh"
+    ],
+    [
+     "gem-pro",
+     "*krēaną",
+     "inh",
+     "to crow"
+    ]
+   ]
+  },
+  {
+   "rank": 9537,
+   "word": "eternity",
+   "base": "eternity",
+   "chain": [
+    [
+     "enm",
+     "eternyte",
+     "inh"
+    ],
+    [
+     "fro",
+     "eternité",
+     "bor"
+    ],
+    [
+     "la",
+     "aeternitās",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 9614,
+   "word": "trent",
+   "base": "trent",
+   "chain": [
+    [
+     "enm",
+     "Trent",
+     "inh"
+    ],
+    [
+     "ang",
+     "Trēonte",
+     "inh"
+    ],
+    [
+     "cel-pro",
+     "*tri-sent(o)-on-ā-",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 9715,
+   "word": "megan",
+   "base": "megan",
+   "chain": [
+    [
+     "cy",
+     "Megan",
+     "bor"
+    ]
+   ]
+  },
+  {
+   "rank": 9748,
+   "word": "rhode",
+   "base": "rhode",
+   "chain": [
+    [
+     "enm",
+     "Rode",
+     "inh"
+    ],
+    [
+     "ang",
+     "rod",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 9772,
+   "word": "yr",
+   "base": "yr",
+   "chain": [
+    [
+     "ang",
+     "ȳr",
+     "bor"
+    ],
+    [
+     "non",
+     "ýr",
+     "bor?"
+    ]
+   ]
+  },
+  {
+   "rank": 9785,
+   "word": "balcony",
+   "base": "balcony",
+   "chain": [
+    [
+     "it",
+     "balcone",
+     "bor",
+     "balcony, floor-length window"
+    ],
+    [
+     "lng",
+     "*balk",
+     "bor"
+    ],
+    [
+     "gem-pro",
+     "*balkô",
+     "inh",
+     "beam"
+    ],
+    [
+     "ine-pro",
+     "*bʰelǵ-",
+     "inh",
+     "beam, pile, prop"
+    ]
+   ]
+  },
+  {
+   "rank": 9820,
+   "word": "euros",
+   "base": "euro",
+   "chain": {
+    "note": "Name chosen in a public contest for the new European currency (technically a neologism, reportedly coined 1995 by Germain Pirlot); it alludes to Europe.",
+    "kind": "note"
+   }
+  },
+  {
+   "rank": 9888,
+   "word": "shouted",
+   "base": "shout",
+   "chain": [
+    [
+     "enm",
+     "shouten",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 9914,
+   "word": "variant",
+   "base": "variant",
+   "chain": [
+    [
+     "fro",
+     "variant",
+     "bor"
+    ],
+    [
+     "la",
+     "variāns",
+     "inh"
+    ]
+   ]
+  },
+  {
+   "rank": 9935,
+   "word": "bravo",
+   "base": "bravo",
+   "chain": [
+    [
+     "it",
+     "bravo",
+     "bor"
+    ]
+   ]
+  }
+ ]
+}

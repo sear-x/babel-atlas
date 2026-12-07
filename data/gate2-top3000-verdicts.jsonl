@@ -1,0 +1,150 @@
+{"n": 1, "word": "it", "verdict": "correct", "problem": "", "fix": null}
+{"n": 2, "word": "or", "verdict": "wrong-step", "problem": "Old English āþor is only the source of the contracted 'other' part; the Proto-Germanic *efþau line comes via Middle English oththe from Old English oþþe", "fix": [["enm","or","inh"],["ang","oþþe","inh"],["gem-pro","*efþau","inh","or"]]}
+{"n": 3, "word": "get", "verdict": "correct", "problem": "", "fix": null}
+{"n": 4, "word": "over", "verdict": "correct", "problem": "", "fix": null}
+{"n": 5, "word": "any", "verdict": "incomplete", "problem": "Text continues: Proto-Germanic *ainagaz from Proto-Germanic *ainaz (one), but chain stops at *ainagaz", "fix": [["enm","any","inh"],["ang","ǣniġ","inh"],["gmw-pro","*ainīg","inh"],["gem-pro","*ainagaz","inh"],["gem-pro","*ainaz","inh","one"]]}
+{"n": 6, "word": "back", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 7, "word": "much", "verdict": "correct", "problem": "", "fix": null}
+{"n": 8, "word": "did", "verdict": "correct", "problem": "", "fix": null}
+{"n": 9, "word": "many", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 10, "word": "thing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 11, "word": "business", "verdict": "correct", "problem": "", "fix": null}
+{"n": 12, "word": "body", "verdict": "correct", "problem": "", "fix": null}
+{"n": 13, "word": "air", "verdict": "correct", "problem": "", "fix": null}
+{"n": 14, "word": "friend", "verdict": "correct", "problem": "", "fix": null}
+{"n": 15, "word": "either", "verdict": "incomplete", "problem": "Compound: text has Proto-West Germanic *aiw + *gahwaþar; chain shows only *aiw", "fix": [["enm","either","inh"],["ang","ǣġhwæþer","inh"],["gmw-pro","*aiw","inh"],["gmw-pro","*gahwaþar","inh"]]}
+{"n": 16, "word": "taken", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 17, "word": "buy", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 18, "word": "minutes", "verdict": "correct", "problem": "", "fix": null}
+{"n": 19, "word": "act", "verdict": "correct", "problem": "", "fix": null}
+{"n": 20, "word": "former", "verdict": "correct", "problem": "", "fix": null}
+{"n": 21, "word": "baby", "verdict": "correct", "problem": "", "fix": null}
+{"n": 22, "word": "played", "verdict": "correct", "problem": "", "fix": null}
+{"n": 23, "word": "america", "verdict": "correct", "problem": "", "fix": null}
+{"n": 24, "word": "project", "verdict": "incomplete", "problem": "Text says prōiectus is the participle of prōiciō; chain stops at prōiectus", "fix": [["la","prōiectus","bor"],["la","prōiciō","inh","throw forth"]]}
+{"n": 25, "word": "film", "verdict": "correct", "problem": "", "fix": null}
+{"n": 26, "word": "problems", "verdict": "correct", "problem": "", "fix": null}
+{"n": 27, "word": "member", "verdict": "correct", "problem": "", "fix": null}
+{"n": 28, "word": "brought", "verdict": "correct", "problem": "", "fix": null}
+{"n": 29, "word": "themselves", "verdict": "correct", "problem": "", "fix": null}
+{"n": 30, "word": "mom", "verdict": "correct", "problem": "", "fix": null}
+{"n": 31, "word": "attack", "verdict": "correct", "problem": "", "fix": null}
+{"n": 32, "word": "damn", "verdict": "correct", "problem": "", "fix": null}
+{"n": 33, "word": "entire", "verdict": "correct", "problem": "", "fix": null}
+{"n": 34, "word": "considered", "verdict": "correct", "problem": "", "fix": null}
+{"n": 35, "word": "door", "verdict": "correct", "problem": "", "fix": null}
+{"n": 36, "word": "michael", "verdict": "correct", "problem": "", "fix": null}
+{"n": 37, "word": "paper", "verdict": "correct", "problem": "", "fix": null}
+{"n": 38, "word": "practice", "verdict": "correct", "problem": "", "fix": null}
+{"n": 39, "word": "ten", "verdict": "correct", "problem": "", "fix": null}
+{"n": 40, "word": "mine", "verdict": "incomplete", "problem": "Text has a Gaulish step between Late Latin mina and Proto-Celtic *meinis, which the chain skips without marking", "fix": [["fro","mine","bor"],["la-lat","mina","bor"],["Gaulish","","bor"],["cel-pro","*meinis","inh","ore, metal"]]}
+{"n": 41, "word": "seeing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 42, "word": "tonight", "verdict": "correct", "problem": "", "fix": null}
+{"n": 43, "word": "write", "verdict": "correct", "problem": "", "fix": null}
+{"n": 44, "word": "century", "verdict": "correct", "problem": "", "fix": null}
+{"n": 45, "word": "ii", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 46, "word": "anti", "verdict": "wrong-step", "problem": "Text says only 'Conversion of the prefix anti- to an adjective'; Ancient Greek ἀντί is not stated in this entry", "fix": {"note": "Conversion of the prefix anti- to an adjective.", "kind": "note"}}
+{"n": 47, "word": "expect", "verdict": "incomplete", "problem": "Text continues: exspectō from ex + spectō, frequentative of speciō; chain stops at expectāre", "fix": [["la","expectāre","bor"],["la","exspectō","inh"],["la","spectō","inh"],["la","speciō","inh"]]}
+{"n": 48, "word": "pressure", "verdict": "correct", "problem": "", "fix": null}
+{"n": 49, "word": "travel", "verdict": "correct", "problem": "", "fix": null}
+{"n": 50, "word": "construction", "verdict": "correct", "problem": "", "fix": null}
+{"n": 51, "word": "movement", "verdict": "correct", "problem": "", "fix": null}
+{"n": 52, "word": "anymore", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 53, "word": "effort", "verdict": "incomplete", "problem": "Text says Vulgar Latin *exfortiō is from Latin ex + fortis; chain ends at the prefix ex and drops fortis (strong)", "fix": [["frm","effort","bor"],["fro","esfort","inh"],["la-vul","*exfortiō","inh"],["la","fortis","inh","strong"]]}
+{"n": 54, "word": "speaking", "verdict": "correct", "problem": "", "fix": null}
+{"n": 55, "word": "doctor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 56, "word": "drink", "verdict": "correct", "problem": "", "fix": null}
+{"n": 57, "word": "records", "verdict": "correct", "problem": "", "fix": null}
+{"n": 58, "word": "texas", "verdict": "correct", "problem": "", "fix": null}
+{"n": 59, "word": "challenge", "verdict": "correct", "problem": "", "fix": null}
+{"n": 60, "word": "teacher", "verdict": "correct", "problem": "", "fix": null}
+{"n": 61, "word": "uses", "verdict": "wrong-word", "problem": "Shows a note for the acronym USES (United States Employment Service); the everyday word is the plural of use and should be looked up as use", "fix": "Look up as 'use' (noun/verb), not the acronym"}
+{"n": 62, "word": "drug", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 63, "word": "weather", "verdict": "correct", "problem": "", "fix": null}
+{"n": 64, "word": "obama", "verdict": "incomplete", "problem": "Text says Mobam is itself from Luo obam (to lean or bend); chain stops at Mobam", "fix": [["luo","Mobam","bor","born with a crooked back"],["luo","obam","inh","to lean or bend"]]}
+{"n": 65, "word": "putting", "verdict": "correct", "problem": "", "fix": null}
+{"n": 66, "word": "bus", "verdict": "correct", "problem": "", "fix": null}
+{"n": 67, "word": "critical", "verdict": "correct", "problem": "", "fix": null}
+{"n": 68, "word": "village", "verdict": "incomplete", "problem": "Text says vīllāticus is ultimately from Latin villa; chain stops at vīllāticus", "fix": [["enm","village","inh"],["fro","village","bor"],["la","vīllāticus","inh"],["la","villa","inh~"]]}
+{"n": 69, "word": "soul", "verdict": "correct", "problem": "", "fix": null}
+{"n": 70, "word": "handle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 71, "word": "improve", "verdict": "correct", "problem": "", "fix": null}
+{"n": 72, "word": "customers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 73, "word": "host", "verdict": "incomplete", "problem": "Chain jumps from Latin hospitem to PIE; text has hospes, then *hostipotis compound, then PIE *gʰóstipotis, unmarked", "fix": [["enm","hoste","inh"],["fro","oste","bor"],["la","hospitem","inh"],["la","hospes","inh"],["la","*hostipotis","inh"],["ine-pro","*gʰóstipotis","inh"]]}
+{"n": 74, "word": "setting", "verdict": "correct", "problem": "", "fix": null}
+{"n": 75, "word": "managed", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 76, "word": "develop", "verdict": "correct", "problem": "", "fix": null}
+{"n": 77, "word": "responsibility", "verdict": "wrong-step", "problem": "Chain shows a borrowing from French 'origin' but the text says it was formed in English from responsible + -ity (French is modelled on the English)", "fix": {"note": "Formed in English from responsible + -ity.", "kind": "note"}}
+{"n": 78, "word": "slightly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 79, "word": "thoughts", "verdict": "correct", "problem": "", "fix": null}
+{"n": 80, "word": "breaking", "verdict": "correct", "problem": "", "fix": null}
+{"n": 81, "word": "arm", "verdict": "correct", "problem": "", "fix": null}
+{"n": 82, "word": "medicine", "verdict": "correct", "problem": "", "fix": null}
+{"n": 83, "word": "assistant", "verdict": "correct", "problem": "", "fix": null}
+{"n": 84, "word": "fantastic", "verdict": "correct", "problem": "", "fix": null}
+{"n": 85, "word": "arts", "verdict": "correct", "problem": "", "fix": null}
+{"n": 86, "word": "dick", "verdict": "incomplete", "problem": "Text says rhyming nickname for Rick, pet form of Richard; shown as a plain clipping of Richard with no Rick step", "fix": {"note": "Rhyming nickname for Rick, pet form of Richard.", "kind": "note"}}
+{"n": 87, "word": "proof", "verdict": "correct", "problem": "", "fix": null}
+{"n": 88, "word": "suit", "verdict": "correct", "problem": "", "fix": null}
+{"n": 89, "word": "behavior", "verdict": "correct", "problem": "", "fix": null}
+{"n": 90, "word": "honor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 91, "word": "tech", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 92, "word": "yellow", "verdict": "correct", "problem": "", "fix": null}
+{"n": 93, "word": "express", "verdict": "correct", "problem": "", "fix": null}
+{"n": 94, "word": "hero", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 95, "word": "scotland", "verdict": "correct", "problem": "", "fix": null}
+{"n": 96, "word": "factor", "verdict": "incomplete", "problem": "Text continues: Latin factor from factus, participle of faciō; chain stops at factor", "fix": [["enm","factour","inh"],["frm","facteur","bor"],["la","factor","inh"],["la","factus","inh"],["la","faciō","inh"]]}
+{"n": 97, "word": "grant", "verdict": "incomplete", "problem": "Text has Old French granter from a merger of garantir and earlier creanter/cranter, then assumed Medieval Latin *credentāre; the creanter step is skipped", "fix": [["enm","granten","inh"],["xno","granter","bor"],["fro","granter","inh"],["fro","creanter","inh?"],["la-med","*credentāre","inh?"],["la","credere","inh"]]}
+{"n": 98, "word": "guns", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 99, "word": "liberal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 100, "word": "loves", "verdict": "correct", "problem": "", "fix": null}
+{"n": 101, "word": "perform", "verdict": "incomplete", "problem": "Chain stops at Old French parfornir; text continues fornir, Frankish *frummjan, Proto-Germanic *frumjaną, PIE", "fix": [["enm","parformen","inh"],["xno","performer","bor"],["fro","parfornir","inh"],["fro","fornir","inh"],["frk","*frummjan","bor"],["gem-pro","*frumjaną","inh"],["ine-pro","*promo-","inh"]]}
+{"n": 102, "word": "recorded", "verdict": "correct", "problem": "", "fix": null}
+{"n": 103, "word": "maintain", "verdict": "incomplete", "problem": "manūteneō is from manū + tenēre; chain ends at manū and drops tenēre", "fix": [["enm","mayntenen","inh"],["fro","maintenir","bor"],["la-lat","manūteneō","bor"],["la","tenēre","inh","to hold"]]}
+{"n": 104, "word": "documents", "verdict": "correct", "problem": "", "fix": null}
+{"n": 105, "word": "friendly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 106, "word": "mode", "verdict": "correct", "problem": "", "fix": null}
+{"n": 107, "word": "slowly", "verdict": "correct", "problem": "", "fix": null}
+{"n": 108, "word": "opposite", "verdict": "correct", "problem": "", "fix": null}
+{"n": 109, "word": "suicide", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 110, "word": "typically", "verdict": "correct", "problem": "", "fix": null}
+{"n": 111, "word": "alcohol", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 112, "word": "bright", "verdict": "correct", "problem": "", "fix": null}
+{"n": 113, "word": "guilty", "verdict": "correct", "problem": "", "fix": null}
+{"n": 114, "word": "hundreds", "verdict": "incomplete", "problem": "Text continues: Proto-Germanic *hundaradą is from *hundą (from PIE *ḱm̥tóm) + *radą; chain stops at *hundaradą", "fix": [["enm","hundred","inh"],["ang","hundred","inh"],["gem-pro","*hundaradą","inh"],["gem-pro","*hundą","inh"],["ine-pro","*ḱm̥tóm","inh"]]}
+{"n": 115, "word": "opportunities", "verdict": "correct", "problem": "", "fix": null}
+{"n": 116, "word": "dealing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 117, "word": "extreme", "verdict": "incomplete", "problem": "Text says Latin extrēmus is the superlative of exter; chain stops at extrēmus", "fix": [["fro","extreme","bor"],["la","extrēmus","inh"],["la","exter","inh"]]}
+{"n": 118, "word": "info", "verdict": "correct", "problem": "", "fix": null}
+{"n": 119, "word": "careful", "verdict": "correct", "problem": "", "fix": null}
+{"n": 120, "word": "dollar", "verdict": "incomplete", "problem": "Text says German Taler is from earlier Joachimsthaler (Joachim + Tal); chain stops at Taler", "fix": [["nl","daler","bor"],["de","Taler","bor"],["de","Joachimsthaler","inh"]]}
+{"n": 121, "word": "enjoyed", "verdict": "correct", "problem": "", "fix": null}
+{"n": 122, "word": "folks", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 123, "word": "decades", "verdict": "correct", "problem": "", "fix": null}
+{"n": 124, "word": "kiss", "verdict": "correct", "problem": "", "fix": null}
+{"n": 125, "word": "expert", "verdict": "incomplete", "problem": "Text says Latin expertus is the participle of experior (ex- + *-perior); chain stops at expertus", "fix": [["enm","expert","inh"],["fro","expert","bor"],["la","expertus","inh"],["la","experior","inh","to try"]]}
+{"n": 126, "word": "manufacturing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 127, "word": "sleeping", "verdict": "correct", "problem": "", "fix": null}
+{"n": 128, "word": "brilliant", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 129, "word": "concert", "verdict": "incomplete", "problem": "Text says Italian concerto is deverbal from concertare; chain stops at concerto", "fix": [["fr","concert","bor"],["it","concerto","bor"],["it","concertare","inh"]]}
+{"n": 130, "word": "deputy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 131, "word": "factory", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 132, "word": "maintenance", "verdict": "correct", "problem": "", "fix": null}
+{"n": 133, "word": "championship", "verdict": "correct", "problem": "", "fix": null}
+{"n": 134, "word": "irish", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 135, "word": "fees", "verdict": "correct", "problem": "", "fix": null}
+{"n": 136, "word": "francisco", "verdict": "correct", "problem": "", "fix": null}
+{"n": 137, "word": "hidden", "verdict": "wrong-word", "problem": "Hidden is the participle of the verb hide (to conceal), but the shown history is hide = animal skin (Old English hȳd)", "fix": "Use the verb 'hide' (to put out of sight) etymology, not hide = skin"}
+{"n": 138, "word": "manchester", "verdict": "incomplete", "problem": "Chain jumps from Old English Mameċeaster to Latin castra; text has Brythonic Mamucium + Old English ċeaster (from castra)", "fix": [["ang","Mameċeaster","inh"],["Brythonic","Mamucium","bor"],["ang","ċeaster","inh","Roman fort"],["la","castra","bor","camp"]]}
+{"n": 139, "word": "regions", "verdict": "correct", "problem": "", "fix": null}
+{"n": 140, "word": "sydney", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 141, "word": "cap", "verdict": "correct", "problem": "", "fix": null}
+{"n": 142, "word": "chances", "verdict": "correct", "problem": "", "fix": null}
+{"n": 143, "word": "covers", "verdict": "correct", "problem": "", "fix": null}
+{"n": 144, "word": "lock", "verdict": "correct", "problem": "", "fix": null}
+{"n": 145, "word": "nose", "verdict": "correct", "problem": "", "fix": null}
+{"n": 146, "word": "purposes", "verdict": "incomplete", "problem": "Text continues: Old French purposer from Latin prō- + pōnere, hence prōpōnō; chain stops at purposer", "fix": [["enm","purpos","inh"],["fro","purposer","bor"],["la","prōpōnō","inh"]]}
+{"n": 147, "word": "neighborhood", "verdict": "correct", "problem": "", "fix": null}
+{"n": 148, "word": "republicans", "verdict": "wrong-step", "problem": "Shows a borrowing from French républicain, but text says formed from republic + -an, only partly after French républicain", "fix": {"note": "From republic + -an, partly after French républicain.", "kind": "note"}}
+{"n": 149, "word": "tower", "verdict": "correct", "problem": "", "fix": null}
+{"n": 150, "word": "appointment", "verdict": "correct", "problem": "", "fix": null}

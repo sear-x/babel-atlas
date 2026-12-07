@@ -1,0 +1,4 @@
+// Searches word-count partitions where equal one-word families get different rounded percentages (same rounding as src/ui/families.ts roundShares).
+function rs(values){const total=values.reduce((a,b)=>a+b,0);const exact=values.map(v=>v/total*100);const out=exact.map(Math.floor);let rest=100-out.reduce((a,b)=>a+b,0);const order=exact.map((e,i)=>[e-out[i],i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);for(const [,i] of order) if(rest-->0) out[i]++;return out;}
+function parts(n,max,cur,all){if(n==0){all.push(cur.slice());return}for(let k=Math.min(n,max);k>=1;k--){cur.push(k);parts(n-k,k,cur,all);cur.pop()}}
+for (const N of [10,11,12,13,14]){const all=[];parts(N,N,[],all);for(const p of all){const r=rs(p);const singles=r.filter((x,i)=>p[i]==1);if(singles.length>=3&&new Set(singles).size>1)console.log(N,JSON.stringify(p),JSON.stringify(r));}}

@@ -1,0 +1,637 @@
+{
+  "source": "kaikki.org-dictionary-English.jsonl.gz (Wiktextract, from the 2026-10-01 Wiktionary dump), CC BY-SA 4.0",
+  "wordsInList": 50052,
+  "coverageTop3000": {
+    "n": 3000,
+    "chain": 2836,
+    "note": 157,
+    "unknown": 5,
+    "none": 2,
+    "excludedNamesAbbr": 0,
+    "unresolved": 2,
+    "unresolvedWords": [
+      "japan",
+      "iii"
+    ],
+    "excludedWords": []
+  },
+  "coverageTop10000": {
+    "n": 10000,
+    "chain": 8916,
+    "note": 1030,
+    "unknown": 44,
+    "none": 10,
+    "excludedNamesAbbr": 0,
+    "unresolved": 10,
+    "unresolvedWords": [
+      "japan",
+      "iii",
+      "iphone",
+      "von",
+      "ipad",
+      "phd",
+      "ebay",
+      "o'clock",
+      "itunes",
+      "o'brien"
+    ],
+    "excludedWords": []
+  },
+  "coverageAll30000": {
+    "chain": 24125,
+    "note": 5411,
+    "unknown": 181,
+    "none": 283
+  },
+  "flags": {
+    "a_germanicThenRomance": [
+      0,
+      0
+    ],
+    "b_afterPIE": [
+      0,
+      0
+    ],
+    "c_unmarkedJumpToProto": [
+      0,
+      0
+    ],
+    "d_wordsInBrackets": [
+      0,
+      0
+    ],
+    "note": "[all shipped words, top 3,000]; whitelisted cases excluded"
+  },
+  "overrides": 799,
+  "gapfilled": 3,
+  "lemmas": 14737,
+  "spellingVariantPairs": 1036,
+  "shippedWords": 35165,
+  "languagesUsed": 342,
+  "missingLanguageCodes": {
+    "ilo": {
+      "name": "Ilocano",
+      "words": 4,
+      "examples": [
+        "mom",
+        "mommy",
+        "momma",
+        "stepmom"
+      ]
+    },
+    "st": {
+      "name": "Sotho",
+      "words": 3,
+      "examples": [
+        "lesotho",
+        "gauteng",
+        "lechwe"
+      ]
+    },
+    "dyu": {
+      "name": "Dyula",
+      "words": 2,
+      "examples": [
+        "mali",
+        "malian"
+      ]
+    },
+    "ae": {
+      "name": "Avestan",
+      "words": 2,
+      "examples": [
+        "mazda",
+        "helmand"
+      ]
+    },
+    "esx-inu-pro": {
+      "name": "Proto-Inuit",
+      "words": 2,
+      "examples": [
+        "inuit",
+        "igloo"
+      ]
+    },
+    "mg": {
+      "name": "Malagasy",
+      "words": 2,
+      "examples": [
+        "maki",
+        "malagasy"
+      ]
+    },
+    "rhg": {
+      "name": "Rohingya",
+      "words": 2,
+      "examples": [
+        "rohingya",
+        "rohingya"
+      ]
+    },
+    "wth": {
+      "name": "Wathaurong",
+      "words": 2,
+      "examples": [
+        "ballarat",
+        "tuan"
+      ]
+    },
+    "one": {
+      "name": "Oneida",
+      "words": 2,
+      "examples": [
+        "shenandoah",
+        "oneida"
+      ]
+    },
+    "din": {
+      "name": "Dinka",
+      "words": 2,
+      "examples": [
+        "dinka",
+        "nuer"
+      ]
+    },
+    "tli": {
+      "name": "Tlingit",
+      "words": 2,
+      "examples": [
+        "sitka",
+        "hooch"
+      ]
+    },
+    "fud": {
+      "name": "East",
+      "words": 1,
+      "examples": [
+        "japan"
+      ]
+    },
+    "phi-pro": {
+      "name": "Proto-Philippine",
+      "words": 1,
+      "examples": [
+        "gabi"
+      ]
+    },
+    "mdh": {
+      "name": "Maguindanao",
+      "words": 1,
+      "examples": [
+        "mindanao"
+      ]
+    },
+    "tk": {
+      "name": "Turkmen",
+      "words": 1,
+      "examples": [
+        "turkmenistan"
+      ]
+    },
+    "na": {
+      "name": "Nauruan",
+      "words": 1,
+      "examples": [
+        "nauru"
+      ]
+    },
+    "zle-ort": {
+      "name": "Old Ruthenian",
+      "words": 1,
+      "examples": [
+        "kharkiv"
+      ]
+    },
+    "osa": {
+      "name": "Osage",
+      "words": 1,
+      "examples": [
+        "osage"
+      ]
+    },
+    "cea": {
+      "name": "Lower Chehalis",
+      "words": 1,
+      "examples": [
+        "chinook"
+      ]
+    },
+    "ti": {
+      "name": "Tigrinya",
+      "words": 1,
+      "examples": [
+        "shiro"
+      ]
+    },
+    "khy": {
+      "name": "Ekele",
+      "words": 1,
+      "examples": [
+        "bongo"
+      ]
+    },
+    "arw": {
+      "name": "Lokono",
+      "words": 1,
+      "examples": [
+        "papaya"
+      ]
+    },
+    "kee": {
+      "name": "Eastern Keres",
+      "words": 1,
+      "examples": [
+        "zia"
+      ]
+    },
+    "ibb": {
+      "name": "Ibibio",
+      "words": 1,
+      "examples": [
+        "calypso"
+      ]
+    },
+    "apc": {
+      "name": "North Levantine Arabic",
+      "words": 1,
+      "examples": [
+        "homs"
+      ]
+    },
+    "cdo": {
+      "name": "Eastern Min",
+      "words": 1,
+      "examples": [
+        "nga"
+      ]
+    },
+    "zhx-tai": {
+      "name": "Taishanese",
+      "words": 1,
+      "examples": [
+        "hom"
+      ]
+    },
+    "sjw": {
+      "name": "Shawnee",
+      "words": 1,
+      "examples": [
+        "shawnee"
+      ]
+    },
+    "txh": {
+      "name": "Thracian",
+      "words": 1,
+      "examples": [
+        "spartacus"
+      ]
+    },
+    "lt": {
+      "name": "Lithuanian",
+      "words": 1,
+      "examples": [
+        "vilnius"
+      ]
+    },
+    "mos": {
+      "name": "Moore",
+      "words": 1,
+      "examples": [
+        "mores"
+      ]
+    },
+    "fla": {
+      "name": "Montana Salish",
+      "words": 1,
+      "examples": [
+        "missoula"
+      ]
+    },
+    "zlw-mpl": {
+      "name": "Middle Polish",
+      "words": 1,
+      "examples": [
+        "cossack"
+      ]
+    },
+    "zle-muk": {
+      "name": "Middle Ukrainian",
+      "words": 1,
+      "examples": [
+        "cossack"
+      ]
+    },
+    "qwm": {
+      "name": "Kipchak",
+      "words": 1,
+      "examples": [
+        "cossack"
+      ]
+    },
+    "hni": {
+      "name": "Hani",
+      "words": 1,
+      "examples": [
+        "hani"
+      ]
+    },
+    "war": {
+      "name": "Waray-Waray",
+      "words": 1,
+      "examples": [
+        "samar"
+      ]
+    },
+    "opt": {
+      "name": "Opata",
+      "words": 1,
+      "examples": [
+        "sonora"
+      ]
+    },
+    "zkt": {
+      "name": "Khitan",
+      "words": 1,
+      "examples": [
+        "cathay"
+      ]
+    },
+    "arz": {
+      "name": "Egyptian Arabic",
+      "words": 1,
+      "examples": [
+        "giza"
+      ]
+    },
+    "cuk": {
+      "name": "Kuna",
+      "words": 1,
+      "examples": [
+        "guan"
+      ]
+    },
+    "mfy": {
+      "name": "Mayo",
+      "words": 1,
+      "examples": [
+        "sinaloa"
+      ]
+    },
+    "sto": {
+      "name": "Stoney",
+      "words": 1,
+      "examples": [
+        "stoney"
+      ]
+    },
+    "bi": {
+      "name": "Bislama",
+      "words": 1,
+      "examples": [
+        "vanuatu"
+      ]
+    },
+    "yrk-tun": {
+      "name": "Tundra Nenets",
+      "words": 1,
+      "examples": [
+        "parka"
+      ]
+    },
+    "ja-mid-lat": {
+      "name": "Late Middle Japanese",
+      "words": 1,
+      "examples": [
+        "soya"
+      ]
+    },
+    "gem": {
+      "name": "?",
+      "words": 1,
+      "examples": [
+        "steen"
+      ]
+    },
+    "hop": {
+      "name": "Hopi",
+      "words": 1,
+      "examples": [
+        "hopi"
+      ]
+    },
+    "mww": {
+      "name": "White Hmong",
+      "words": 1,
+      "examples": [
+        "hmong"
+      ]
+    },
+    "dif": {
+      "name": "Dieri",
+      "words": 1,
+      "examples": [
+        "toa"
+      ]
+    },
+    "oka": {
+      "name": "Okanagan",
+      "words": 1,
+      "examples": [
+        "kelowna"
+      ]
+    },
+    "pnb": {
+      "name": "Western Punjabi",
+      "words": 1,
+      "examples": [
+        "rawalpindi"
+      ]
+    },
+    "chn": {
+      "name": "Chinook Jargon",
+      "words": 1,
+      "examples": [
+        "klamath"
+      ]
+    },
+    "afb": {
+      "name": "Gulf Arabic",
+      "words": 1,
+      "examples": [
+        "sharjah"
+      ]
+    },
+    "es-PH": {
+      "name": "Philippine Spanish",
+      "words": 1,
+      "examples": [
+        "bolo"
+      ]
+    },
+    "pau": {
+      "name": "Palauan",
+      "words": 1,
+      "examples": [
+        "palau"
+      ]
+    },
+    "hur": {
+      "name": "Halkomelem",
+      "words": 1,
+      "examples": [
+        "sasquatch"
+      ]
+    },
+    "omr": {
+      "name": "Old Marathi",
+      "words": 1,
+      "examples": [
+        "mongoose"
+      ]
+    },
+    "css": {
+      "name": "Southern Ohlone",
+      "words": 1,
+      "examples": [
+        "abalone"
+      ]
+    },
+    "sjn": {
+      "name": "Sindarin",
+      "words": 1,
+      "examples": [
+        "aragorn"
+      ]
+    },
+    "otb": {
+      "name": "?",
+      "words": 1,
+      "examples": [
+        "lhasa"
+      ]
+    },
+    "bll": {
+      "name": "Biloxi",
+      "words": 1,
+      "examples": [
+        "biloxi"
+      ]
+    },
+    "koy": {
+      "name": "Koyukon",
+      "words": 1,
+      "examples": [
+        "denali"
+      ]
+    },
+    "eo": {
+      "name": "Esperanto",
+      "words": 1,
+      "examples": [
+        "esperanto"
+      ]
+    },
+    "az": {
+      "name": "Azerbaijani",
+      "words": 1,
+      "examples": [
+        "karabakh"
+      ]
+    },
+    "ncz": {
+      "name": "Natchez",
+      "words": 1,
+      "examples": [
+        "natchez"
+      ]
+    },
+    "ba": {
+      "name": "Bashkir",
+      "words": 1,
+      "examples": [
+        "ural"
+      ]
+    },
+    "sip": {
+      "name": "Sikkimese",
+      "words": 1,
+      "examples": [
+        "sikkim"
+      ]
+    },
+    "lij": {
+      "name": "Ligurian",
+      "words": 1,
+      "examples": [
+        "anchovy"
+      ]
+    },
+    "ono": {
+      "name": "Onondaga",
+      "words": 1,
+      "examples": [
+        "onondaga"
+      ]
+    },
+    "shs": {
+      "name": "Shuswap",
+      "words": 1,
+      "examples": [
+        "kamloops"
+      ]
+    },
+    "kmr": {
+      "name": "Northern Kurdish",
+      "words": 1,
+      "examples": [
+        "yazidi"
+      ]
+    },
+    "tfn": {
+      "name": "Dena'ina",
+      "words": 1,
+      "examples": [
+        "kenai"
+      ]
+    },
+    "urj-ugr-pro": {
+      "name": "Proto-Ugric",
+      "words": 1,
+      "examples": [
+        "magyar"
+      ]
+    },
+    "io": {
+      "name": "Ido",
+      "words": 1,
+      "examples": [
+        "ido"
+      ]
+    },
+    "xwo": {
+      "name": "Written Oirat",
+      "words": 1,
+      "examples": [
+        "kashi"
+      ]
+    },
+    "kl": {
+      "name": "Greenlandic",
+      "words": 1,
+      "examples": [
+        "anorak"
+      ]
+    }
+  },
+  "goldenPassBeforeOverrides": "36/40",
+  "goldenFails": [
+    "egg: expected enm > non > gem-pro | got (none)",
+    "water: expected enm > ang > gem-pro > ine-pro | got (none)",
+    "wine: expected enm > ang > la | got enm > ang > gmw-pro > gem-pro",
+    "zero: expected fr > it > ar | got es > la-med > ar > sa"
+  ],
+  "gzipTotalKB": 926.9,
+  "langsPlusLemmasGzipKB": 104.1,
+  "largestFileGzipKB": 96.6,
+  "stillMissing": 1214
+}

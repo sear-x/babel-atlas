@@ -1,0 +1,1309 @@
+{
+ "_about": "Chains that trip an automatic flag but are right, each with its reason (P2.3 item 3). a = a Germanic-line step followed by Latin/Greek/Romance (usually an early loan into Old English or West Germanic, which the entry states); d = brackets inside a form (in reconstructed forms these mark optional sounds, standard notation). Words built on a listed word (serviceman < service) share its reason. Checked by hand for the top 3,000; quotes from the entry text for the rest.",
+ "millstone": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Phase 3 review A1 continued it from the entry text: “from Proto-West Germanic *mulīnu, borrowed from Late Latin molīnum, from Latin molō”: an early loan into West Germanic, as the entry states."
+ },
+ "part": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English part, from Old English part (“part”) and Old French part (“part”); both from Latin partem”"
+ },
+ "school": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *skōlu, from Late Latin schola”"
+ },
+ "service": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ish servise, from Old English serfis, from Old French servise”"
+ },
+ "post": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Inherited from Middle English post, from Old English post (“pillar, door-post”) and Old French post (“post, upright beam”), both from Latin postis”"
+ },
+ "turn": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Proto-West Germanic *turnēn (“to turn, lathe”) (also the source of German turnen and its derivatives) and Old French torner (“to turn”), both from Latin tornāre”"
+ },
+ "market": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English market, from late Old English market (“market”) and Anglo-Norman markiet (Old French marchié); all ultimately from Latin mercātus”"
+ },
+ "street": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ǣt) from Proto-West Germanic *strātu (“street”), an early borrowing from Late Latin (via) strāta”"
+ },
+ "london": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ish Londoun, from Old English Lunden, from Proto-Celtic via Latin Londinium”"
+ },
+ "church": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *kirikā, an early borrowing of Ancient Greek κυριακόν”"
+ },
+ "david": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…vyd, Davyde, from Old English Dauid, David, from Late Latin Dāvīd”"
+ },
+ "august": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…re-Latinized from Old English Agustus, from Late Latin Agustus, from Latin augustus”"
+ },
+ "title": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…itle, titel, from Old English titul (“title, heading, superscription”), from Latin titulus”"
+ },
+ "sign": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…sine, syne, from Old English seġn (“sign; mark; token”) and Old French signe, seing (“sign; mark; signature”); both from Latin signum”"
+ },
+ "table": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…abil, tabul, from Old English tabele, tabul, tablu, tabule, tabula”"
+ },
+ "box": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *buhsā (“box”) from Late Latin buxis”"
+ },
+ "india": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Inherited from Old English India, Indea, from Latin India”"
+ },
+ "note": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English note, from Old English not, nōt (“note, mark, sign”) and Old French note (“letter, note”), both from Latin nota”"
+ },
+ "wall": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Old English weall (“wall, dike, earthwork, rampart, dam, rocky shore, cliff”), from Proto-West Germanic *wall (“wall, rampart, entrenchment”), from Latin vallum”"
+ },
+ "spend": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…)), from Proto-West Germanic *spendōn (“to spend”), borrowed from Latin expendere”"
+ },
+ "master": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…tren (verb), from Old English mǣster, mæġster, mæġester, mæġister, magister”"
+ },
+ "fan": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…n, inherited from Old English fann (“a winnowing, fan”), derived from Latin vannus”"
+ },
+ "germany": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Germanie, from Old English Germanie & Germania, from Latin Germānia”"
+ },
+ "plant": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *plantu, from Latin planta”"
+ },
+ "cell": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English celle, selle, from Old English cell (attested in inflected forms), from Latin cella”"
+ },
+ "saturday": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *Sāturnas dag; a translation of Latin diēs Saturnī”"
+ },
+ "monday": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *mānini dag, a calque (interpretātiō germānica) of Latin diēs Lūnae”"
+ },
+ "prison": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…oun, prison, from Old English prisūn, a borrowing from Old French prison”"
+ },
+ "camp": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…mp (“battle, contest, battlefield, open space”), from Proto-West Germanic *kamp (“open field where military exercises are held, level plain”), from Latin campus”"
+ },
+ "cat": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…*kattu, from Proto-Germanic *kattuz, generally thought to be from Late Latin cattus (“domestic cat”) (c. 350, Palladius), from Latin catta”"
+ },
+ "proud": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rūd, prūt (“proud, arrogant, haughty”) (compare Old English prȳtung (“pride”); prȳde, prȳte (“pride”), see also Old English deal), probably from Old French prod”"
+ },
+ "prove": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish proven, from Old English prōfian (“to esteem, regard as, evince, try, prove”) and Old French prover (“to prove”), both from Latin probō”"
+ },
+ "wine": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry says Proto-Germanic *wīną came \"either directly or via Latin vīnum\"; the Latin step is marked uncertain."
+ },
+ "port": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English port, borrowed from Latin portus”"
+ },
+ "kitchen": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ne, from Proto-West Germanic *kukinā, a borrowing from Late Latin cocīna”"
+ },
+ "talent": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish talent, from Old English talente, borrowed from the plural of Latin talentum”"
+ },
+ "false": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English false, fals, from Old English fals (“false; counterfeit; fraudulent; wrong; mistaken”), from Latin falsus”"
+ },
+ "champion": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ivative of *kampijan (“to battle, to campaign”), itself a derivative of *kamp (“battlefield, battle”), ultimately a borrowing in West-Germanic from Latin campus”"
+ },
+ "mile": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…īl, from Proto-West Germanic *mīliju, a borrowing of Latin mīlia”"
+ },
+ "adam": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Old English Adam is from Latin Adam (the Bible name), as the entry says."
+ },
+ "andrew": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English Andreas, from Latin Andreas”"
+ },
+ "cheese": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…se, from Proto-West Germanic *kāsī, borrowed from Latin cāseus”"
+ },
+ "mess": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry says \"partly from Old English mēse ... a vernacular loan from Latin/Late Latin mē(n)sa\"; the chain follows the first of the two stated sources."
+ },
+ "el": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…dle English, from Old English el, from Latin el”"
+ },
+ "chest": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *kistu (“chest, box”), from Latin cista”"
+ },
+ "cap": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…pe, from Proto-West Germanic *kappā (“covering, hood, mantle”), from Late Latin cappa”"
+ },
+ "tower": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…r, tur, tor, from Old English tūr, tor, torr (\"tower; rock\"; > English tor) and Old French tour, toer, tor; both from Latin turris”"
+ },
+ "inch": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nche, enche, from Old English ynċe, borrowed from Latin ū̆ncia”"
+ },
+ "castle": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English castle, castel, from late Old English castel, castell (“a town, village”), borrowed from Late Latin castellum”"
+ },
+ "temple": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English temple, from Old English templ, tempel, borrowed from Latin templum”"
+ },
+ "clock": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ell, clock”), from Old Dutch *klokka, from Medieval Latin clocca”"
+ },
+ "belt": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…*baltī̆, from Proto-Germanic *baltijaz (“girdle, belt”), from Latin balteus”"
+ },
+ "rail": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…r”)), partly from Old English regol (“a ruler, straight bar”) and partly from Old French reille; both from Latin regula”"
+ },
+ "saint": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ainct, seinct, sanct, senct, partly from Old English sanct (“saint”) and confluence with Old French saint, seinte (Modern French saint); both from Latin sānctus”"
+ },
+ "bishop": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *biskop, from Vulgar Latin (e)biscopus”"
+ },
+ "mill": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…en, from Proto-West Germanic *mulīnu (“mill”), from Late Latin molīna”"
+ },
+ "pope": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…pope, popa, from Old English pāpa, from Vulgar Latin papa”"
+ },
+ "eve": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…sh Eve, Eue, from Old English Ēua, Ēfe, from Latin Eva”"
+ },
+ "pound": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…c *pund, from Proto-Germanic *pundą (“pound, weight”), an early borrowing from Latin pondō”"
+ },
+ "purple": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ple, purpel, from Old English purpul (“purple”, adjective), taken from Old English purpure (“purple colour”, noun), from Latin purpura”"
+ },
+ "lincoln": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…sh Lincolne, from Old English Lincolle, Lindcolen, Lindcylene, from Latin Lindum Colōnia”"
+ },
+ "devil": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ol, from Proto-West Germanic *diubul, from Latin diabolus”"
+ },
+ "tiger": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…gre, in part from Old English tigras (pl.), in part from Anglo-Norman tigre”"
+ },
+ "copper": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *kopr, from Late Latin cuprum”"
+ },
+ "pit": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…tt, from Proto-West Germanic *puti, from Latin puteus”"
+ },
+ "pole": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…h pole, pal, from Old English pāl (“a pole, stake, post; a kind of hoe or spade”), from Proto-West Germanic *pāl (“pole”), from Latin pālus”"
+ },
+ "bin": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…glish bynne, from Old English binn (“crib, manger”), from Late Latin benna”"
+ },
+ "cruise": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…(“cross”), from Middle Dutch cruce, from Latin crux”"
+ },
+ "dish": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…k (“table; dish”) (whence also Proto-Slavic *dъska, whence Bulgarian дъска́ (dăská), Polish deska, Russian доска́ (doská)), Russian чан (čan)) from Latin discus”"
+ },
+ "phoenix": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English fēnix and Old French fenix, from Medieval Latin phenix”"
+ },
+ "jerusalem": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English Hierusalem or Old French Jherusalem or Late Latin Ierusalem, Hierusalem, from Latin Hierosolyma, from Ancient Greek Ἰερουσαλήμ”"
+ },
+ "cherry": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *kirsijā, from Vulgar Latin ceresia”"
+ },
+ "verse": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…from a mixture of Old English fers and Old French vers; both from Latin versus”"
+ },
+ "kent": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish Kent, from Old English Cent, from Latin Cantium”"
+ },
+ "paradise": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…aradys, from Late Old English paradīs, borrowed from Old French paradis”"
+ },
+ "pepper": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…er, from Proto-West Germanic *pipar, from Latin piper”"
+ },
+ "noon": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…, none, non, from Old English nōn (“the ninth hour”), from a Germanic borrowing of classical Latin nōna”"
+ },
+ "pine": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ne, from Proto-West Germanic *pīnā, from Latin pīnus”"
+ },
+ "fork": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *furkō (“fork”), from Latin furca”"
+ },
+ "pill": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English pille (also pillem), a borrowing from Middle Low German pille or Middle Dutch pille (whence Dutch pil), probably from Latin pila”"
+ },
+ "anchor": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…glish anker, from Old English ancor, ancra, from Latin ancora”"
+ },
+ "clerk": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English clerc, from Old English clerc, from Late Latin clēricus”"
+ },
+ "palestine": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…h Palestyne, from Old English Palestina, from Latin Palaestīna”"
+ },
+ "abraham": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Abraham, from Old English Abraham, from Late Latin Ābrahām”"
+ },
+ "pillow": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *pulwī (“pillow”), from Latin pulvīnus”"
+ },
+ "scholar": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…so scholer), from Old English scōlere (“scholar, learner”), from Late Latin scholāris”"
+ },
+ "lily": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English lilie, from Old English lilie, from Latin līlia”"
+ },
+ "amen": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish amen, from Old English āmen, from Ecclesiastical Latin āmēn”"
+ },
+ "ginger": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…f gingivere, from Old English gingifer, gingiber”"
+ },
+ "monk": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…uc, from Proto-West Germanic *munik, from Late Latin monicus”"
+ },
+ "mint": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rom late Proto-West Germanic *munit, from Latin monēta”"
+ },
+ "hungary": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rye, Hungry, from Old English Hungerie from Medieval Latin Hungaria”"
+ },
+ "sack": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ku, from late Proto-Germanic *sakkuz (“sack”), borrowed from Latin saccus”"
+ },
+ "bastard": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English bastard, bastard”"
+ },
+ "candle": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English candel, from Old English candel (“candle”), borrowed from Latin candēla”"
+ },
+ "gem": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…mm, from Proto-West Germanic *gimmu (“gem”) and Old French gemme (“gem”), both from Latin gemma”"
+ },
+ "fade": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rom Middle English fade, vad, vade (“fade”"
+ },
+ "kirk": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ċe, from Proto-West Germanic *kirikā, borrowed from Koine Greek κῡρῐᾰκόν”"
+ },
+ "mat": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…tte (“mat”), from Old English meatte (“mat”), from Late Latin matta”"
+ },
+ "tee": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…dle English, from Old English te, from Latin tē”"
+ },
+ "temper": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…en, tempren, from Old English ġetemprian, temprian, borrowed from Latin temperō”"
+ },
+ "altar": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…r, inherited from Old English altar and borrowed from Old French auter, both derived from Latin altāre”"
+ },
+ "peel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English pelen, from Old English pilian”"
+ },
+ "strap": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…, stroppe, from Late Old English strop, stropp (“a band, thong, strap; oar-thong”) and Old French estrope (“strap, loop on a harness”), both from Latin stroppus”"
+ },
+ "trout": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…uhte, partly from Old English truht (“trout”), and partly from Old French truite; both from Late Latin tructa”"
+ },
+ "alexandria": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Alexandria, from Old English Alexandria, from Latin Alexandrīa”"
+ },
+ "ark": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish arke, from Old English earc, ærc, from Latin arca”"
+ },
+ "shrine": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish shryne, from Old English scrīn (“reliquary, ark of the covenant”), from Medieval Latin scrīnium”"
+ },
+ "thames": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Temse, Temese, from Old English Temes, Temese (compare Welsh Tafwys), from Latin Tamesis”"
+ },
+ "tile": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…brick”), from Proto-Germanic *tigulǭ (“tile, brick”), from Latin tēgula”"
+ },
+ "fest": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ty”), from Middle High German fëst, from Latin festum”"
+ },
+ "crisp": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ctive sense 1: Middle English crisp (“curly, wavy”), from Old English crisp (“curly”), from Latin crispus”"
+ },
+ "chalk": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lc, from Proto-West Germanic *kalk, borrowed from Latin calx”"
+ },
+ "mart": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Dutch markt), from Old Dutch *markat, from Late Latin marcātus”"
+ },
+ "pike": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ely from Proto-West Germanic *pīk, from Proto-Germanic *pīkaz”"
+ },
+ "camel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English camel, through Old English camel and Old Northern French camel (Old French chamel, modern French chameau), from Latin camēlus”"
+ },
+ "dub": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…*dubbōn, from Proto-Germanic *dub- (“to hit, strike”), from Proto-Indo-European *dʰewbʰ-”"
+ },
+ "flank": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…flank”), from Proto-Germanic *hlankaz (“flexible, sleek, bendsome”), from Proto-Indo-European *kleng-”"
+ },
+ "nun": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English nonne, nunne, from Old English nunne (“nun”), from Late Latin nonna”"
+ },
+ "mantle": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ntel, from Old English mæntel, mentel (“sleeveless cloak”), from Proto-West Germanic *mantel; later reinforced by Anglo-Norman mantel, both from Latin mantellum”"
+ },
+ "hymn": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish ymne, from Old English ymen (reinforced by Old French ymne), from Latin hymnus”"
+ },
+ "consul": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English consul, from Old English consul, from Latin cōnsul”"
+ },
+ "poppy": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ther forms], from Old English popiġ (“poppy”), Early Old English popeġ, popaeġ, popæġ, popei [and other forms], perhaps from Late Latin *papavum”"
+ },
+ "sponge": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish sponge, from Old English spunge, taken from Latin spongia”"
+ },
+ "dover": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English Dofras, from Latin Dubris”"
+ },
+ "psalm": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…m or psalme, from Old English psealm, later reinforced from Old French psalme (modern French psaume), both from Latin psalmus”"
+ },
+ "winchester": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Winchestre, from Old English Wintanċeaster, from Latin Venta Belgārum”"
+ },
+ "plum": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…me, from Proto-West Germanic *plūmā, borrowed from Latin prūnum”"
+ },
+ "babylon": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ly inherited from Old English Babilōn/Babȳlōn, partially from Latin Babylōn”"
+ },
+ "oyster": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rseded by Anglo-Norman oistre, which is from Old French oistre, uistre (compare modern French huître); both lines (Old English and Old French) from Latin ostrea”"
+ },
+ "pea": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…e (“a pea”), from Old English pise, from Latin pisa”"
+ },
+ "gloucester": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Glowchestre, from Old English Glēawċeaster, Glēaweċeaster, Glēawanċeaster, from Latin Glēvum”"
+ },
+ "plaster": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English plaster, plastre, from Old English plaster, from late Latin plastrum”"
+ },
+ "abel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish Abel, from Old English Ābel, from Latin Abel”"
+ },
+ "normandy": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…, Normandye, from Old English Normandiġ, from Old French Normendie”"
+ },
+ "pear": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…re, from Proto-West Germanic *peru, from Vulgar Latin pira”"
+ },
+ "martyr": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish martir, from Old English martyr, itself a borrowing from Ecclesiastical Latin martyr”"
+ },
+ "sicily": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ie, Sicilye, from Old English Sicilia, from Latin Sicilia”"
+ },
+ "zion": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish Sion, from Old English Syon, from Ecclesiastical Latin Sīōn”"
+ },
+ "peacock": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…st component from Old English pēa, pāwa (“peacock, peafowl”), ultimately from Latin pāvō”"
+ },
+ "deacon": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…eken, dekne, from Old English diacon, from Ecclesiastical Latin diāconus”"
+ },
+ "disciple": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English disciple, discipul, from Old English discipul (“disciple, scholar”), from Latin discipulus”"
+ },
+ "pilgrim": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…sh pilegrim, from Old English pilegrī̆m, from Old French pelegrin”"
+ },
+ "scorpion": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…piun, partly from Old English sċorpio and partly from Anglo-Norman scorpïun, Old French scorpïon, escorpïon; all from Latin scorpiō”"
+ },
+ "jericho": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Iericho, from Old English Iericho, from Latin Ierīchō”"
+ },
+ "pharaoh": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…raon, etc.), from Old English Pharao, from Late Latin Pharaō”"
+ },
+ "imp": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *impōn (“to graft”), from Vulgar Latin *imputō”"
+ },
+ "wight": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English Wiht, from Latin Vēctis”"
+ },
+ "tsar": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…anguage, from Proto-Germanic *kaisaraz, from Latin Caesar”"
+ },
+ "mulberry": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…to-West Germanic *mūrubaʀi ~ *mōrubaʀi, from Latin mōrus”"
+ },
+ "provost": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish, from late Old English prōfost, prāfost, from Late Latin prōpositus”"
+ },
+ "sickle": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…el, from Proto-West Germanic *sikilu, itself borrowed from Latin sēcula”"
+ },
+ "angelic": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…sh angelly), from Old English anġelīċ, engellīċ, englelīċ, coalescing with Old French angélique, from Latin angelicus”"
+ },
+ "kiln": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…glish kilne, from Old English cyln, cylen, cylin (“large oven, kiln”), from Latin culīna”"
+ },
+ "shambles": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…”), from Proto-West Germanic *skamul, *skamil (“stool, bench”), from Vulgar Latin scamellum”"
+ },
+ "aloe": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Old English alwe (“fragrant resin of an East Indian tree”), from Latin aloē”"
+ },
+ "mime": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish mime, from Old English mīma (“a buffoon, jester, mime”), from Latin mimus”"
+ },
+ "antichrist": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Antecrist, from late Old English Antecrist, from Late Latin antichrīstus”"
+ },
+ "beet": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…nglish bete, from Old English bēte, from Latin bēta”"
+ },
+ "cumin": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…glish comyn, from Old English cymen (which is cognate with Old High German kumin) and Old French cummin, both from Latin cuminum”"
+ },
+ "buoy": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…e), ultimately from Frankish *baukn (“beacon”), from Proto-Germanic *baukną”"
+ },
+ "pretzel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Brezel, from Old High German brēzitella, from Vulgar Latin *brāchiātellus”"
+ },
+ "shingle": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…el, from Proto-West Germanic *skindulā, borrowed from Late Latin scindula”"
+ },
+ "scour": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…at, whip”), from Middle Dutch scuren, schuren (“to clean; to polish”) or Middle Low German schǖren, of uncertain origin but probably from Old French escurer”"
+ },
+ "tun": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…arrel”), from Proto-Germanic *tunnǭ, *tunnō (“tun, barrel, cask”), from Latin tunna”"
+ },
+ "ghent": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle Dutch Ghent (modern spelling: Gent), from Latin Ganda”"
+ },
+ "mussel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…le, from Proto-West Germanic *muskulā, from Late Latin muscula”"
+ },
+ "may": {
+  "flags": [
+   "d"
+  ],
+  "reason": "The bracket in the reconstructed form *(me)mógʰe marks optional sounds (standard notation), not a gloss."
+ },
+ "might": {
+  "flags": [
+   "d"
+  ],
+  "reason": "The bracket in the reconstructed form *(me)mógʰe marks optional sounds (standard notation), not a gloss."
+ },
+ "swim": {
+  "flags": [
+   "d"
+  ],
+  "reason": "The bracket in the reconstructed form *swem(bʰ)- marks optional sounds (standard notation), not a gloss."
+ },
+ "accomplish": {
+  "flags": [
+   "d"
+  ],
+  "reason": "The bracket in the reconstructed form *(ac)complīre marks optional sounds (standard notation), not a gloss."
+ },
+ "priest": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states: “from Old English prēost, from Late Latin presbyter, from Ancient Greek πρεσβύτερος”."
+ },
+ "po": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states: “from Old English pāwa ... from Proto-Germanic *pāwô, from Latin pāvō”."
+ },
+ "schole": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Same history as school: Old English scōl, from Proto-West Germanic *skōlu, from Late Latin schola."
+ },
+ "untitled": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Built on title: Old English titul is from Latin titulus, as the entry for title states."
+ },
+ "unsigned": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Built on sign: Old English seġn and Old French signe are both from Latin signum, as the entry for sign states."
+ },
+ "dawkins": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Built on David (via Dawkin): Old English Dauid is from Late Latin Dāvīd, as the entry for David states."
+ },
+ "encampment": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Built on camp: Proto-West Germanic *kamp is from Latin campus, as the entry for camp states."
+ },
+ "war": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…l Latin werra, from Frankish *werʀu (“confusion; quarrel”), from Proto-Indo-European *wers-”"
+ },
+ "cup": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “… English cuppe, coppe, from the merger of Old English cuppe (“cup”) and Old English copp (“cup, vessel”). Old English cuppe is a borrowing from Late Latin cuppa”"
+ },
+ "christ": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Crist, from Old English Crist”"
+ },
+ "manchester": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…elated to Proto-Brythonic *mamm (“mother; female animal; womb”), in reference to a breast-shaped hill) and Old English ċeaster (“Roman fort”), from Latin castra”"
+ },
+ "greek": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…as, from Proto-West Germanic *Krēkō, from Latin Graecus”"
+ },
+ "butter": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…re, from Proto-West Germanic *buterā, from Latin būtȳrum”"
+ },
+ "fever": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ver, fevere, from Old English fefer, fefor (“fever”) and Old French fievre (“fever”), from Latin febris”"
+ },
+ "cole": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…h cole, col, from Old English cawel, an early Germanic borrowing from Latin caulis”"
+ },
+ "leeds": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Yorkshire is from Old English Loidis, from Latin *Lādenses”"
+ },
+ "satan": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English Sathan, Satan, from Old English Satan”"
+ },
+ "anthem": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…lish anteme, from Old English antefn, antefen and Old French antiene, anteine, anteivne, from Latin antiphōna”"
+ },
+ "archbishop": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…rchebischop, from Old English arċebisċop (“archbishop”), from Late Latin or Ecclesiastical Latin archiepiscopus, from Ancient Greek ἀρχιεπίσκοπος”"
+ },
+ "comet": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…mete, partly from Old English comēta and partly from Old French comete, both from Latin comētēs”"
+ },
+ "kaiser": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…*kaisar, from Proto-Germanic *kaisaraz, from Latin Caesar”"
+ },
+ "sabbath": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English sabat, sabbat, sabath, from Old English sabat and Old French sabbat, both from Latin sabbatum”"
+ },
+ "abbot": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…bbod, abbed, from Old English abbat, abbad, abbod, from Latin abbās”"
+ },
+ "trojan": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ish Troiā̆n, from Old English Trōiān, from Latin Troiānus”"
+ },
+ "kale": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…uthern col), from Old English cāl, cāul, cāwel, from Latin caulis”"
+ },
+ "coulson": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Old English took this word from Latin (Church or Roman vocabulary), as the entry for the base word states."
+ },
+ "seine": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…ne, from Proto-West Germanic *sagīna, from Latin sagēna”"
+ },
+ "coulter": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…Inherited from Middle English culter, from Old English culter”"
+ },
+ "armageddon": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “… Hermagedon, from Old English Ermagedon, from Late Latin Harmagedōn”"
+ },
+ "pelican": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…From Middle English pellican, pellicane, from Old English pellican (“pelican”), from Latin pelecānus”"
+ },
+ "bertram": {
+  "flags": [
+   "a"
+  ],
+  "reason": "The entry states this early loan: “…m Middle High German bërtram, bërhtram, from Old High German bërhtram, from Latin pyrethrum”"
+ },
+ "post-war": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Old English took this word from Latin (Church or Roman vocabulary), as the entry for the base word states."
+ },
+ "satanism": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Old English took this word from Latin (Church or Roman vocabulary), as the entry for the base word states."
+ },
+ "signed": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English seġnian ... all from Latin signum\" (Old English borrowed the word from Latin)."
+ },
+ "angel": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Latin angelus (borrowed) -> Old English enġel (tree)\" (Old English borrowed the word from Latin)."
+ },
+ "crystal": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English cristalla (from Latin crystallus)\" (Old English borrowed the word from Latin)."
+ },
+ "signing": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English seġnian ... all from Latin signum\" (Old English borrowed the word from Latin)."
+ },
+ "roses": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English rōse ... both from Latin rosa\" (Old English borrowed the word from Latin)."
+ },
+ "creed": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English crēda, borrowed from Latin crēdō\" (Old English borrowed the word from Latin)."
+ },
+ "cooks": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English cōc, from Latin cocus\" (Old English borrowed the word from Latin)."
+ },
+ "plated": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Old English platian ... ultimately from Latin plata\" (Old English borrowed the word from Latin)."
+ },
+ "tanning": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"late Old English tannian, from Latin tannare\" (Old English borrowed the word from Latin)."
+ },
+ "peterborough": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"Peter, the saint: Old English Petrus from Latin Petrus\" (Old English borrowed the word from Latin)."
+ },
+ "tanned": {
+  "flags": [
+   "a"
+  ],
+  "reason": "Entry text: \"late Old English tannian, from Latin tannare\" (Old English borrowed the word from Latin)."
+ },
+"sox": {"flags":["a"],"reason":"Old English socc was borrowed from Latin soccus (a light shoe): a real Old English loan from Latin; sox is a spelling of socks."},
+"rosen": {"flags":["a"],"reason":"rose: Old English rōse was borrowed from Latin rosa; rosen (rose + -en) carries that Old English loan."},
+"rosy": {"flags":["a"],"reason":"rose: Old English rōse was borrowed from Latin rosa; rosy (rose + -y) carries that Old English loan."},
+"rose": {"flags":["a"],"reason":"the flower: Old English rōse was borrowed from Latin rosa, a real Old English loan from Latin."},
+"ass": {"flags":["a"],"reason":"the donkey: Old English assa was borrowed from Latin asinus (through Celtic), a real early loan."},
+"mass": {"flags":["a"],"reason":"the church service: Old English mæsse was borrowed from Church (Vulgar) Latin missa/messa."},
+"mount": {"flags":["a"],"reason":"the hill: Old English munt was borrowed from Latin mōns, a real Old English loan."},
+"pitch": {"flags":["a"],"reason":"pitch (tar): Old English pic was borrowed from Latin pix, a real Old English loan."},
+"palm": {"flags":["a"],"reason":"the tree: Old English palm was borrowed from Latin palma, a real Old English loan."},
+"font": {"flags":["a"],"reason":"the church basin: Old English font was borrowed from Latin fons (fontem), a real Old English loan."},
+"swimmer": {"flags":["d"],"reason":"the bracket is Proto-Indo-European notation, *swem(bʰ)- (an optional sound), not words in brackets."},
+"york": {"flags":["a"],"reason":"hand-checked chain (data/overrides.json): Old English Eoforwīċ adapted the Latin name Eborācum, itself from Brittonic; a real place-name step, not a Germanic word given a Latin ancestor."},
+"sodom": {"flags":["a"],"reason":"Old English Sodome from Greek Sodoma (through Latin): a biblical place name taken into Old English, a real loan."},
+"medway": {"flags":["a"],"reason":"the river name: Old English Medewæġe is linked by the entry to a Late Latin form of a Brittonic name; kept as the entry states it."},
+"twill": {"flags":["a"],"reason":"the Latin step is a calque model (bilix, two-threaded), drawn faint and never used for colour: Old English twilīċ copies it."},
+"sommers": {"flags":["a"],"reason":"Middle Low German somere (pack animal) from Latin sagma (pack saddle), as the entry states; the Latin step is marked uncertain."}
+}

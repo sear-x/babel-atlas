@@ -1,0 +1,29 @@
+{
+  "_about": "Phase 3 item 7: words whose dictionary entry names English parts that are an old analysis rather than whole words a reader sees in them, or names. These keep their own Old/Middle English journey instead of being drawn through both parts. Each has a reason. Round 2 R2 (planner): every part of a formed word is drawn, Old English compounds whose parts became modern words included, so about, never, woman, always, also, alone, only and every left this list (their old reasons are kept below for the record).",
+  "words": ["unless", "nor", "neither", "although", "facebook", "hollywood", "don", "lord", "lady", "world", "such", "which", "each", "else", "goodbye"],
+  "reasons": {
+    "about": "Old English on + būtan (outside): 'but' here is not the modern word but",
+    "never": "Old English ne (not) + ǣfre: ne is not a modern word",
+    "unless": "an old phrase on/upon + less; not read as parts today",
+    "nor": "a contraction of Middle English nother; not 'not + or'",
+    "neither": "Old English nāhwæþer, later altered after either; not 'not + either'",
+    "although": "Middle English al + though: al is the old form of all, kept as one word's journey",
+    "facebook": "a company name",
+    "hollywood": "a place name",
+    "don": "do + on is a contraction (to don a coat); its own Middle English journey is clearer",
+    "lord": "Old English hlāf + weard (loaf-keeper): parts are not modern words",
+    "lady": "Old English hlǣf + dīġe (loaf-kneader): parts are not modern words",
+    "woman": "Old English wīf + mann: kept as its own journey (wīfmann)",
+    "world": "Old English wer + ald: parts are not modern words",
+    "always": "all + way + -s, an Old English phrase; kept as one journey",
+    "also": "Old English eallswā (all + so); kept as one journey",
+    "alone": "Middle English al one (all + one); kept as one journey",
+    "only": "Old English ānlīċ (one + -ly), not two words",
+    "such": "Old English swelċ (so + like), not two modern words",
+    "which": "Old English hwelċ (who + like), not two modern words",
+    "each": "Old English ǣlċ (ever + like), not two modern words",
+    "every": "Middle English everich (ever + each), kept as one journey",
+    "else": "Old English elles, not a compound",
+    "goodbye": "a contraction of God be with ye, not good + bye"
+  }
+}

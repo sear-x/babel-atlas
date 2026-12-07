@@ -1,0 +1,47 @@
+{
+  "_about": "Phase 3 item 9: steps that Wiktionary states flatly but that the wider literature treats as disputed or uncertain. word -> {from: language code of the first doubtful step (it and every older step are marked uncertain), reason}. Read by scripts/build-data.mjs; the steps are drawn fainter with a question mark.",
+  "sugar": {
+    "from": "ine-pro",
+    "reason": "a Proto-Indo-European root behind Sanskrit śarkarā is a conjecture; most sources stop at Sanskrit"
+  },
+  "lemon": {
+    "from": "sa",
+    "reason": "the Sanskrit and Austronesian sources beyond Persian līmū are speculative"
+  },
+  "lime": {
+    "from": "sa",
+    "reason": "the fruit: as for lemon, the sources beyond Persian are speculative"
+  },
+  "olive": {
+    "from": "ett",
+    "reason": "an Etruscan intermediary between Greek elaíwā and Latin olīva is a hypothesis; a direct Greek loan is also proposed"
+  },
+  "take": {
+    "from": "non",
+    "reason": "late Old English tacan is usually taken from Old Norse taka, but a native origin is also argued"
+  },
+  "girl": {
+    "from": "ang",
+    "reason": "the origin of girl is unknown; Old English *gyrele is a reconstruction"
+  },
+  "boy": {
+    "from": "ang",
+    "reason": "the origin of boy is uncertain; Old English *bōia and the Germanic forms behind it are conjectures"
+  },
+  "same": {
+    "from": "non",
+    "reason": "Middle English same may be from Old Norse samr or from an unrecorded Old English word"
+  },
+  "kid": {
+    "from": "non",
+    "reason": "a Scandinavian source for kid (young goat) is the usual view but not certain"
+  },
+  "cut": {
+    "from": "non",
+    "reason": "an Old Norse source for cut is assumed, not attested"
+  },
+  "they": {
+    "from": "ine-pro",
+    "reason": "the Proto-Indo-European demonstrative behind Germanic *þai is a reconstruction several steps removed"
+  }
+}

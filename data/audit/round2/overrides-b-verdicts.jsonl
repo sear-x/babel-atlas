@@ -1,0 +1,157 @@
+{"n": 157, "word": "gain", "verdict": "incomplete", "problem": "Skips Proto-Germanic *gagana and *ga- between *gagną and PIE *ḱóm without marking the gap.", "fix": [["enm","gayn","inh"],["non","gagn","bor"],["gem-pro","*gagną","inh"],["gem-pro","*gagana","inh"],["gem-pro","*ga-","inh"],["ine-pro","*ḱóm","inh"]]}
+{"n": 158, "word": "japanese", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 159, "word": "prime", "verdict": "correct", "problem": "", "fix": null}
+{"n": 160, "word": "waste", "verdict": "correct", "problem": "", "fix": null}
+{"n": 161, "word": "institute", "verdict": "correct", "problem": "", "fix": null}
+{"n": 162, "word": "window", "verdict": "wrong-step", "problem": "Text gives Old Norse vindauga as 'wind + eye' only; Proto-Germanic *windaz and PIE *h₂weh₁- are not in the text.", "fix": [["enm","wyndowe","inh"],["non","vindauga","bor"]]}
+{"n": 163, "word": "improve", "verdict": "correct", "problem": "", "fix": null}
+{"n": 164, "word": "television", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 165, "word": "aware", "verdict": "correct", "problem": "", "fix": null}
+{"n": 166, "word": "cat", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 167, "word": "los", "verdict": "wrong-word", "problem": "Note gives the Spanish article; the text is for los = lynx (Middle English lusk).", "fix": [["enm","lusk","inh"],["ang","lox","inh"],["gmw-pro","*luhs","inh"],["gem-pro","*luhsaz","inh"]]}
+{"n": 168, "word": "birth", "verdict": "wrong-step", "problem": "PIE *bʰŕ̥tis is given only for the Old English ġebyrd line (via *gaburþiz), not for Old Norse burðr / *burdiz.", "fix": [["enm","birthe","inh"],["non","burðr","bor"],["gem-pro","*burdiz","inh"]]}
+{"n": 169, "word": "lucky", "verdict": "wrong-step", "problem": "Text only says Middle English lukky = luck + -y; Middle English lucke and Middle Dutch luc are not in the text.", "fix": [["enm","lukky","inh"],["en","luck","root"]]}
+{"n": 170, "word": "ad", "verdict": "wrong-word", "problem": "Text used is 'Clipping of advantage' but note shows clipping of advertisement, a different etymology.", "fix": "Use the etymology 'Clipping of advertisement' for the everyday meaning, or note 'Clipping of advantage' for the sense used."}
+{"n": 171, "word": "magic", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 172, "word": "stick", "verdict": "wrong-step", "problem": "Text chain is the verb: stiken, stician, *stikkōn, *stikkōną, PIE *(s)tig-/*(s)teyg-; shown noun forms (stikke, sticca, *stikkō, *stikkô) are not in the text.", "fix": [["enm","stiken","inh"],["ang","stician","inh"],["gmw-pro","*stikkōn","inh"],["gem-pro","*stikkōną","inh"],["ine-pro","*(s)teyg-","inh"]]}
+{"n": 173, "word": "wake", "verdict": "correct", "problem": "", "fix": null}
+{"n": 174, "word": "beauty", "verdict": "correct", "problem": "", "fix": null}
+{"n": 175, "word": "conversation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 176, "word": "develop", "verdict": "correct", "problem": "", "fix": null}
+{"n": 177, "word": "farm", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 178, "word": "technical", "verdict": "correct", "problem": "", "fix": null}
+{"n": 179, "word": "henry", "verdict": "wrong-step", "problem": "Text says named after Joseph Henry; note instead gives the given name Henry.", "fix": {"note": "Named after American scientist Joseph Henry (1797–1878).", "kind": "note"}}
+{"n": 180, "word": "wine", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 181, "word": "bay", "verdict": "wrong-step", "problem": "Late Latin baia is not in the text; text goes Old French baee, from verb beer, from Early Medieval Latin batāre.", "fix": [["enm","bay","inh"],["fro","baee","bor"],["fro","beer","inh"],["Early Medieval Latin","batāre","inh"]]}
+{"n": 182, "word": "core", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 183, "word": "democratic", "verdict": "correct", "problem": "", "fix": null}
+{"n": 184, "word": "description", "verdict": "correct", "problem": "", "fix": null}
+{"n": 185, "word": "guard", "verdict": "correct", "problem": "", "fix": null}
+{"n": 186, "word": "jones", "verdict": "wrong-step", "problem": "Note gives the surname/given-name origin; the text for heroin sense only attributes the term to addicts at Great Jones Alley, no ancestor chain.", "fix": {"note": "Said to come from heroin addicts who frequented Great Jones Alley in New York City; origin of the slang is uncertain.", "kind": "note"}}
+{"n": 187, "word": "spanish", "verdict": "incomplete", "problem": "Text gives inherited Middle English Spanisch (alteration of Spaynisch), equivalent to Spain + -ish; note says Spainish and gives no chain.", "fix": [["enm","Spanisch","inh"],["en","Spain + -ish","root"]]}
+{"n": 188, "word": "electric", "verdict": "correct", "problem": "", "fix": null}
+{"n": 189, "word": "hello", "verdict": "incomplete", "problem": "Text says from holla, hollo (1588), ultimately a variant of Old English ēalā/hēlā; origin beyond is uncertain; chain stops at hallo.", "fix": [["en","hello","root"],["en","holla, hollo","root"],["ang","ēalā","inh~?"]]}
+{"n": 190, "word": "plane", "verdict": "wrong-step", "problem": "Text for this sense: from Latin plānum, noun use of plānus; note wrongly shows clipping of airplane.", "fix": [["la","plānum","bor"],["la","plānus","inh"]]}
+{"n": 191, "word": "shape", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 192, "word": "sky", "verdict": "correct", "problem": "", "fix": null}
+{"n": 193, "word": "flying", "verdict": "correct", "problem": "", "fix": null}
+{"n": 194, "word": "joint", "verdict": "correct", "problem": "", "fix": null}
+{"n": 195, "word": "mix", "verdict": "correct", "problem": "", "fix": null}
+{"n": 196, "word": "vice", "verdict": "wrong-step", "problem": "Text says directly from Latin vice (ablative of vicis); Old French and Latin vitium shown are not in the text.", "fix": [["la","vice","bor"],["la","vicis","inh"]]}
+{"n": 197, "word": "warm", "verdict": "wrong-step", "problem": "Text is the verb: Middle English warmen, Old English wierman/wearmian, Proto-West Germanic *warmijan/*warmōn; shown adjective forms and PIE *gʷʰer- are not in the text.", "fix": [["enm","warmen","inh"],["ang","wierman","inh"],["gmw-pro","*warmijan","inh"]]}
+{"n": 198, "word": "afraid", "verdict": "incomplete", "problem": "Omits afraien/affray step and Proto-Germanic *frijōną between *friþuz and PIE *prāy-.", "fix": [["enm","affrayed","inh"],["enm","afraien","inh"],["xno","afrayer","bor"],["fro","effreer","inh"],["frk","*friþu","bor"],["gem-pro","*friþuz","inh"],["gem-pro","*frijōną","inh"],["ine-pro","*prāy-","inh"]]}
+{"n": 199, "word": "labour", "verdict": "correct", "problem": "", "fix": null}
+{"n": 200, "word": "im", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 201, "word": "launch", "verdict": "incomplete", "problem": "Text continues: lanchier is a Norman variant of lancier, from lance.", "fix": [["enm","launchen","inh"],["fro","lanchier","bor"],["fro","lancier","inh"],["fro","lance","inh"]]}
+{"n": 202, "word": "tech", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 203, "word": "update", "verdict": "correct", "problem": "", "fix": null}
+{"n": 204, "word": "affairs", "verdict": "wrong-step", "problem": "Entry text is empty; no chain is supported by the text (word is plural of affair).", "fix": {"note": "Plural of affair.", "kind": "note"}}
+{"n": 205, "word": "appropriate", "verdict": "incomplete", "problem": "Text continues: Latin appropriātus from appropriō, from ad + propriō, from proprius.", "fix": [["enm","appropriaten","inh"],["la","appropriātus","bor"],["la","appropriō","inh"],["la","proprius","inh"]]}
+{"n": 206, "word": "boston", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 207, "word": "entry", "verdict": "correct", "problem": "", "fix": null}
+{"n": 208, "word": "factor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 209, "word": "ms", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 210, "word": "pool", "verdict": "wrong-word", "problem": "Meaning used (supply of resources / stakes game) comes from French poule, not Old English pōl (body of water).", "fix": [["fr","poule","bor"]]}
+{"n": 211, "word": "discuss", "verdict": "correct", "problem": "", "fix": null}
+{"n": 212, "word": "internal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 213, "word": "actor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 214, "word": "cook", "verdict": "incomplete", "problem": "Text says the verb is from the noun cook; chain stops at Middle English coken.", "fix": [["enm","coken","inh"],["en","cook","root"]]}
+{"n": 215, "word": "identity", "verdict": "correct", "problem": "", "fix": null}
+{"n": 216, "word": "mm", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 217, "word": "argument", "verdict": "correct", "problem": "", "fix": null}
+{"n": 218, "word": "debate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 219, "word": "escape", "verdict": "correct", "problem": "", "fix": null}
+{"n": 220, "word": "phase", "verdict": "correct", "problem": "", "fix": null}
+{"n": 221, "word": "besides", "verdict": "incomplete", "problem": "Text continues: extension of Middle English biside, equivalent to beside + -s.", "fix": [["enm","bisides","inh"],["enm","biside","inh"]]}
+{"n": 222, "word": "bowl", "verdict": "correct", "problem": "", "fix": null}
+{"n": 223, "word": "collected", "verdict": "wrong-step", "problem": "Text is only 'collect + -ed'; the Middle English/Old French/Latin chain shown is not in the text.", "fix": {"note": "Formed in English from collect + -ed.", "kind": "note"}}
+{"n": 224, "word": "ma", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 225, "word": "zero", "verdict": "correct", "problem": "", "fix": null}
+{"n": 226, "word": "cream", "verdict": "incomplete", "problem": "Text says Old French creme is a blend with Late Latin chrisma, and Gaulish *crama comes from PIE *(s)krama-; chrisma and PIE are omitted.", "fix": [["enm","creme","inh"],["fro","creme","bor"],["la-lat","crāmum","bor"],["cel-gau","*crama","bor"],["ine-pro","*(s)krama-","inh"]]}
+{"n": 227, "word": "estimated", "verdict": "wrong-step", "problem": "Entry text is empty; no chain is supported by the text (word is past participle of estimate).", "fix": {"note": "Past participle of estimate.", "kind": "note"}}
+{"n": 228, "word": "literature", "verdict": "incomplete", "problem": "Text states Latin litteratura from littera, from Etruscan, from Greek διφθέρᾱ; littera and Etruscan steps omitted.", "fix": [["enm","literature","inh"],["fro","littérature","bor"],["la","litterātūra","bor"],["la","littera","inh"],["ett","Etruscan","bor"],["grc","διφθέρᾱ","bor"]]}
+{"n": 229, "word": "orange", "verdict": "correct", "problem": "", "fix": null}
+{"n": 230, "word": "alcohol", "verdict": "incomplete", "problem": "Chain starts at Medieval Latin; text gives Middle English alcofol from Middle French/Spanish alcohol first.", "fix": [["enm","alcofol","inh"],["frm","alcohol","bor"],["la-med","alcohol","bor"],["ar","ٱلْكُحْل","bor"]]}
+{"n": 231, "word": "recommend", "verdict": "correct", "problem": "", "fix": null}
+{"n": 232, "word": "hang", "verdict": "correct", "problem": "", "fix": null}
+{"n": 233, "word": "scared", "verdict": "wrong-step", "problem": "Text is only 'scare + -ed'; Middle English skerren and Old Norse skirra are not in the text.", "fix": {"note": "Formed in English from scare + -ed.", "kind": "note"}}
+{"n": 234, "word": "kim", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 235, "word": "motion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 236, "word": "brazil", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text.", "fix": {"note": "No etymology text given.", "kind": "unknown"}}
+{"n": 237, "word": "dedicated", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text (word is past participle of dedicate).", "fix": {"note": "Past participle of dedicate.", "kind": "note"}}
+{"n": 238, "word": "heaven", "verdict": "correct", "problem": "", "fix": null}
+{"n": 239, "word": "kiss", "verdict": "correct", "problem": "", "fix": null}
+{"n": 240, "word": "load", "verdict": "correct", "problem": "", "fix": null}
+{"n": 241, "word": "possibility", "verdict": "correct", "problem": "", "fix": null}
+{"n": 242, "word": "random", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 243, "word": "senator", "verdict": "incomplete", "problem": "Text says Latin senātor is ultimately from senex; chain stops at senātor.", "fix": [["la","senātor","bor"],["la","senex","inh~"]]}
+{"n": 244, "word": "cheese", "verdict": "correct", "problem": "", "fix": null}
+{"n": 245, "word": "clinton", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 246, "word": "favourite", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 247, "word": "representative", "verdict": "correct", "problem": "", "fix": null}
+{"n": 248, "word": "button", "verdict": "incomplete", "problem": "Text continues: Old French boton from bouter, ultimately from a Germanic language.", "fix": [["enm","boton","inh"],["fro","boton","bor"],["fro","bouter","inh"],["Germanic","(unspecified)","inh~"]]}
+{"n": 249, "word": "dc", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 250, "word": "employment", "verdict": "incomplete", "problem": "Text is employ + -ment, employ from Middle French employer, from empleier, from Latin implicō; English employ and empleier steps omitted.", "fix": [["en","employ + -ment","root"],["frm","employer","bor"],["frm","empleier","inh"],["la","implicō","inh"]]}
+{"n": 251, "word": "perspective", "verdict": "correct", "problem": "", "fix": null}
+{"n": 252, "word": "pregnant", "verdict": "correct", "problem": "", "fix": null}
+{"n": 253, "word": "ve", "verdict": "correct", "problem": "", "fix": null}
+{"n": 254, "word": "arrest", "verdict": "correct", "problem": "", "fix": null}
+{"n": 255, "word": "circle", "verdict": "correct", "problem": "", "fix": null}
+{"n": 256, "word": "deliver", "verdict": "correct", "problem": "", "fix": null}
+{"n": 257, "word": "existence", "verdict": "correct", "problem": "", "fix": null}
+{"n": 258, "word": "retail", "verdict": "correct", "problem": "", "fix": null}
+{"n": 259, "word": "bible", "verdict": "correct", "problem": "", "fix": null}
+{"n": 260, "word": "multi", "verdict": "wrong-step", "problem": "Text is 'Clipping of multituberculate'; Latin multus shown is not in the text.", "fix": {"note": "Clipping of multituberculate.", "kind": "note"}}
+{"n": 261, "word": "print", "verdict": "incomplete", "problem": "Text says *printen is an apheretic form of Middle English emprinten, enprinten (imprint); that step omitted.", "fix": [["enm","*printen","inh"],["enm","emprinten","inh"]]}
+{"n": 262, "word": "anniversary", "verdict": "correct", "problem": "", "fix": null}
+{"n": 263, "word": "height", "verdict": "correct", "problem": "", "fix": null}
+{"n": 264, "word": "pc", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 265, "word": "protein", "verdict": "correct", "problem": "", "fix": null}
+{"n": 266, "word": "engaged", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text (word is past participle of engage).", "fix": {"note": "Past participle of engage.", "kind": "note"}}
+{"n": 267, "word": "immediate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 268, "word": "joseph", "verdict": "wrong-step", "problem": "Text only says the riding habit is probably an allusion to Joseph's coat of many colours; the Iōsēph/Greek/Hebrew chain is the name's history, not in this text.", "fix": {"note": "Probably in allusion to Joseph's coat of many colours in Genesis 37:3.", "kind": "note"}}
+{"n": 269, "word": "survive", "verdict": "correct", "problem": "", "fix": null}
+{"n": 270, "word": "aim", "verdict": "correct", "problem": "", "fix": null}
+{"n": 271, "word": "democracy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 272, "word": "fee", "verdict": "correct", "problem": "", "fix": null}
+{"n": 273, "word": "opposed", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text (word is past participle of oppose).", "fix": {"note": "Past participle of oppose.", "kind": "note"}}
+{"n": 274, "word": "organized", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text (word is past participle of organize).", "fix": {"note": "Past participle of organize.", "kind": "note"}}
+{"n": 275, "word": "swear", "verdict": "wrong-step", "problem": "Text is for swear = heavy: Old English swǣr, Proto-West Germanic *swār, Proto-Germanic *swēraz, PIE *swer- (heavy); shown chain is the verb to take an oath (swerian, *swarjan, *swarjaną, 'to speak').", "fix": [["enm","swere","inh"],["ang","swǣr","inh"],["gmw-pro","*swār","inh"],["gem-pro","*swēraz","inh"],["ine-pro","*swer-","inh"]]}
+{"n": 276, "word": "dancing", "verdict": "correct", "problem": "", "fix": null}
+{"n": 277, "word": "employee", "verdict": "correct", "problem": "", "fix": null}
+{"n": 278, "word": "engineer", "verdict": "incomplete", "problem": "Skips Old French engin (engin + -eor); text also continues from Latin ingenium to in- + gignere, ultimately PIE *ǵenh₁-.", "fix": [["enm","enginour","inh"],["xno","enginour","bor"],["fro","engigneor","inh"],["fro","engin","inh"],["la","ingenium","inh"],["la","gignere","inh"],["ine-pro","*ǵenh₁-","inh~"]]}
+{"n": 279, "word": "founded", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text.", "fix": {"note": "Past participle of found.", "kind": "note"}}
+{"n": 280, "word": "graduate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 281, "word": "rid", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 282, "word": "visual", "verdict": "correct", "problem": "", "fix": null}
+{"n": 283, "word": "chocolate", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 284, "word": "philosophy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 285, "word": "trick", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 286, "word": "egg", "verdict": "correct", "problem": "", "fix": null}
+{"n": 287, "word": "mac", "verdict": "wrong-word", "problem": "Meanings used (man addressed by name unknown, diminutive of Max/Mac- surnames) are not clipping of mackintosh/Macintosh; text only says 'See macc'.", "fix": "Use the etymology for the 'man whose name is unknown / Mac- surname' sense (see macc), not the mackintosh/Macintosh clipping."}
+{"n": 288, "word": "pizza", "verdict": "wrong-step", "problem": "Text says borrowed from Neapolitan pizza (1590), of uncertain origin, not Italian.", "fix": [["nap","pizza","bor?"]]}
+{"n": 289, "word": "mum", "verdict": "wrong-word", "problem": "Note gives the history of mum = mother; meaning used is mum = silent (Middle English mum/mom, sound-imitative).", "fix": [["enm","mum","inh?"]]}
+{"n": 290, "word": "coat", "verdict": "wrong-step", "problem": "Text gives PIE *gʷewd-, *gud- (woolen clothes), not *gew- 'to curve, curl', and does not mark it uncertain.", "fix": [["enm","cote","inh"],["fro","cote","bor"],["la","cotta","inh"],["gem-pro","*kuttô","bor"],["ine-pro","*gʷewd-","inh"]]}
+{"n": 291, "word": "cotton", "verdict": "incomplete", "problem": "Text continues: Arabic quṭun from Hebrew כֻּתֹּנֶת.", "fix": [["enm","cotoun","inh"],["xno","cotun","bor"],["roa-oit","cotone","bor"],["ar","قُطُن","bor"],["hbo","כֻּתֹּנֶת","bor"]]}
+{"n": 292, "word": "piano", "verdict": "wrong-step", "problem": "Latin plānus and PIE *pleh₂- are only given as doublet-related words; text says pianoforte = piano (soft) + forte (strong).", "fix": [["it","pianoforte","bor"],["it","piano + forte","root"]]}
+{"n": 293, "word": "candy", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 294, "word": "thompson", "verdict": "wrong-step", "problem": "Text: variant of Thomson, from Tom + -son; the Thomas/Latin/Greek/Aramaic chain is not in the text.", "fix": [["en","Thomson","root"],["en","Tom + -son","root"]]}
+{"n": 295, "word": "barry", "verdict": "wrong-word", "problem": "Heraldic/barred sense is from French barré; shown chain is the Irish given name Barry.", "fix": [["fr","barré","bor"]]}
+{"n": 296, "word": "robot", "verdict": "wrong-step", "problem": "Text gives Czech robot from robota; Proto-Slavic *orbota and PIE *h₃erbʰ- appear only as cognates/related, and coiner was Karel Čapek (Josef suggested it).", "fix": [["cs","robot","bor"],["cs","robota","inh"]]}
+{"n": 297, "word": "shy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 298, "word": "tattoo", "verdict": "wrong-step", "problem": "Text says borrowed from a Polynesian language, e.g. Samoan tatau; Tahitian and Proto-Polynesian are not in the text.", "fix": [["Samoan","tatau","bor?"]]}
+{"n": 299, "word": "ski", "verdict": "correct", "problem": "", "fix": null}
+{"n": 300, "word": "potato", "verdict": "correct", "problem": "", "fix": null}
+{"n": 301, "word": "hurricane", "verdict": "correct", "problem": "", "fix": null}
+{"n": 302, "word": "cafe", "verdict": "wrong-step", "problem": "Entry text is empty; chain shown is not supported by any text (word is alternative form of café).", "fix": {"note": "Alternative form of café.", "kind": "note"}}
+{"n": 303, "word": "cookie", "verdict": "wrong-step", "problem": "Text: from Dutch koekie, diminutive of koek, from Proto-Germanic *kōkô; Middle Dutch koeke is not in the text.", "fix": [["nl","koekie","bor"],["nl","koek","inh"],["gem-pro","*kōkô","inh"]]}
+{"n": 304, "word": "scare", "verdict": "wrong-step", "problem": "Text only gives Middle English sker from the verb skerren; Old Norse skirra is not in this text.", "fix": [["enm","sker","inh"],["enm","skerren","inh"]]}
+{"n": 305, "word": "admiral", "verdict": "incomplete", "problem": "Omits Medieval Latin admiralis (modified from amiralis) between Old French and Arabic; Middle English form is admiral.", "fix": [["enm","admiral","inh"],["fro","admiral","bor"],["la-med","admiralis","bor"],["ar","أَمِير","bor"]]}
+{"n": 306, "word": "chess", "verdict": "incomplete", "problem": "Skips Medieval Latin scaccus and Arabic šāh between Old French eschec and Persian; Middle Persian/Old Persian continue.", "fix": [["enm","ches","inh"],["fro","eschés","bor"],["fro","eschec","inh"],["la-med","scaccus","bor"],["ar","شَاه","bor"],["fa","شاه","bor"],["pal","mlkʾ","inh"],["peo","xšāyaθiya","inh"]]}
+{"n": 307, "word": "jar", "verdict": "wrong-word", "problem": "Chain shown is for the earthenware container; meaning used (discordant sound / vibration) is of uncertain origin, possibly from chirr/churr, Middle English *chirren, Old English ċeorian, PWG *karēn.", "fix": [["en","jar","inh?"],["enm","*chirren","inh?"],["ang","ċeorian","inh"],["gmw-pro","*karēn","inh"]]}
+{"n": 308, "word": "guru", "verdict": "wrong-step", "problem": "Text gives Hindi/Punjabi from Sanskrit guru only; Proto-Indo-Aryan, Proto-Indo-Iranian and PIE steps are not stated (only cognates grieve, brute).", "fix": [["hi","गुरु","bor"],["sa","गुरु","inh"]]}
+{"n": 309, "word": "yacht", "verdict": "wrong-step", "problem": "Text: from Dutch jacht, short for jaghtschip (jacht + schip); Middle Dutch jagen and Proto-Germanic *jagōną are not in the text.", "fix": [["en","yaught","inh"],["nl","jacht","bor"],["nl","jaghtschip","inh"]]}
+{"n": 310, "word": "sofa", "verdict": "wrong-step", "problem": "Ottoman Turkish is only a possible route ('may have entered ... through Turkish'); text says French sofa ultimately from Arabic.", "fix": [["fr","sofa","bor"],["ar","صُفَّة","bor~"]]}
+{"n": 311, "word": "atlas", "verdict": "correct", "problem": "", "fix": null}
+{"n": 312, "word": "kindergarten", "verdict": "correct", "problem": "", "fix": null}
+{"n": 313, "word": "algebra", "verdict": "correct", "problem": "", "fix": null}

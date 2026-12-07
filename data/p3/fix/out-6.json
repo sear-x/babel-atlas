@@ -1,0 +1,109 @@
+{
+  "this": {
+    "chain": [["enm","þes","inh"],["ang","þas","inh"],["gmw-pro","*þes-","inh"],["gem-pro","*sa","inh","that"],["ine-pro","*só","inh"]],
+    "why": "text of these: 'From Middle English þes, from Old English þas, from Proto-West Germanic *þes-, a form of Proto-Germanic *sa (“that”), from Proto-Indo-European *só'; this chain is for the form these"
+  },
+  "thursday": {
+    "chain": [["enm","Thursday","inh"],["ang","þursdæġ","inh","Thursday"],["gmw-pro","*Þunras dag","inh?","day of the thunder god"],["la","diēs Iovis","cal",null,null,null,"also diēs Jovis"]],
+    "why": "text: 'possibly from a contraction of þunresdæġ ...; all from Proto-West Germanic *Þunras dag'; 'A calque of Latin diēs Iovis'"
+  },
+  "tired": {
+    "keep": true,
+    "why": "the entry only says 'simple past and past participle of tire' with no etymology text and no tire entry; nothing in the text contradicts the shown chain"
+  },
+  "together": {
+    "chain": [["enm","together","inh"],["ang","tōgædere","inh","together"],["gmw-pro","*tōgadura","inh"],["gem-pro","*gadar","inh","together",null,null,"with *tō (“to”)"],["ine-pro","*gʰedʰ-","inh","to unite, keep"]],
+    "why": "text: 'from Proto-Germanic *tō (“to”) + *gadar (“together”), from Proto-Indo-European *gʰedʰ- (“to unite, keep”)'; chain continues through the head *gadar"
+  },
+  "trade": {
+    "chain": [["enm","trade","inh","path, course of conduct"],["gml","trade","bor","track, course"],["osx","trada","inh","spoor, track"],["gmw-pro","*tradu","inh"],["gem-pro","*tradō","inh","track, way"],["ine-pro","*dreh₂-","inh~","to tread, walk, step, run"]],
+    "why": "text: 'from Proto-Germanic *tradō (“track, way”) ... ultimately from Proto-Indo-European *dreh₂- (“to tread, walk, step, run”)'"
+  },
+  "trust": {
+    "chain": [["enm","trust","inh","trust, protection"],["ang","*trust","inh?"],["ine-pro","*deru-","inh~","be firm, hard, solid"]],
+    "why": "text: Old Norse traust / *traustą is the rejected old theory; now 'a reflex of an unattested Old English *trust, from a rare zero-grade Proto-Germanic variant', ultimately from PIE *deru- (the unnamed Germanic variant is skipped)"
+  },
+  "ttyl": {
+    "note": "Short for talk to you later.",
+    "kind": "abbr",
+    "why": "entry: 'Alternative letter-case form of TTYL (“talk to you later”)'"
+  },
+  "tuesday": {
+    "chain": [["enm","Tewesday","inh"],["ang","tīwesdæġ","inh","Tuesday"],["gmw-pro","*Tīwas dag","inh","Tiw's Day"],["la","diēs Mārtis","cal",null,null,null,"itself a translation of Ancient Greek Ἄρεως ἡμέρα"]],
+    "why": "text: 'a Germanic interpretation of Latin diēs Mārtis, itself a translation of Ancient Greek Ἄρεως ἡμέρα'"
+  },
+  "tv": {
+    "note": "Short for television.",
+    "kind": "abbr",
+    "why": "judges agree the note is right; an English-formed abbreviation should be family Germanic (family is not settable here)"
+  },
+  "tyre": {
+    "chain": [["enm","tir","inh?","rim of a wheel"],["enm","atir","inh","equipment, furnishings, ornament"]],
+    "why": "etymology 1: 'Generally considered to be a use of Middle English tir(e), a clipped byform of atir (“equipment, furnishings, ornament”)'; rival theory from tie is 'less accepted'"
+  },
+  "u": {
+    "note": "Short for you.",
+    "kind": "abbr",
+    "why": "etymology 2 (pron): 'Abbreviation of you'"
+  },
+  "ubiquitous": {
+    "chain": [["en","ubiquity","root",null,null,null,"with -ous"],["la-med","ubīquitās","bor"],["la","ubīque","inh","everywhere",null,null,"from ubī (“where”) + -que (“each, ever”)"]],
+    "why": "text: 'From ubiquity + -ous, from Medieval Latin ubīquitās, from Latin ubīque (“everywhere”), from ubī̆ (“where”) + -que (“each, ever”)'"
+  },
+  "until": {
+    "chain": [["enm","until","inh"],["en","till","root?","by surface analysis un- (“against; toward; up to”) + till",null,null,"or a northern variant of unto"],["enm","til","inh"],["ang","til","inh"],["gem-pro","*til","inh","to, toward"],["gem-pro","*tilą","inh","planned point in time"]],
+    "why": "text: 'perhaps representing a northern variant of Middle English unto ... By surface analysis, un- + till'; step marked uncertain; till chain from etymology 1 of till"
+  },
+  "use": {
+    "chain": [["enm","usen","inh"],["fro","user","bor","use, employ, practice"],["la-med","usare","bor","use"],["la","uti","inh","to use"]],
+    "why": "etymology 2 (verb): 'from Old French user ..., from Medieval Latin usare (“use”), frequentative form of past participle stem of Latin uti (“to use”)'; shown 'uso' is not in the text"
+  },
+  "walked": {
+    "keep": true,
+    "why": "the entry for walked is only 'simple past and past participle of walk' with no etymology text and no walk entry; nothing to check the shown chain against"
+  },
+  "want": {
+    "keep": true,
+    "why": "the shown chain for want matches the text exactly (wanten < Old Norse vanta < *wanatōną < *wanô < *h₁weh₂-); wanna is only 'a contracted pronunciation of want to' with no further chain, so no step is missing"
+  },
+  "warm": {
+    "chain": [["enm","warm","inh"],["ang","wearm","inh"],["gmw-pro","*warm","inh"],["gem-pro","*warmaz","inh"],["ine-pro","*wór-mo-s","inh?",null,null,null,"or *gʷʰor-mo-s"]],
+    "why": "text: 'Proto-Germanic *warmaz, from one of: *wór-mo-s (from *wer-) or *gʷʰor-mo-s (from *gʷʰer-)'; PIE step hedged"
+  },
+  "washington": {
+    "chain": [["ang","Hwæssingatūn","inh?","a settlement of the household of *Hwæssa",null,null,"from *Hwæssa + -ing (“belonging to”)"],["ang","tūn","inh","homestead, settlement"]],
+    "why": "text of Washington (Tyne and Wear): 'probably from the Old English place name Hwæssingatūn ... from *Hwæssa + -ing + tūn'; the lowercase entry has no text. If names are left out by rule, this will simply not show"
+  },
+  "wasted": {
+    "keep": true,
+    "why": "the entry for wasted has no etymology text (only 'simple past and past participle of waste') and no waste entry, so there is nothing to correct the shown chain against"
+  },
+  "waves": {
+    "keep": true,
+    "why": "the entry is only 'plural of wave' with no etymology text and no wave entry; nothing to check against"
+  },
+  "wednesday": {
+    "chain": [["enm","Wednesday","inh"],["ang","*wēdnesdæġ","inh","Wednesday"],["gmw-pro","*Wōdinas dag","inh"],["la","diēs Mercuriī","cal","day of Mercury",null,null,"and Ancient Greek ἡμέρα Ἑρμοῦ (“day of Hermes”)"]],
+    "why": "text: 'from Proto-West Germanic *Wōdinas dag ... In any case, a calque of Latin diēs Mercuriī (“day of Mercury”)'"
+  },
+  "were": {
+    "chain": [["enm","were","inh"],["ang","wǣre","inh"],["gmw-pro","*wāʀun","inh"],["gem-pro","*wēzun","inh"],["ine-pro","*h₂wes-","inh"]],
+    "why": "etymology 1: 'from Old English wǣre, from Proto-West Germanic *wāʀun, from Proto-Germanic *wēzun, from Proto-Indo-European *h₂wes-'"
+  },
+  "wooden": {
+    "chain": [["en","wood","root",null,null,null,"with -en"]],
+    "why": "text: 'From wood + -en'; treen < Old English triewen is the word it replaced, not its ancestor"
+  },
+  "wore": {
+    "keep": true,
+    "why": "the entry is only 'simple past of wear' with no etymology text and no wear entry; nothing to check against"
+  },
+  "yeah": {
+    "chain": [["en","yes","root?","colloquial form of yea or yes; analyzable as yes + -h",null,null,"or yea, with -h"],["enm","yes","inh"],["ang","ġīese","inh","by all means, of course, yes"]],
+    "why": "text: 'Colloquial form of yea or yes ... Analyzable as yes + -h'; hedged as either/or"
+  },
+  "yours": {
+    "keep": true,
+    "why": "text: 'From Middle English youres ... Equivalent to your + -s'; the shown chain follows this and continues through your as the text of your gives (ēower < *iuwar < *izweraz)"
+  }
+}

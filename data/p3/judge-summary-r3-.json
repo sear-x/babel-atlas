@@ -1,0 +1,530 @@
+{
+ "top": {
+  "right": 994,
+  "bad": [
+   {
+    "rank": 62,
+    "word": "been",
+    "A": {
+     "rank": 62,
+     "word": "been",
+     "verdict": "UNSURE",
+     "problem": "The text for been stops at Old English (ġe)bēon; the Proto-Germanic and PIE steps shown come from the entry for be, which is not in the batch.",
+     "fix": "been < ME been < OE (ġe)bēon (text ends there)"
+    },
+    "B": {
+     "rank": 62,
+     "word": "been",
+     "verdict": "WRONG-CHAIN",
+     "problem": "The text for the past-participle line stops at Middle English been < Old English (ġe)bēon; Old English bēon, Proto-Germanic and PIE steps are not stated there (they belong to the entry for be).",
+     "fix": "enm:been < ang:(ġe)bēon (ends)"
+    }
+   },
+   {
+    "rank": 401,
+    "word": "john",
+    "A": {
+     "rank": 401,
+     "word": "john",
+     "verdict": "WRONG-SENSE",
+     "problem": "Lowercase john (toilet, client) is an ordinary word shown as a personal-name note; the text derives it from the given name John, which has a full chain.",
+     "fix": "john < given name John < ME John/Johan < Anglo-Norman Jehan and OE Iohannes < Late Latin Iōhannēs < Greek Ἰωάννης < Hebrew יוֹחָנָן (perhaps contracted from Yəhōḥānān, so hedged)"
+    },
+    "B": {
+     "rank": 401,
+     "word": "john",
+     "verdict": "NAME-JOURNEY",
+     "problem": "Lowercase john is an ordinary noun (toilet, client) derived from the given name, but it is shown as a personal-name note with 'Unknown origin' family.",
+     "fix": "english john < English John (generic use of the name), then John's chain; or a note 'from the name John'"
+    }
+   },
+   {
+    "rank": 471,
+    "word": "check",
+    "A": {
+     "rank": 471,
+     "word": "check",
+     "verdict": "INCOMPLETE",
+     "problem": "The text says the verb is partly from Old French eschequier and partly from the noun; only the first source is shown, and the noun's line (eschec < Medieval Latin scaccus < Arabic < Persian < Old Persian) is left out.",
+     "fix": "ME chekken < partly OF eschequier, partly the noun chek < OF eschec < Med. Latin scaccus < Arabic šāh < Persian < Middle Persian < Old Persian"
+    },
+    "B": {
+     "rank": 471,
+     "word": "check",
+     "verdict": "INCOMPLETE",
+     "problem": "The text says the verb is partly from Old French eschequier and partly from the noun (whose full chain via Old French eschec, Medieval Latin scaccus, Arabic, Persian to Proto-Indo-Iranian is given); the noun line is left out, so the family is also cut short.",
+     "fix": "enm:chekken < fro:eschequier + the noun check < fro:eschec < ML scaccus < ar:šāh < fa < peo < iir-pro:*kšáyati"
+    }
+   },
+   {
+    "rank": 498,
+    "word": "non",
+    "A": {
+     "rank": 498,
+     "word": "non",
+     "verdict": "WRONG-CHAIN",
+     "problem": "Latin nōn is not stated in the text for non; the text says only 'from non- (prefix)' with a tree through Old English nān / Middle English non.",
+     "fix": "from the prefix non- (text gives no Latin step); obsolete sense < ME non < OE nān"
+    },
+    "B": {
+     "rank": 498,
+     "word": "non",
+     "verdict": "WRONG-CHAIN",
+     "problem": "Latin nōn is not stated anywhere in the entry text; the text says only 'From non- (prefix)' (and the obsolete-none line goes via Middle English non < Old English nān).",
+     "fix": "English non- (prefix); obsolete sense: enm:non < ang:nān < gem-pro:*nainaz"
+    }
+   },
+   {
+    "rank": 598,
+    "word": "co",
+    "A": {
+     "rank": 598,
+     "word": "co",
+     "verdict": "UNCERTAIN-OK",
+     "problem": "",
+     "fix": null
+    },
+    "B": {
+     "rank": 598,
+     "word": "co",
+     "verdict": "WRONG-FAMILY",
+     "problem": "Etymology 1 is a clipping of company; the rule colours an English clipping as Germanic, but the full Latin & Romance journey of company is drawn instead.",
+     "fix": "English co (clipping of company), family Germanic"
+    }
+   },
+   {
+    "rank": 680,
+    "word": "al",
+    "A": {
+     "rank": 680,
+     "word": "al",
+     "verdict": "NAME-JOURNEY",
+     "problem": "The common use is the short given name Al (or archaic 'all'); an obscure Hindi mulberry word is drawn as a journey instead.",
+     "fix": "NOTE: a short form of Alan, Albert, Alexander, Alfred etc."
+    },
+    "B": {
+     "rank": 680,
+     "word": "al",
+     "verdict": "WRONG-SENSE",
+     "problem": "The rare Hindi-borrowed Indian mulberry is shown; the everyday uses are the name Al (diminutive) or archaic 'all' (etymology 2).",
+     "fix": "Al as a given-name diminutive (note), or etymology 2 archaic form of all"
+    }
+   }
+  ],
+  "ends": [
+   "as",
+   "an",
+   "too",
+   "those",
+   "look",
+   "government",
+   "national",
+   "kind",
+   "oh",
+   "international",
+   "quite",
+   "london",
+   "across",
+   "de",
+   "department",
+   "british",
+   "stage",
+   "release",
+   "lose",
+   "okay",
+   "released",
+   "tonight"
+  ]
+ },
+ "dev": {
+  "judged": 220,
+  "ok": 197,
+  "bad": [
+   {
+    "id": "s023",
+    "text": "He lives in a small flat above the bakery.",
+    "bad": [
+     {
+      "id": "s023",
+      "word": "above",
+      "verdict": "INCOMPLETE",
+      "problem": "the text derives Old English ābufan from on + bufan; the chain stops at ābufan without that step",
+      "fix": "ME above < ang:ābufan < on + bufan"
+     }
+    ],
+    "judged": 9
+   },
+   {
+    "id": "s028",
+    "text": "The old man walked slowly along the beach with his dog.",
+    "bad": [
+     {
+      "id": "s028",
+      "word": "walked",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says Middle English walk is a conflation of Old English wealcan and wealcian; the chain jumps from Middle English to Proto-West Germanic",
+      "fix": "ME walk < ang:wealcan + wealcian < gmw-pro:*walkan"
+     }
+    ],
+    "judged": 11
+   },
+   {
+    "id": "s047",
+    "text": "A fire destroyed a warehouse in Manchester early on Monday.",
+    "bad": [
+     {
+      "id": "s047",
+      "word": "destroyed",
+      "verdict": "INCOMPLETE",
+      "problem": "the text lists Vulgar Latin *destrugō between Old French destruire and Latin dēstruō; the chain skips it",
+      "fix": "ME destroyen < OF destruire < VL *destrugō < Latin dēstruō < struō"
+     }
+    ],
+    "judged": 11
+   },
+   {
+    "id": "s048",
+    "text": "Voters head to the polls on Thursday in a closely watched election.",
+    "bad": [
+     {
+      "id": "s048",
+      "word": "Voters",
+      "verdict": "INCOMPLETE",
+      "problem": "vote's entry says Latin vōtum is a form of voveō, which is from PIE *h₁wegʷʰ-; the chain goes vōtum straight to PIE without voveō and without a dotted mark",
+      "fix": "voter < vote < Latin vōtum < voveō < PIE *h₁wegʷʰ-"
+     },
+     {
+      "id": "s048",
+      "word": "closely",
+      "verdict": "WRONG-SENSE",
+      "problem": "closely comes from the adjective close (etymology 2, borrowed from French clos < Latin clausum), but the verb close (Old English clȳsan) is drawn",
+      "fix": "close etymology 2: French clos < Latin clausum < claudō (Latin & Romance)"
+     },
+     {
+      "id": "s048",
+      "word": "election",
+      "verdict": "INCOMPLETE",
+      "problem": "the text continues Latin ēlectiō from ēligō (to pluck out, choose); the chain stops at ēlectiō",
+      "fix": "ME eleccioun < Anglo-Norman < Latin ēlectiō < ēligō"
+     }
+    ],
+    "judged": 12
+   },
+   {
+    "id": "s053",
+    "text": "Court rules in favour of tenants in landmark housing case",
+    "bad": [
+     {
+      "id": "s053",
+      "word": "rules",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence uses the verb (the court rules); the noun 'plural of rule' (etymology 1) is shown first",
+      "fix": "rule etymology 2 (verb): ME reulen < Old French riuler < Latin regulāre < regula"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s054",
+    "text": "Oil prices rise as talks between producers collapse",
+    "bad": [
+     {
+      "id": "s054",
+      "word": "talks",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence uses the noun (negotiations, etymology 2: ME talk from the verb); the verb 'to speak' is shown first, though the lineage is the same plus ME talk",
+      "fix": "talk etymology 2 (noun): ME talk < verb talken < OE *tealcian"
+     },
+     {
+      "id": "s054",
+      "word": "collapse",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says Latin collāpsus is the past participle of collābor; the chain stops at collāpsus",
+      "fix": "Latin collāpsus < collābor"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s060",
+    "text": "A new study links sleep loss to heart disease.",
+    "bad": [
+     {
+      "id": "s060",
+      "word": "study",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence uses the noun (etymology 2: ME studie < Old French estudie < Latin studium < PIE *(s)tewd-); the verb is drawn and ends at Latin studium",
+      "fix": "study etymology 2 (noun)"
+     },
+     {
+      "id": "s060",
+      "word": "links",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says ME linke merges Old English hlenċe and Old Norse *hlenkr/hlekkr; the Old Norse source is left out",
+      "fix": "ME linke < OE hlenċe, and Old Norse hlekkr < PGmc *hlankiz"
+     },
+     {
+      "id": "s060",
+      "word": "sleep",
+      "verdict": "WRONG-SENSE",
+      "problem": "'sleep loss' is the noun (etymology 2: ME slepe < OE slǣp < PWGmc *slāp < PGmc *slēpaz); the verb's chain (OE slēpan) is shown",
+      "fix": "sleep etymology 2 (noun)"
+     }
+    ],
+    "judged": 9
+   },
+   {
+    "id": "s066",
+    "text": "Talks stalled on Wednesday after both sides rejected the offer.",
+    "bad": [
+     {
+      "id": "s066",
+      "word": "Talks",
+      "verdict": "WRONG-SENSE",
+      "problem": "the sentence uses the noun (negotiations, etymology 2); the verb 'to speak' is shown first, though the lineage is the same plus ME talk",
+      "fix": "talk etymology 2 (noun): ME talk < verb talken < OE *tealcian"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s067",
+    "text": "The city council approved a plan to build 2,000 affordable homes.",
+    "bad": [
+     {
+      "id": "s067",
+      "word": "approved",
+      "verdict": "UNSURE",
+      "problem": "the appendix has only the inflected entry 'approved' with no etymology text and no entry for 'approve', so the shown chain (ME aproven < OF aprover < Latin approbō < probō) cannot be checked; it matches my own knowledge",
+      "fix": null
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s069",
+    "text": "The tech giant unveiled its latest smartphone in California.",
+    "bad": [
+     {
+      "id": "s069",
+      "word": "unveiled",
+      "verdict": "INCOMPLETE",
+      "problem": "the chain ends at ME veil, but veil's entry gives Anglo-Norman/Old Northern French veil < Latin vēlum, so the family should be Latin & Romance, not Germanic",
+      "fix": "ME unveiled < un- + veil < ME veil < Anglo-Norman veil < Latin vēlum (Latin & Romance)"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s070",
+    "text": "Workers walked out after management refused to negotiate.",
+    "bad": [
+     {
+      "id": "s070",
+      "word": "walked",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says Middle English walk is a conflation of Old English wealcan and wealcian; the chain jumps from Middle English to Proto-West Germanic",
+      "fix": "ME walk < ang:wealcan + wealcian < gmw-pro:*walkan"
+     },
+     {
+      "id": "s070",
+      "word": "refused",
+      "verdict": "UNSURE",
+      "problem": "the appendix has only the inflected entry 'refused' with no etymology text and no entry for 'refuse', so the shown chain (ME refusen < OF refuser < Vulgar Latin *refūsāre) cannot be checked; it matches my own knowledge",
+      "fix": null
+     },
+     {
+      "id": "s070",
+      "word": "negotiate",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says Latin negōtiātus is the participle of negōtior (from negotium); the chain stops at negōtiātus",
+      "fix": "Latin negōtiātus < negōtior < negotium"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s074",
+    "text": "The defendant pleaded not guilty to all charges.",
+    "bad": [
+     {
+      "id": "s074",
+      "word": "defendant",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says Old French defendant is the present participle of defendre, from Latin dēfendere; the chain stops at defendant",
+      "fix": "ME defendaunt < OF defendant < defendre < Latin dēfendere"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s075",
+    "text": "Cyclists will be banned from the old town centre from March.",
+    "bad": [
+     {
+      "id": "s075",
+      "word": "Cyclists",
+      "verdict": "WRONG-SENSE",
+      "problem": "a cyclist rides a cycle (etymology 2, from -cycle in bicycle, only 'perhaps associated' with the Greek line); the time-interval etymology 1 chain is drawn as certain",
+      "fix": "cycle etymology 2 (vehicle), hedged link to Greek κύκλος"
+     },
+     {
+      "id": "s075",
+      "word": "banned",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says ME bannen is partly from Old English bannan and partly from Old Norse banna; the Old Norse source is left out",
+      "fix": "ME bannen < OE bannan, and Old Norse banna < PGmc *bannaną"
+     }
+    ],
+    "judged": 11
+   },
+   {
+    "id": "s078",
+    "text": "Bridge collapse leaves dozens missing, authorities say",
+    "bad": [
+     {
+      "id": "s078",
+      "word": "dozens",
+      "verdict": "INCOMPLETE",
+      "problem": "the text goes on from Old French dozaine to doze + -aine, from Latin duodecim, which is not drawn",
+      "fix": "enm:dozen < fro:dozaine < la:duodecim"
+     }
+    ],
+    "judged": 7
+   },
+   {
+    "id": "s081",
+    "text": "Preheat the oven to 180 degrees and grease a baking tin.",
+    "bad": [
+     {
+      "id": "s081",
+      "word": "Preheat",
+      "verdict": "WRONG-SENSE",
+      "problem": "preheat is a verb but the noun heat line (hǣtu) is drawn; the verb is heat etymology 2 (heten < hǣtan < *haitijaną)",
+      "fix": "heat etymology 2: enm:heten < ang:hǣtan < gem-pro:*haitijaną"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s111",
+    "text": "Stir the porridge with a wooden spoon so it doesn't stick.",
+    "bad": [
+     {
+      "id": "s111",
+      "word": "porridge",
+      "verdict": "INCOMPLETE",
+      "problem": "the chain stops at Middle English potage, but the pottage entry says it is from Anglo-Norman and Old French potage (pot + -age), which would also make the family Latin & Romance",
+      "fix": "pottage < enm:pottage < fro/xno:potage (< pot + -age)"
+     }
+    ],
+    "judged": 12
+   },
+   {
+    "id": "s117",
+    "text": "Dice the eggplant and zucchini and salt them for twenty minutes.",
+    "bad": [
+     {
+      "id": "s117",
+      "word": "eggplant",
+      "verdict": "WRONG-CHAIN",
+      "problem": "the last step Latin plantō is not in the text for the noun (planta is the end of the noun line; plantāre belongs to the verb)",
+      "fix": "enm:plante < ang:plante < gem-pro:*plantu < la:planta"
+     }
+    ],
+    "judged": 12
+   },
+   {
+    "id": "s118",
+    "text": "Skim the fat from the stew and taste for seasoning.",
+    "bad": [
+     {
+      "id": "s118",
+      "word": "fat",
+      "verdict": "INCOMPLETE",
+      "problem": "etymology 2 says Middle English fat is from the adjective (etymology 1: Old English fǣtt < *faitid); only the bare Middle English step is drawn",
+      "fix": "enm:fat < ang:fǣtt < gem-pro:*faitid (possibly ang:fǣt < gem-pro:*faitą)"
+     },
+     {
+      "id": "s118",
+      "word": "seasoning",
+      "verdict": "WRONG-CHAIN",
+      "problem": "the seasoning line goes season (verb, borrowed from French assaisonner) < saison < Latin satiō; the drawn chain uses the noun season (Middle English sesoun < Old French seson) instead",
+      "fix": "season (etymology 2) < fra:assaisonner < fro:saison < la:satiō"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s156",
+    "text": "rofl i can't even",
+    "bad": [
+     {
+      "id": "s156",
+      "word": "rofl",
+      "verdict": "WRONG-FAMILY",
+      "problem": "the note is an abbreviation (formed in English), which counts as Germanic, but the family shown is Unknown origin",
+      "fix": "family Germanic, note: Short for rolling on the floor (laughing)"
+     }
+    ],
+    "judged": 5
+   },
+   {
+    "id": "s175",
+    "text": "Whose turn is it to wash the dishes?",
+    "bad": [
+     {
+      "id": "s175",
+      "word": "turn",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says partly from Anglo-Norman *torn and partly an action noun from the verb turn (Old English turnian < Latin tornāre); only the first source is drawn",
+      "fix": "Anglo-Norman *torn < la:tornus < grc:τόρνος, and partly from the verb turn"
+     }
+    ],
+    "judged": 8
+   },
+   {
+    "id": "s176",
+    "text": "Did you remember to lock the door?",
+    "bad": [
+     {
+      "id": "s176",
+      "word": "lock",
+      "verdict": "WRONG-CHAIN",
+      "problem": "the sentence uses the verb, and the text gives the verb its own line (Middle English locken < Old English lūcan < *lūkan < *lūkaną); the noun line (loc < *luką) is drawn",
+      "fix": "enm:locken < ang:lūcan < gem-pro:*lūkan < gem-pro:*lūkaną"
+     }
+    ],
+    "judged": 7
+   },
+   {
+    "id": "s204",
+    "text": "We booked a room with a view of the harbour.",
+    "bad": [
+     {
+      "id": "s204",
+      "word": "booked",
+      "verdict": "INCOMPLETE",
+      "problem": "the text says the verb is from the noun book (Old English bōc < *bōk < *bōks), which is not drawn; the chain stops at Old English bōcian",
+      "fix": "enm:booken < ang:bōcian < ang:bōc < gem-pro:*bōk < gem-pro:*bōks"
+     }
+    ],
+    "judged": 10
+   },
+   {
+    "id": "s217",
+    "text": "They were surprised and a little embarrassed by the party.",
+    "bad": [
+     {
+      "id": "s217",
+      "word": "embarrassed",
+      "verdict": "OVERCONFIDENT",
+      "problem": "the text says Spanish embarazar is from either Italian imbarazzare or Portuguese embaraçar, but the Italian step is drawn as a solid step without the uncertain mark (only the words 'or Portuguese' hint at it)",
+      "fix": "mark the Italian / Portuguese step UNCERTAIN"
+     }
+    ],
+    "judged": 10
+   }
+  ]
+ }
+}

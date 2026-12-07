@@ -1,0 +1,23 @@
+{
+  "_about": "Phase 3 item 6: chains that break a rule of scripts/lib/validate-chain.mjs and are kept on purpose. word -> {checks: [check names], reason}. The build lists every other problem in data/chain-checks.json and npm run data fails while any is left.",
+  "em": {
+    "checks": ["text"],
+    "reason": "em (the pronoun) is an alternative form of 'em and shows its chain (Middle English hem < Old English heom), which is in the entry of 'em, not of em; the steps are right."
+  },
+  "biochemistry": {
+    "checks": ["dates"],
+    "reason": "the chain of chemistry < alchemist names Medieval Latin alchimista, which Wiktionary tags as plain Latin; Arabic al-kīmiyāʔ before it is right, only the Latin label's dates are too early. Kept rather than invent a code."
+  },
+  "yonker": {
+    "checks": ["text"],
+    "reason": "the entry names the Dutch word as Jonker / jonkheer (young gentleman); the chain shows the Middle Dutch spelling joncker from the entry's template. The step is right; only the spelling differs from the text."
+  },
+  "lookin'": {
+    "checks": ["text"],
+    "reason": "Phase 3 review: lookin' is a spelling of looking and shows looking's chain (Middle English lokynge < Old English lōciende), which is in the entry of looking, not of lookin'; the steps are right."
+  },
+  "foreclose": {
+    "checks": ["text"],
+    "reason": "Phase 3 review A1: the entry goes on from Old French clos (the past participle of clore), and the step after it comes from close's own line (Latin clausus, from claudō); the entry of foreclose writes the Latin verb only in its first-person form claudō, the chain shows its infinitive claudere. The step is right."
+  }
+}

@@ -1,0 +1,10 @@
+The word data in this folder (langs.json, lemmas.json, words/*.json) is derived from Wiktionary
+(https://en.wiktionary.org/), by Wiktionary contributors, via the kaikki.org (Wiktextract) English extract.
+It is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes made: the entries' etymology text was turned into chains of languages, places and dates, shortened,
+and in places corrected by hand. Word frequencies: wordfreq (CC BY-SA 4.0).
+
+coast.bin is drawn from Natural Earth map data (public domain) via world-atlas (ISC).
+See LICENSES.md in the project for all licence texts.

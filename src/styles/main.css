@@ -1,0 +1,588 @@
+:root {
+  --ink: #05060a;
+  --ink-2: #0b0d14;
+  --ink-3: #141824;
+  --bone: #ede6d6;
+  --bone-2: rgba(237, 230, 214, 0.72);
+  --bone-3: rgba(237, 230, 214, 0.56); /* Phase 2 item 18: at least 4.5:1 on the page ink (was 0.46, 3.9:1) */
+  --bone-4: rgba(237, 230, 214, 0.16);
+  --line: rgba(237, 230, 214, 0.12);
+  --now: #f7e3b5; /* item G: fresh pale-gold ink (was cyan) */
+  --deep: #ffc46b;
+
+  /* origin families (colour-blind-safe set, brightened for a dark ground) */
+  --f-germanic: #69b7ff;
+  --f-italic: #ffa94d;
+  --f-hellenic: #c3a6ff;
+  --f-celtic: #3fd6a4;
+  --f-semitic: #ff7eb6;
+  --f-indoiranian: #f4e35f;
+  --f-sinotibetan: #ff6a4d;
+  --f-other: #b6ae9f;
+  --f-unknown: rgba(237, 230, 214, 0.58); /* readable at 4.5:1 or more (was 0.38) */
+
+  --serif: 'Fraunces Variable', 'Fraunces', 'Babel Latin', 'Babel Greek', Georgia, serif;
+  --sans: 'Inter Variable', 'Inter', 'Babel Latin', 'Babel Greek', system-ui, sans-serif;
+  --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --gutter: clamp(16px, 3.2vw, 48px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  overscroll-behavior: none;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: rgba(111, 231, 255, 0.28); color: var(--bone); }
+a { color: inherit; text-decoration-color: var(--bone-3); text-underline-offset: 3px; transition: text-decoration-color 0.4s var(--ease-out); }
+a:hover { text-decoration-color: var(--bone); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 1px solid var(--now); outline-offset: 4px; border-radius: 2px; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+#gl { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+#gl.is-grabbing { cursor: grabbing; }
+.grain {
+  position: fixed; inset: -50%; pointer-events: none; z-index: 1; opacity: 0; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain 1.2s steps(6) infinite;
+}
+@keyframes grain { 0% { transform: translate(0, 0); } 33% { transform: translate(-3%, 2%); } 66% { transform: translate(2%, -3%); } 100% { transform: translate(-1%, 1%); } }
+
+main { position: relative; z-index: 2; height: 100%; pointer-events: none; }
+main > * { pointer-events: auto; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: fixed; z-index: 5; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: calc(var(--gutter) * 0.75) var(--gutter);
+  pointer-events: none;
+}
+.topbar > * { pointer-events: auto; }
+.mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 17px; letter-spacing: 0.01em; text-decoration: none; font-variation-settings: 'opsz' 24; }
+.mark__glyph { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--bone-2); position: relative; }
+.mark__glyph::after { content: ''; position: absolute; inset: 3px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, var(--deep), var(--now)); }
+.link-btn { background: none; border: 0; padding: 6px 0; cursor: pointer; font-size: 13px; letter-spacing: 0.02em; color: var(--bone-2); transition: color 0.4s var(--ease-out); }
+.link-btn:hover { color: var(--bone); }
+
+/* ---------- intro ---------- */
+.eyebrow { margin: 0 0 14px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--bone-3); font-weight: 500; }
+.intro { position: absolute; left: var(--gutter); top: 50%; transform: translateY(-62%); max-width: min(680px, 52vw); }
+.title {
+  margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(48px, 7.4vw, 124px); line-height: 0.94; letter-spacing: -0.025em;
+  font-variation-settings: 'opsz' 144, 'SOFT' 50;
+}
+.title em { font-style: italic; font-weight: 300; color: var(--bone); font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1; }
+.lede { margin: 26px 0 0; max-width: 34ch; font-size: clamp(15px, 1.15vw, 17px); color: var(--bone-2); line-height: 1.55; }
+
+.composer {
+  position: absolute; left: var(--gutter); bottom: calc(var(--gutter) + 8px + var(--safe-b));
+  width: min(760px, calc(100% - 2 * var(--gutter)));
+  display: grid; grid-template-columns: 1fr auto auto; align-items: end; gap: 0 18px;
+  border-bottom: 1px solid var(--bone-4); padding-bottom: 10px;
+  transition: border-color 0.6s var(--ease-out);
+}
+.composer:focus-within { border-color: var(--bone-3); }
+.composer input {
+  min-width: 0; background: none; border: 0; outline: none; color: var(--bone); padding: 6px 0;
+  font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(20px, 2.1vw, 30px); letter-spacing: -0.005em;
+  font-variation-settings: 'opsz' 48, 'SOFT' 100;
+  caret-color: var(--now);
+}
+.composer input::placeholder { color: var(--bone-3); }
+.composer__count { font-family: var(--mono); font-size: 11px; color: var(--bone-3); padding-bottom: 12px; font-variant-numeric: tabular-nums; }
+.composer__hint { grid-column: 1 / -1; margin: 10px 0 0; min-height: 1.4em; font-size: 12px; color: var(--bone-3); letter-spacing: 0.01em; }
+.composer__hint .bar { display: inline-block; vertical-align: middle; width: 64px; height: 1px; margin-left: 10px; background: var(--bone-4); position: relative; overflow: hidden; }
+.composer__hint .bar i { position: absolute; inset: 0; background: var(--now); transform-origin: left; transform: scaleX(0); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;
+  border-radius: 999px; padding: 10px 18px; font-size: 13px; letter-spacing: 0.02em; font-weight: 500;
+  transition: background-color 0.5s var(--ease-out), color 0.5s var(--ease-out), border-color 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}
+.btn--primary { background: var(--bone); color: var(--ink); border: 1px solid var(--bone); }
+.btn--primary:hover { background: #fff; }
+.btn--ghost { background: rgba(5, 6, 10, 0.35); border: 1px solid var(--bone-4); color: var(--bone); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.btn--ghost:hover { border-color: var(--bone-3); }
+.btn:active { transform: scale(0.98); }
+.btn[disabled] { opacity: 0.4; cursor: default; }
+
+/* ---------- sentence line during play ---------- */
+.sentence-line {
+  position: absolute; left: 50%; top: calc(var(--gutter) + 46px); transform: translateX(-50%);
+  width: min(1100px, calc(100% - 2 * var(--gutter)));
+  text-align: center; font-family: var(--serif); font-weight: 300; font-size: clamp(20px, 2.3vw, 34px); line-height: 1.25;
+  font-variation-settings: 'opsz' 48; pointer-events: none;
+}
+.sentence-line .w { display: inline-block; vertical-align: top; margin: 0 0.16em; transition: color 1s var(--ease-out), opacity 1s var(--ease-out), filter 1s var(--ease-out); }
+.sentence-line .w.is-quiet { color: var(--bone-2); } /* quieter by colour, not opacity, so a lifted quiet word still reads at 4.5:1 (Phase 2 item 18) */
+.sentence-line .w.is-lifted { color: var(--bone-3); filter: blur(0.4px); }
+.sentence-line .w.is-active { color: var(--bone); filter: none; opacity: 1; }
+.sentence-line .w { position: relative; padding-bottom: 1.1em; }
+.sentence-line .w .w__hop { position: absolute; left: 50%; top: 100%; transform: translate(-50%, -1.3em); max-width: 9em; overflow: hidden; text-overflow: ellipsis; text-align: center; font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; color: var(--deep); font-style: normal; height: 1.2em; opacity: 0.85; white-space: nowrap; }
+
+/* ---------- hop labels (positioned in JS) ---------- */
+.labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.hop-label {
+  position: absolute; left: 0; top: 0; will-change: transform, opacity; white-space: nowrap;
+  font-size: 11px; letter-spacing: 0.02em; color: var(--bone-2); padding-left: 12px;
+  text-shadow: 0 0 6px var(--ink), 0 0 2px var(--ink);
+}
+.hop-label::before { content: ''; position: absolute; left: 0; top: 50%; width: 6px; height: 1px; background: currentColor; opacity: 0.6; }
+.hop-label b { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 15px; color: var(--bone); margin-right: 6px; font-variation-settings: 'opsz' 24; }
+.hop-label span { font-family: var(--mono); font-size: 10px; color: var(--deep); margin-left: 4px; }
+.hop-label.is-left { padding-left: 0; padding-right: 12px; }
+.hop-label.is-left::before { left: auto; right: 0; }
+
+/* ---------- timeline ---------- */
+.timeline {
+  position: absolute; left: var(--gutter); right: var(--gutter); bottom: calc(var(--gutter) + var(--safe-b));
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px;
+}
+.timeline[hidden] { display: none; }
+.timeline__year { font-family: var(--mono); font-weight: 300; font-size: clamp(24px, 2.4vw, 38px); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; min-width: 6.4ch; padding-right: 12px; color: var(--bone); }
+.timeline__year #year-era { font-size: 0.32em; letter-spacing: 0.12em; margin-left: 8px; color: var(--bone-3); vertical-align: 0.9em; }
+.timeline__track { position: relative; height: 36px; cursor: pointer; touch-action: none; }
+.timeline__track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--bone-4); }
+.timeline__fill { position: absolute; left: 0; top: 50%; height: 1px; width: 0; background: linear-gradient(90deg, var(--now), var(--deep)); }
+.timeline__knob { position: absolute; top: 50%; left: 0; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--deep); box-shadow: 0 0 14px 2px rgba(255, 196, 107, 0.55); }
+.timeline__ticks { position: absolute; inset: 0; }
+.timeline__ticks i { position: absolute; top: calc(50% + 7px); transform: translateX(-50%); font-style: normal; font-family: var(--mono); font-size: 9.5px; color: var(--bone-3); letter-spacing: 0.04em; white-space: nowrap; }
+.timeline__ticks i::before { content: ''; position: absolute; left: 50%; top: -8px; width: 1px; height: 4px; background: var(--bone-3); }
+.timeline__actions { display: flex; gap: 10px; }
+
+/* ---------- atlas ---------- */
+.atlas {
+  position: absolute; left: var(--gutter); bottom: calc(var(--gutter) + var(--safe-b));
+  width: min(720px, calc(100% - 2 * var(--gutter)));
+}
+.atlas[hidden] { display: none; }
+.atlas__sentence { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(26px, 3.1vw, 48px); line-height: 1.12; letter-spacing: -0.015em; font-variation-settings: 'opsz' 96, 'SOFT' 50; }
+.atlas__sentence button { all: unset; cursor: pointer; position: relative; transition: opacity 0.5s var(--ease-out); border-radius: 2px; }
+.atlas__sentence button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0.02em; height: 1px; background: currentColor; opacity: 0.35; transform-origin: left; transition: opacity 0.4s var(--ease-out); }
+.atlas__sentence button:hover::after, .atlas__sentence button[aria-pressed='true']::after { opacity: 1; }
+.atlas__sentence button:focus-visible { outline: 1px solid var(--now); outline-offset: 3px; }
+.atlas__sentence.has-focus button:not([aria-pressed='true']) { opacity: 0.74; } /* dimmed, but still readable at 4.5:1 (Phase 2 item 18; was 0.35) */
+.atlas__sentence .is-function { opacity: 0.74; }
+.atlas__sentence .is-unknown::after { border-bottom: 1px dotted currentColor; background: none; }
+.atlas__stats { margin: 18px 0 0; font-size: 14px; color: var(--bone-2); }
+.atlas__stats b { font-weight: 500; }
+.atlas__legend { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; color: var(--bone-2); }
+.atlas__legend li { display: inline-flex; align-items: center; gap: 7px; }
+.atlas__legend li i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; box-shadow: 0 0 10px currentColor; background: currentColor; }
+.atlas__legend li.is-key i { width: 18px; height: 0; border-radius: 0; box-shadow: none; background: none; border-top: 1.5px solid var(--bone-2); }
+.atlas__legend li.is-key.is-dashed i { border-top-style: dashed; }
+.atlas__actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.atlas__credit { margin: 16px 0 0; font-size: 11px; color: var(--bone-3); }
+
+/* ---------- word card ---------- */
+.wordcard {
+  position: absolute; right: var(--gutter); top: calc(var(--gutter) + 52px); width: min(380px, calc(100% - 2 * var(--gutter)));
+  max-height: calc(100% - 2 * var(--gutter) - 70px); overflow: auto;
+  padding: 26px 26px 22px; border: 1px solid var(--line); border-radius: 4px;
+  background: rgba(8, 10, 16, 0.72); backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+}
+.wordcard[hidden] { display: none; }
+.wordcard__close { position: absolute; top: 12px; right: 14px; background: none; border: 0; font-size: 22px; line-height: 1; cursor: pointer; color: var(--bone-3); padding: 4px 6px; transition: color 0.4s var(--ease-out); }
+.wordcard__close:hover { color: var(--bone); }
+.wordcard__word { margin: 0 0 18px; font-family: var(--serif); font-weight: 300; font-size: 42px; line-height: 1; letter-spacing: -0.02em; font-variation-settings: 'opsz' 96; }
+.wordcard__chain { list-style: none; margin: 0; padding: 0 0 0 16px; position: relative; }
+.wordcard__chain::before { content: ''; position: absolute; left: 3px; top: 8px; bottom: 8px; width: 1px; background: linear-gradient(var(--now), var(--deep)); opacity: 0.6; }
+.wordcard__chain li { position: relative; padding: 6px 0 8px; }
+.wordcard__chain li::before { content: ''; position: absolute; left: -16px; top: 13px; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); border: 1px solid var(--bone-2); }
+.wordcard__chain li.is-bor::before { border-style: dashed; }
+.wordcard__chain .form { font-family: var(--serif); font-style: italic; font-size: 19px; font-variation-settings: 'opsz' 24; }
+.wordcard__chain .gloss { color: var(--bone-3); font-size: 13px; margin-left: 6px; }
+.wordcard__chain .meta { display: block; font-size: 12px; color: var(--bone-2); }
+.wordcard__chain .meta .rel { font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bone-3); margin-left: 6px; }
+.wordcard__chain .meta .yr { font-family: var(--mono); font-size: 11px; color: var(--deep); }
+.wordcard__note { font-size: 12px; color: var(--bone-3); margin: 12px 0 0; }
+.wordcard__note:empty { display: none; }
+/* Phase 3 items 4, 6, 7: meaning switch, a second named source, a compound's parts */
+.wordcard__senses { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -6px 0 14px; }
+.wordcard__senses[hidden] { display: none; }
+.wordcard__senses-h { font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bone-3); margin-right: 2px; }
+.wordcard__senses button { font: inherit; font-size: 13px; color: var(--bone-2); background: transparent; border: 1px solid rgba(232, 223, 205, 0.28); border-radius: 999px; padding: 4px 11px; cursor: pointer; }
+.wordcard__senses button[aria-pressed='true'] { color: var(--ink); background: var(--bone); border-color: var(--bone); cursor: default; }
+.wordcard__senses button:hover:not([aria-pressed='true']) { color: var(--bone); border-color: var(--bone-2); }
+.wordcard__chain .also { display: block; font-size: 12px; color: var(--bone-3); font-style: italic; }
+.wordcard__chain.has-parts { padding-left: 0; }
+.wordcard__chain.has-parts::before { display: none; }
+.wordcard__chain .wordcard__part { padding: 0 0 10px; }
+.wordcard__chain .wordcard__part::before { display: none; }
+.wordcard__part-h { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; margin: 4px 0 2px; }
+.wordcard__chain--part { padding-left: 16px; }
+.wordcard__link { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--now); text-decoration-color: rgba(247, 227, 181, 0.4); }
+
+/* ---------- about dialog ---------- */
+.about {
+  max-width: 600px; width: calc(100% - 32px); max-height: calc(100% - 48px); padding: 34px 34px 30px; border: 1px solid var(--line); border-radius: 4px;
+  background: rgba(8, 10, 16, 0.92); color: var(--bone); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+}
+.about::backdrop { background: rgba(5, 6, 10, 0.55); }
+.about h2 { margin: 0 0 14px; font-family: var(--serif); font-weight: 300; font-size: 34px; letter-spacing: -0.015em; font-variation-settings: 'opsz' 96; }
+.about h3 { margin: 22px 0 6px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bone-3); font-weight: 500; }
+.about p, .about li { font-size: 14px; color: var(--bone-2); }
+.about ul { padding-left: 18px; margin: 0; }
+.about li { margin: 4px 0; }
+.about form { position: absolute; top: 10px; right: 12px; }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(28px + var(--safe-b)); transform: translate(-50%, 20px); opacity: 0; z-index: 10;
+  background: var(--bone); color: var(--ink); padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 500;
+  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out); pointer-events: none;
+}
+.toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+.noscript, .fallback-note { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--bone-2); z-index: 3; }
+
+/* ---------- state visibility ---------- */
+.intro, .composer, .sentence-line, .timeline, .atlas { transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
+body:not([data-state='intro']) .intro { opacity: 0; transform: translateY(-66%); pointer-events: none; }
+body[data-state='playing'] .composer, body[data-state='atlas'] .composer { opacity: 0; pointer-events: none; transform: translateY(10px); }
+body[data-state='intro'] .sentence-line { opacity: 0; }
+body[data-state='atlas'] .sentence-line { opacity: 0; }
+body.is-loading .composer__hint::after { content: ''; }
+body.tier-low .grain { opacity: 0.05; }
+
+/* Landing reveal (review round 4): a pure CSS animation that starts with the first paint, so the title is
+   readable within about 1 s even while the page's scripts are still busy (it used to wait for a script to
+   add a class, then a 1.2 s staggered transition). Fill mode 'backwards' only: once played, the animation
+   no longer holds the opacity, so the state rules (intro hidden while playing) still apply. */
+@keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+[data-reveal] { animation: reveal 0.45s var(--ease-out) backwards; }
+.intro [data-reveal]:nth-child(2) { animation-delay: 0.06s; }
+.intro [data-reveal]:nth-child(3) { animation-delay: 0.12s; }
+.composer[data-reveal] { animation-delay: 0.28s; }
+
+/* ---------- phone ---------- */
+@media (max-width: 720px) {
+  body { font-size: 14px; }
+  .intro { top: calc(var(--gutter) + 64px); transform: none; max-width: none; right: var(--gutter); }
+  body:not([data-state='intro']) .intro { transform: translateY(-20px); }
+  .title { font-size: clamp(44px, 13vw, 64px); }
+  .lede { margin-top: 16px; font-size: 14px; }
+  .composer { grid-template-columns: 1fr auto; }
+  .composer__count { display: none; }
+  .composer input { font-size: 20px; }
+  .btn { padding: 9px 14px; }
+  .sentence-line { top: calc(var(--gutter) + 40px); font-size: 19px; }
+  .timeline { grid-template-columns: 1fr auto; grid-template-rows: auto auto; gap: 10px 14px; }
+  .timeline__track { grid-column: 1 / -1; grid-row: 2; }
+  .timeline__year { font-size: 24px; }
+  .timeline__actions .btn { padding: 8px 12px; font-size: 12px; }
+  .atlas { max-height: 62%; overflow: auto; padding-top: 30%; background: linear-gradient(to top, rgba(5, 6, 10, 0.94) 55%, rgba(5, 6, 10, 0)); left: 0; right: 0; width: auto; padding-left: var(--gutter); padding-right: var(--gutter); bottom: 0; padding-bottom: calc(var(--gutter) + var(--safe-b)); }
+  .atlas__sentence { font-size: 26px; }
+  .atlas__actions .btn { padding: 8px 13px; font-size: 12px; }
+  .wordcard { top: auto; bottom: calc(12px + var(--safe-b)); right: 12px; left: 12px; width: auto; max-height: 58%; z-index: 6; }
+  .hop-label b { font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* ---------- step 5 additions: label details, lift-off dots ---------- */
+.hop-label em { font-style: normal; font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bone-3); margin-left: 5px; }
+.hop-label q { display: block; quotes: '“' '”'; font-family: var(--serif); font-style: italic; font-size: 12px; color: var(--bone-3); margin-top: 1px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.hop-label.is-quiet { font-size: 10px; }
+.hop-label.is-quiet b { font-size: 13px; color: var(--bone-2); }
+.sentence-line .w.is-joined { margin-left: -0.16em; }
+.sentence-line .w.is-plain { opacity: 0.55; }
+.lift-dot {
+  position: fixed; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; pointer-events: none; opacity: 0; z-index: 4;
+  background: radial-gradient(circle, #fff 0 22%, var(--now) 45%, transparent 72%);
+  box-shadow: 0 0 18px 4px rgba(111, 231, 255, 0.45);
+}
+.lift-dot.is-quiet { transform: scale(0.7); opacity: 0.6; }
+
+/* ---------- step 6 additions ---------- */
+.wordcard__chain .meta .yr { white-space: nowrap; }
+.atlas::before {
+  content: ''; position: absolute; z-index: -1; left: calc(-1 * var(--gutter)); bottom: calc(-1 * var(--gutter)); width: calc(100% + 2 * var(--gutter) + 120px); height: calc(100% + 2 * var(--gutter) + 80px);
+  background: radial-gradient(ellipse at 20% 85%, rgba(5, 6, 10, 0.88) 30%, rgba(5, 6, 10, 0.6) 55%, rgba(5, 6, 10, 0) 75%); pointer-events: none;
+}
+.atlas__sentence { text-shadow: 0 0 18px rgba(5, 6, 10, 0.9); }
+.atlas__sentence .is-plain { color: var(--bone-3); }
+.atlas { isolation: isolate; }
+
+/* ---------- review round 1: readable labels with leader lines ---------- */
+.hop-label { background: rgba(5, 6, 10, 0.66); padding: 3px 7px 3px 12px; border-radius: 3px; text-shadow: none; }
+.hop-label.is-left { padding: 3px 12px 3px 7px; }
+.hop-label.has-leader { padding-left: 7px; padding-right: 7px; }
+.hop-label.has-leader::before { display: none; }
+.hop-leader { position: absolute; left: 0; top: 0; height: 1px; transform-origin: 0 50%; background: rgba(237, 230, 214, 0.45); opacity: 0; pointer-events: none; will-change: transform, opacity; }
+
+/* review round 1: uncertain steps */
+.wordcard__chain li.is-unsure::before { border-style: dotted; opacity: 0.6; }
+.wordcard__chain li.is-unsure .form { opacity: 0.75; }
+/* phase 2: "ultimately" jumps (steps skipped by the entry) */
+.wordcard__chain li.is-ult::before { border-style: dotted; }
+.wordcard__chain .meta .rel--unsure { color: var(--ember, #e0a458); }
+
+/* ---------- review round 2: a clear band for the sentence during the flight ---------- */
+.sentence-line { isolation: isolate; }
+.sentence-line .w { padding-bottom: 0; }
+.sentence-line::before {
+  content: ''; position: absolute; z-index: -1; left: calc(50% - 50vw); width: 100vw;
+  top: calc(-1 * (var(--gutter) + 46px)); bottom: -34px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(5, 6, 10, 0.92) 0%, rgba(5, 6, 10, 0.78) 62%, rgba(5, 6, 10, 0));
+}
+.sentence-line:empty::before { display: none; }
+.sentence-line .w.is-lifted { color: var(--bone-2); filter: none; }
+.sentence-line .w.is-lifted.is-active { color: var(--bone); }
+.hop-label.is-origin b { font-style: normal; }
+
+/* ---------- review round 3 ---------- */
+/* the sentence box: shown from the first second, never behind a reveal delay */
+.composer input { text-overflow: ellipsis; }
+.composer__hint { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 10px; }
+.composer__note { color: var(--bone-2); max-width: 62ch; }
+.composer__examples { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { cursor: pointer; border: 1px solid var(--bone-4); background: rgba(5, 6, 10, 0.5); color: var(--bone); border-radius: 999px; padding: 5px 12px; font-size: 12px; font-family: var(--serif); font-style: italic; transition: border-color 0.4s var(--ease-out); }
+.chip:hover { border-color: var(--bone-3); }
+
+/* "New sentence": always there once a sentence is playing or shown; opens the box docked at the top */
+.topbar__nav { display: flex; align-items: center; gap: 18px; }
+.btn--small { padding: 6px 14px; font-size: 12px; }
+/* the top bar is one line at every width: on a phone a wrapped name or link ran into the headline below it */
+.mark, .topbar__nav > * { white-space: nowrap; flex: none; }
+@media (max-width: 720px) {
+  .mark { font-size: 15px; gap: 8px; }
+  .topbar__nav { gap: 12px; }
+  .topbar__nav .btn--small { padding: 6px 10px; }
+  .topbar__nav .link-btn { font-size: 12px; }
+}
+.topbar__new { display: none; }
+body:not([data-state='intro']) .topbar__new { display: inline-flex; }
+
+/* focus rings only for keyboard focus; the result panel takes programmatic focus without a ring */
+.atlas:focus { outline: none; }
+.atlas__missing { color: var(--bone-3); }
+.atlas__sentence .is-missing { color: var(--bone-3); }
+.timeline__year #year-num { white-space: nowrap; }
+/* round 3, E3: on phones the atlas panel scrolls, and a scrolling box clips anything drawn outside it,
+   so the soft dark backing behind the text showed as a hard edge across the globe's glow; the panel's own
+   gradient already does that job there */
+@media (max-width: 720px) { .atlas::before { display: none; } }
+/* (round 3's every-other-tick rule on phones is replaced by the measured layout in src/ui/timeline.ts) */
+
+/* ---------- item G: labels as engraved-map annotations (no boxes) ----------
+   The form in Fraunces italic; language in small mono capitals; the date in gold. A soft darkening that
+   fades to nothing behind the text keeps it legible over coastlines; a thin leader runs from a small ring
+   at the point to the text. */
+.hop-label {
+  background: radial-gradient(ellipse farthest-side at 50% 50%, rgba(5, 6, 10, 0.78) 35%, rgba(5, 6, 10, 0.5) 70%, rgba(5, 6, 10, 0) 100%);
+  border-radius: 0; padding: 5px 12px 5px 6px;
+  font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bone-2);
+  text-shadow: 0 0 3px var(--ink), 0 0 9px var(--ink);
+}
+.hop-label.is-left { padding: 5px 6px 5px 12px; }
+.hop-label.has-leader { padding-left: 6px; padding-right: 12px; }
+.hop-label::before, .hop-label.has-leader::before { display: none; }
+.hop-label b { text-transform: none; letter-spacing: 0; font-size: 16px; margin-right: 7px; }
+.hop-label q, .hop-label em { text-transform: none; letter-spacing: 0.02em; }
+.hop-label em { text-transform: uppercase; color: var(--bone-3); }
+.hop-label span { color: var(--deep); letter-spacing: 0.04em; margin-left: 6px; }
+.hop-label.is-quiet b { font-size: 13px; }
+.hop-leader { background: rgba(237, 230, 214, 0.42); }
+.hop-leader::before {
+  content: ''; position: absolute; left: -3.5px; top: -3px; width: 7px; height: 7px; box-sizing: border-box;
+  border: 1px solid rgba(237, 230, 214, 0.9); border-radius: 50%; background: rgba(5, 6, 10, 0.6);
+}
+@media (max-width: 720px) { .hop-label b { font-size: 14px; } }
+.hop-label { font-size: 9.5px; }
+.hop-label span { text-transform: none; letter-spacing: 0.02em; }
+/* item G: the close regional view can run under the top bar; keep its text legible over coastlines */
+.topbar a, .topbar button.btn--ghost:not(:hover), .topbar__nav > * { text-shadow: 0 0 6px var(--ink), 0 0 12px var(--ink); }
+
+/* ---------- review round 4 ---------- */
+/* how the words came into English: a second line under the family shares */
+.atlas__entry { margin: 8px 0 0; font-size: 13px; color: var(--bone-3); line-height: 1.5; }
+.atlas__entry b { font-weight: 500; color: var(--bone-2); }
+.atlas__entry[hidden] { display: none; }
+.atlas__depth { display: block; margin-top: 2px; }
+/* one family dominates ("100% Germanic"): the entry line becomes the main statistic */
+.atlas.is-one-family .atlas__stats { font-size: 12px; margin-top: 14px; }
+.atlas.is-one-family .atlas__entry { font-family: var(--serif); font-style: italic; font-size: clamp(16px, 1.35vw, 20px); color: var(--bone-2); margin-top: 6px; }
+.atlas.is-one-family .atlas__entry b { font-style: normal; color: var(--bone); }
+.atlas.is-one-family .atlas__depth { font-size: 0.8em; color: var(--bone-3); }
+/* item 6: the map stays clear of the text: a deeper, wider dark wash behind the atlas panel */
+.atlas::before {
+  width: calc(100% + 2 * var(--gutter) + 260px); height: calc(100% + 2 * var(--gutter) + 220px);
+  background: radial-gradient(ellipse farthest-corner at 0% 100%, rgba(5, 6, 10, 0.96) 0%, rgba(5, 6, 10, 0.93) 52%, rgba(5, 6, 10, 0.62) 68%, rgba(5, 6, 10, 0) 86%);
+}
+.atlas__stats, .atlas__entry, .atlas__legend { text-shadow: 0 0 12px rgba(5, 6, 10, 0.95); }
+/* shared labels: all forms when there is room, else the first few and "+n" — all of them on hover */
+.hop-label .lf-full { display: none; }
+.hop-label.is-full .lf-full, .hop-label.is-origin:hover .lf-full { display: inline; }
+.hop-label.is-full .lf-short, .hop-label.is-origin:hover .lf-short { display: none; }
+.hop-label.is-origin:has(.lf-short) { pointer-events: auto; cursor: default; }
+.hop-label.is-origin:hover { z-index: 2; }
+.hop-label b .lf-short, .hop-label b .lf-full { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; margin: 0; padding: 0; }
+
+/* ---------- Phase 2, item 10: the results fill the left column (sentence at the top, figures as a block) ---------- */
+.st__dot { color: var(--bone-3); }
+@media (min-width: 721px) {
+  .atlas { top: calc(var(--gutter) + 72px); display: flex; flex-direction: column; width: min(640px, 44vw); }
+  .atlas__sentence { font-size: clamp(34px, 3.5vw, 62px); line-height: 1.1; }
+  .atlas__stats { display: flex; flex-wrap: wrap; gap: 16px 30px; margin-top: clamp(22px, 4vh, 44px); padding-top: 18px; border-top: 1px solid var(--bone-4); }
+  .atlas__stats .st { display: flex; flex-direction: column; min-width: 64px; }
+  .atlas__stats .st b { font-family: var(--serif); font-weight: 300; font-size: clamp(28px, 2.5vw, 44px); line-height: 1; letter-spacing: -0.02em; font-variation-settings: 'opsz' 96; }
+  .atlas__stats .st__l { margin-top: 7px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bone-2); }
+  .atlas__stats .st__dot { display: none; }
+  .atlas.is-one-family .atlas__stats { font-size: 14px; margin-top: clamp(22px, 4vh, 44px); }
+  .atlas__entry { margin-top: 14px; }
+  .atlas__legend { margin-top: auto; padding-top: 22px; }
+  .atlas__actions { margin-top: 20px; }
+  .atlas::before {
+    left: calc(-1 * var(--gutter)); top: calc(-1 * var(--gutter) - 72px); bottom: auto;
+    width: calc(100% + 2 * var(--gutter) + 160px); height: calc(100% + 2 * var(--gutter) + 72px);
+    background: linear-gradient(90deg, rgba(5, 6, 10, 0.9) 0%, rgba(5, 6, 10, 0.78) 62%, rgba(5, 6, 10, 0) 100%);
+  }
+}
+
+/* ---------- Phase 2, item 15: the image's shape, beside Save image ---------- */
+.atlas__shape { display: inline-flex; align-self: center; gap: 2px; border: 1px solid var(--bone-4); border-radius: 999px; padding: 2px; }
+.atlas__shape button { cursor: pointer; border: 0; background: none; color: var(--bone-2); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+.atlas__shape button:hover { color: var(--bone); }
+.atlas__shape button[aria-pressed='true'] { color: var(--ink); background: var(--bone); }
+.atlas__shape button:focus-visible { outline: 1px solid var(--now); outline-offset: 2px; }
+
+/* ---------- Phase 2, item 17: old forms ---------- */
+.hop-label b sub, .hop-label b sup, .wordcard__chain .form sub, .wordcard__chain .form sup { font-size: 0.68em; line-height: 0; font-style: normal; }
+.hop-label b sub, .wordcard__chain .form sub { vertical-align: -0.22em; }
+.hop-label b sup, .wordcard__chain .form sup { vertical-align: 0.5em; }
+.form-native { font-style: normal; opacity: 0.75; font-size: 0.9em; }
+.form-missing { font-style: italic; color: var(--bone-3); font-size: 0.85em; }
+
+/* anything marked hidden stays hidden, whatever display a component rule gives it (Copy link without a public address) */
+[hidden] { display: none !important; }
+
+/* Phase 2 item 21: the licence texts, collapsed at the end of the About dialog */
+.about__licences { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+.about__licences summary { cursor: pointer; font-size: 13px; color: var(--bone-2); }
+.about__licences pre { margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--mono); font-size: 11px; line-height: 1.5; color: var(--bone-2); }
+/* Phase 3 item 9: the question mark on an uncertain step, and the legend's two further line styles */
+.hop-label .q, .wordcard__chain .q { font-style: normal; font-weight: 600; color: var(--ember, #e0a458); margin-left: 1px; }
+.atlas__legend li.is-key.is-faint i { border-top-style: dashed; opacity: 0.5; }
+.atlas__legend li.is-key.is-dotted i { border-top-style: dotted; border-top-width: 2px; }
+/* Phase 3 visual item 8: no interface text below 11 px; label text over the map sits on a near-opaque
+   backing, so its contrast is measured against the backing, not the coasts and routes under it */
+.hop-label, .hop-label.is-quiet { font-size: 11px; }
+.hop-label span, .hop-label em { font-size: 11px; }
+.hop-label em { color: var(--bone-2); }
+.hop-label { background: radial-gradient(ellipse farthest-side at 50% 50%, rgba(5, 6, 10, 0.9) 55%, rgba(5, 6, 10, 0.72) 80%, rgba(5, 6, 10, 0) 100%); }
+.sentence-line .w .w__hop { font-size: 11px; }
+.timeline__ticks i { font-size: 11px; color: var(--bone-2); }
+.wordcard__chain .meta .rel { font-size: 11px; }
+.atlas__shape button, .atlas__stats .st__l { font-size: 11px; }
+/* Phase 3 visual item 4: the figures stay together (no empty band between statistics and legend); the free
+   space goes below the block, where nothing reads as missing */
+@media (min-width: 721px) {
+  .atlas__legend { margin-top: clamp(22px, 4vh, 40px); }
+  .atlas { justify-content: flex-start; } /* no overflow clipping: it would cut the panel's soft fade into a hard edge */
+}
+/* Phase 3 visual item 5: the word card is opaque everywhere (blur is not relied on: builds drop the unprefixed
+   backdrop-filter and Firefox may lack it), and on a phone it opens under the top bar, clear of Save and the
+   image-shape switch at the bottom of the results */
+.wordcard { background: rgb(8, 10, 16); }
+@media (max-width: 720px) {
+  .wordcard { top: calc(58px + env(safe-area-inset-top, 0px)); bottom: auto; max-height: 50%; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6); }
+}
+/* Phase 3 review B1: tick labels are placed by src/ui/timeline.ts (layoutTicks): kept inside the track (shifted
+   by --shift, the mark stays on its year) and a label that would touch a kept one shows its mark only */
+.timeline__ticks i { transform: translateX(calc(-50% + var(--shift, 0px))); }
+.timeline__ticks i::before { left: calc(50% - var(--shift, 0px)); }
+.timeline__ticks i.is-quiet { color: transparent; }
+.timeline__track { margin-left: 4px; }
+/* Phase 3 item 8: the year counter's unit ("BCE", "century") never below 11 px */
+.timeline__year #year-era { font-size: max(11px, 0.32em); }
+/* Phase 3 review B3: a label sits on a tight, crisp plate the size of its text (the soft fading backing read
+   as dark smudges across the map); B2: the leader line is clearly visible */
+.hop-label { background: rgba(6, 8, 13, 0.88); border-radius: 3px; padding: 2px 6px 3px; text-shadow: none; box-shadow: 0 0 0 1px rgba(237, 230, 214, 0.1); }
+.hop-label.is-left, .hop-label.has-leader { padding: 2px 6px 3px; }
+.hop-label b { margin-right: 6px; }
+.hop-label em { margin-left: 6px; }
+.hop-label q { display: block; max-width: none; overflow: visible; text-overflow: clip; white-space: nowrap; }
+.hop-label .more { font-style: normal; font-family: var(--mono); font-size: 11px; text-transform: none; letter-spacing: 0; color: var(--bone-3); margin-left: 4px; }
+.hop-leader { background: rgba(237, 230, 214, 0.75); }
+/* review B10/B12: the plate is opaque (no coastline through a label), one even gap before the tag */
+.hop-label { background: rgb(6, 8, 13); }
+.hop-label em { margin-left: 5px; }
+
+/* Phase 3 review B5 and B12: the map never shows through interface text or controls. Each text area has a
+   solid ground (an opaque dark band that fades out only beyond the text): the top bar, the sentence during the
+   flight, the timeline with its buttons, and the results panel */
+body:not([data-state='intro']) .topbar::before {
+  content: ''; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: calc(100% + 18px); pointer-events: none;
+  background: linear-gradient(to bottom, rgb(5, 6, 10) 0%, rgb(5, 6, 10) calc(100% - 18px), rgba(5, 6, 10, 0) 100%);
+}
+.sentence-line::before { bottom: -44px; background: linear-gradient(to bottom, rgb(5, 6, 10) 0%, rgb(5, 6, 10) calc(100% - 44px), rgba(5, 6, 10, 0)); }
+/* Owner review: nothing fades over the headline during the flight. The top bar's dark ground ended in a
+   gradient that lay across the upper half of the sentence (the top bar is drawn above it); during the flight
+   the sentence's own band is the ground for both, so the top bar's is switched off. Every word is fully bright. */
+body[data-state='playing'] .topbar::before { display: none; }
+.sentence-line .w, .sentence-line .w.is-quiet, .sentence-line .w.is-lifted, .sentence-line .w.is-lifted.is-quiet, .sentence-line .w.is-lifted.is-active { color: var(--bone); opacity: 1; filter: none; }
+.timeline { isolation: isolate; }
+.timeline::before {
+  content: ''; position: absolute; z-index: -1; left: calc(-1 * var(--gutter)); right: calc(-1 * var(--gutter)); top: -26px; bottom: calc(-1 * (var(--gutter) + var(--safe-b))); pointer-events: none;
+  background: linear-gradient(to top, rgb(5, 6, 10) 0%, rgb(5, 6, 10) calc(100% - 26px), rgba(5, 6, 10, 0) 100%);
+}
+@media (min-width: 721px) {
+  /* B12: the results column is balanced (the block sits in the middle of its column, no empty lower left) */
+  body[data-state='atlas'] .atlas { justify-content: safe center; bottom: calc(var(--gutter) + var(--safe-b)); }
+  body[data-state='atlas'] .atlas::before {
+    background: linear-gradient(90deg, rgb(5, 6, 10) 0%, rgb(5, 6, 10) calc(100% - 170px), rgba(5, 6, 10, 0) 100%);
+  }
+}
+/* B7: lines are balanced (no word or figure alone on the last line); an item never breaks inside */
+.atlas__sentence, .sentence-line, .atlas__entry, .atlas__stats { text-wrap: balance; }
+.atlas__stats .st, .atlas__entry .nw, .atlas__sentence .nw { white-space: nowrap; }
+/* (Phase 3 build 3: set by balanceRows when three statistics would leave one alone: a long label wraps instead) */
+.atlas__stats.is-wrapl .st { white-space: normal; max-width: 13em; }
+/* B6: on short landscape screens (1024x768) the whole panel, credit line included, fits its column */
+@media (min-width: 721px) and (max-height: 820px) {
+  .atlas { top: calc(var(--gutter) + 56px); }
+  .atlas__sentence { font-size: clamp(28px, 3.1vw, 44px); }
+  .atlas__stats { margin-top: 18px; padding-top: 12px; }
+  .atlas__stats .st b { font-size: clamp(24px, 2.2vw, 34px); }
+  .atlas__legend { margin-top: 14px; }
+  .atlas__actions { margin-top: 12px; }
+  .atlas__credit { margin-top: 10px; }
+}
+@media (max-width: 720px) {
+  .atlas { background: linear-gradient(to bottom, rgba(5, 6, 10, 0) 0, rgb(5, 6, 10) 26vw, rgb(5, 6, 10) 100%); }
+}
+
+/* ---------- Milestone 1: the results stay on the globe ---------- */
+/* shown under the legend when a word's far end is on the other side of the globe */
+.atlas__hint { margin: 12px 0 0; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bone-2); }
+.atlas__hint::before { content: '↻'; margin-right: 7px; color: var(--deep); }
+.atlas__hint[hidden], .atlas__noglobe[hidden] { display: none; }
+/* no 3D graphics in this browser: the results without a globe, and one line saying so */
+.atlas__noglobe { margin: 12px 0 0; font-size: 13px; color: var(--bone-3); }
+body.no-webgl #gl, body.no-webgl .grain { display: none; }
+
+/* ---------- Milestone 1: the marker after a word with other meanings (tap: the next meaning) ---------- */
+/* a small ring with a dot, raised like a footnote mark; its touch area is 24px although the mark is 9px */
+.atlas__sentence button.alt { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin: 0 -6px 0 -5px; vertical-align: 0.55em; opacity: 1; }
+.atlas__sentence button.alt::after { content: none; }
+.atlas__sentence button.alt i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--bone-2); background: radial-gradient(circle, var(--bone-2) 0 1.5px, transparent 2px); transition: border-color 0.3s var(--ease-out), transform 0.3s var(--ease-out); }
+.atlas__sentence button.alt:hover i, .atlas__sentence button.alt:focus-visible i { border-color: var(--deep); transform: scale(1.25); }
+.atlas__sentence button.alt:focus-visible { outline: 1px solid var(--now); outline-offset: -4px; border-radius: 50%; }
+.atlas__sentence.has-focus button.alt { opacity: 1; }

@@ -1,0 +1,28 @@
+{
+"_about": "Each word's chain was compared with the Etymology section of its English Wiktionary page, fetched on 2026-12-04 (raw wikitext, read only). 'wrong' = a step that the page contradicts (wrong language, wrong word, or a step that is not an ancestor). 'doubtful' = not contradicted, but missing a step, or shown as certain where the page says 'perhaps'. Words already fixed by hand overrides and the 30 words of the first spot check were excluded from both samples.",
+"A": {
+ "subjects": {"v": "wrong", "note": "Latin subiectus is a calque of Greek ὑποκείμενον, not borrowed from it; the PIE root belongs to Latin iaciō"},
+ "exchange": {"v": "wrong", "note": "Vulgar Latin *excambiāre = ex + cambiō; the chain followed the prefix 'ex'"},
+ "thompson": {"v": "wrong", "note": "Thom + -son 'son of Thomas'; the chain followed the suffix -son"},
+ "turn": {"v": "wrong", "note": "Old English turnian came from Latin tornāre (partly via French), not from Old French"},
+ "coat": {"v": "wrong", "note": "Latin cotta is from Proto-Germanic *kuttô; PIE root given only as 'possibly' *gew-, not *gʷewd-"},
+ "georgia": {"v": "wrong", "note": "Persian gurj ← Middle Persian wiruzān; Greek Geōrgios only influenced the Latin form"},
+ "mixed": {"v": "wrong", "note": "an Old English step with no letters (','), and Latin mixtus is a cognate, not an ancestor"},
+ "rid": {"v": "wrong", "note": "from Old English *ryddan / Proto-Germanic *riudijaną 'to clear', not hreddan 'to rescue'"},
+ "barry": {"v": "wrong", "note": "anglicised Irish Bairre (short for Fionnbharr), not French barré"},
+ "trip": {"v": "doubtful", "note": "Old French triper is given as 'perhaps' (or Middle Dutch trippen)"},
+ "serious": {"v": "doubtful", "note": "PIE *swer- is given as 'possibly'"},
+ "associate": {"v": "doubtful", "note": "skips Middle English associat and Latin associātus"},
+ "christopher": {"v": "doubtful", "note": "skips Late Latin Christophorus"},
+ "microsoft": {"v": "doubtful", "note": "a blend of microcomputer + software; only the 'computer' half is traced"}
+},
+"B": {
+ "update": {"v": "wrong", "note": "up- + date (time); the chain took 'date' the fruit (Greek dáktylos, Hebrew) and then an impossible Late Latin step"},
+ "bowl": {"v": "wrong", "note": "Proto-Germanic *bullǭ; Latin bulla is not its ancestor"},
+ "historical": {"v": "wrong", "note": "history/historic + -al; the chain followed the suffix 'al' to a Hindi word"},
+ "trump": {"v": "wrong", "note": "card sense: possibly from French triomphe; the chain mixed in the 'trumpet' etymology (Frankish *trumpa)"},
+ "genetic": {"v": "doubtful", "note": "coined in English from genesis; Greek γίγνομαι is the ultimate source, not a direct one"},
+ "particularly": {"v": "doubtful", "note": "skips Latin particulāris / pars"},
+ "layer": {"v": "doubtful", "note": "lay + -er; skips from Middle English straight to PIE"}
+}
+}

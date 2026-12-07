@@ -1,0 +1,1095 @@
+# Early stops in the top 10,000 (Phase 3 review A1 d)
+
+Chains continued by rule: 1013 words of the top 10,000 (102 of the top 1,000); log data/raw/p3/continued.txt.
+Chains that still end in one of those languages: 988 (67 in the top 1,000). Each line: the entry text from the last form on, which shows why the chain ends there.
+
+- 19 **are**: ends at Old English earun. Entry: “earun, earon (“are”, plural). Possibly reinforced by the Old Norse plural forms in er-, this displaced the alternative forms Old English sind and bēoþ. In the second person singular it displaced archaic art. Further etym”
+- 56 **their**: ends at Old Norse þeirra. Entry: “þeirra. Replaced native Old English heora.”
+- 64 **she**: ends at Old English hēo. Entry: “hēo (whence dialectal English hoo), with an irregular change in stress from hēo to heō /hjoː/, then a development from /hj-/ to /ç/ to /ʃ-/, similar to the derivation of Shetland from Old Norse Hjaltland. In this case, s”
+- 129 **never**: ends at Old English nǣfre. Entry: “nǣfre (“never”), equivalent to ne + ever.”
+- 130 **those**: ends at Middle English tho. Entry: “thos (“those”), alteration of tho pl (“the; those”), equivalent to tho (“the; those”) + -s (plural ending), partly by analogy with thes (“these”), whose final -s is original and not a plural ending. More at tho.”
+- 134 **down** (towards a lower place): ends at Old English dūn. Entry: “dūne (“down”), aphetic form of adūne (“down, downward”), from earlier ofdūne (“down”, literally “off the hill”), from of (“of, off of”) + dūn (“hill, mount, dune, down”). More at Etymology 2 below. For the development fr”
+- 138 **last** (final, most recent): ends at Old English latost. Entry: “latost. Doublet of latest.”
+- 169 **since**: ends at Old English sīþþan. Entry: “sīþþan, from the phrase sīþ þǣm (“after/since that (time)”), from sīþ (“since, after”) + þǣm dative singular of þæt. Cognate with Dutch sinds (“since”), German seit (“since”), Danish siden (“since”), Icelandic síðan (“si”
+- 185 **each**: ends at Old English ǣġhwelċ. Entry: “ǣġhwelċ. Comparable to aye + alike. Compare Scots ilk, elk (“each, every”), Saterland Frisian älk (“each”), West Frisian elk, elts (“each”), Dutch elk (“each”), Low German elk, ellik (“each”), German Low German elk, elke”
+- 198 **ever**: ends at Old English ǣfre. Entry: “ǣfre, originally a phrase whose first element undoubtedly consists of Old English ā (“ever, always”) + in (“in”) + an element possibly from feorh (“life, existence”) (dative fēore). Compare Old English ā tō fēore (“ever ”
+- 234 **group**: ends at Italian gruppo. Entry: “gruppo, groppo (“a knot, heap, group, bag (of money)”). Displaced native Old English hād (“tribe, group”). In the "group theory" sense, calqued from French groupe, a term coined by the young French mathematician Évariste”
+- 255 **live** (alive; in real time): ends at Old English on līfe. Entry: “From Middle English lefe, lifen, libbe, libben, live, luvien, lyven, from Old English libban, lifian (“to live; be alive”), from Proto-West Germanic *libbjan, from Proto-Germanic *libjaną (“to live”), from Proto-Indo-Eur”
+- 262 **bad**: ends at Old English bæddel. Entry: “bæddel (“hermaphrodite”) (for loss of -el compare Middle English muche from Old English myċel, and Middle English wenche from Old English wenċel), or at least related to it and/or to bǣ̆dan (“to defile”), compare Old Hig”
+- 263 **doesn't**: ends at Middle English doth. Entry: “From does + -n't.”
+- 291 **try**: ends at Anglo-Norman trier. Entry: “trier, triher, triere (“to divide, separate, choose, select, prove, determine, try a case”), Old French trier (“to choose, pick out or separate from others, sift, cull”), of uncertain origin. Cognate with Occitan triar (”
+- 293 **yes**: ends at Old English ġīese. Entry: “ġīese (“by all means, of course, yes”), derived from the same root as yea. Compare Faroese júsá (“yes, indeed, certainly”).”
+- 295 **american**: ends at Italian Amerigo. Entry: “From America + -n. Compare New Latin amerī̆canus.”
+- 313 **trying**: ends at Anglo-Norman trier. Entry: “trier, triher, triere (“to divide, separate, choose, select, prove, determine, try a case”), Old French trier (“to choose, pick out or separate from others, sift, cull”), of uncertain origin. Cognate with Occitan triar (”
+- 349 **oh**: ends at Middle English o. Entry: “om Middle English o.”
+- 350 **post** (the mail; to send by mail): ends at Italian posto. Entry: “Inherited from Middle English post, from Old English post (“pillar, door-post”) and Old French post (“post, upright beam”), both from Latin postis (“door, post, doorpost”).”
+- 388 **lost**: ends at Old English losian. Entry: “losian. The modern pronunciation with /uː/ (instead of the /oʊ~əʊ/ that would be expected from Early Modern /ɔː/) is due to conflation with loose.”
+- 389 **research**: ends at Old French recerchier. Entry: “recerchier (“to seek, to look for”), by surface analysis, re- + search.”
+- 415 **yeah**: ends at Old English ġīese. Entry: “Colloquial form of yea or yes. Compare nah. Analyzable as yes + -h.”
+- 429 **happy**: ends at Middle English hap. Entry: “happy (“fortunate, happy”), perhaps an alteration of Middle English happyn, happen (“fortunate, happy”), possibly related to or from Old Norse heppinn (“fortunate, happy”); and potentially assimilated to be equivalent to”
+- 471 **check** (to inspect): ends at Old French eschequier. Entry: “eschequier and partly from the noun (see above).”
+- 485 **fun**: ends at Middle English fon. Entry: “fonne, fon (“foolish, simple, silly”) or fonnen (“make a fool of”), from Middle English fonne (“a fool, dupe”), probably of North Germanic origin, related to Swedish fånig (“foolish”), Swedish fåne (“a fool”), from Old N”
+- 494 **easy**: ends at Old French eise. Entry: “From Middle English esy, eesy, partly from Middle English ese (“ease”) + -y, equivalent to ease + -y, and partly from Anglo-Norman eisé from Old French aisié (“eased, at ease, at leisure”), past participle of aisier (“to”
+- 507 **available**: ends at Old French valoir. Entry: “From Middle English available, avayllable, avayleable, equivalent of avail + -able.”
+- 515 **sometimes**: ends at Middle English somtyme. Entry: “somtymes, som tymes, equivalent to sometime + -s (adverbial suffix). Compare West Frisian somstiden (“sometimes”), Dutch somtijds, somwijlen (“sometimes”).”
+- 538 **across**: ends at Anglo-Norman croiz. Entry: “croiz, a-creoyz, from Anglo-Norman an (“in, on”) + croiz (“in the form of a cross”). More at cross. By surface analysis, a- + cross.”
+- 564 **de**: ends at French de. Entry: “de (“of”).”
+- 565 **department**: ends at Middle French département. Entry: “département. Later senses borrowed from Modern French département. Doublet of département.”
+- 584 **america**: ends at Italian Amerigo. Entry: “Amerigo Vespucci (1454–1512). Amerigo is an Italian name derived from a Germanic language and is etymologically related to Henry and Emmerich. The earliest known use of America for the (South) American continent is on a ”
+- 588 **killed**: ends at Middle English killen. Entry: “killen, kyllen, cüllen (“to strike, beat, cut”), of obscure origin. Cognate with Scots kele, keil (“to kill”). * Perhaps from unattested Old English *cyllan, from Proto-West Germanic *kwulljan, from Proto-Germanic *kwulj”
+- 590 **miss** (title for a young woman): ends at Old French maistre. Entry: “Verb from Middle English missen, from Old English missan (“to miss, escape the notice of a person”), from Proto-West Germanic *missijan, from Proto-Germanic *missijaną (“to miss, go wrong, fail”), from Proto-Indo-Europea”
+- 597 **account** (to explain or consider): ends at Old French acounter. Entry: “From Middle English acounte, from Anglo-Norman acunte (“account”), from Old French aconte, from aconter (“to reckon”), from Latin computō (“to sum up”).”
+- 609 **above**: ends at Old English bufan. Entry: “bufan, onbufan, from on (“on”) + bufan (“over”), (akin to Icelandic ofan (“from above”), Middle Dutch bōven, Old Frisian bova, Middle High German bobene) from bī (“by”) + ufan (“over”); also cognate with Danish oven, Dut”
+- 632 **english**: ends at Old English Engle. Entry: “Engle (“the Angles”), a Germanic tribe + -isċ; equivalent to Engle + -ish. Doublet of Anglish. Compare West Frisian Ingelsk, Scots Inglis (older ynglis), Dutch Engels, Danish engelsk, Old French Englesche (whence French ”
+- 647 **view**: ends at Old French veue. Entry: “veue f (French vue f), feminine past participle of veoir (“to see”) (French voir). Cognate with Italian vedere, as well as Portuguese and Spanish ver. Doublet of veduta and vista.”
+- 650 **british**: ends at Old English Brettisċ. Entry: “Brettisċ. The spelling with single -t- appears in the 13th century under the influence of Medieval Latin Britannicus, but spelling with -tt- persists alongside -t- during the 13th to at least 18th centuries. In reference”
+- 681 **alone**: ends at Old English eall ān. Entry: “eall ān (“completely alone”), equivalent to al- (“all”) + one. Cognate with Scots alane (“alone”), Saterland Frisian alleene (“alone”), West Frisian allinne (“alone”), Dutch alleen (“alone”), Low German alleen (“alone”),”
+- 682 **average**: ends at Old Italian avaria. Entry: “avaria where it is first attested in the 12th century in the context of Mediterranean trade. From there most sources trace it to Arabic عَوَارِيَّة (ʕawāriyya, “damaged goods”), from عَوَار (ʕawār, “fault, blemish, defec”
+- 695 **park**: ends at Frankish *parrik. Entry: “parrik (“enclosure, pen, fence”). Cognate with Dutch perk (“enclosure; flowerbed”), Old High German pfarrih, pferrih (“enclosure, pen”), Old English pearroc (“enclosure”) (whence modern English paddock), Old Norse parrak”
+- 697 **press** (the news media; a printing or pressing machine): ends at Old English press. Entry: “pressen (“to crowd, thring, press”), from Old French presser (“to press”) (Modern French presser) from Latin pressāre, from pressus, past participle of premere "to press". Displaced native Middle English thringen (“to pr”
+- 702 **tried**: ends at Anglo-Norman trier. Entry: “trier, triher, triere (“to divide, separate, choose, select, prove, determine, try a case”), Old French trier (“to choose, pick out or separate from others, sift, cull”), of uncertain origin. Cognate with Occitan triar (”
+- 707 **bill** (a bird's beak): ends at Old English bile. Entry: “From Middle English bille, from Anglo-Norman bille, from Old French bulle, from Medieval Latin bulla (“seal, sealed document”). Doublet of bull (“papal bull; bubble”) and bulla.”
+- 762 **groups**: ends at Italian gruppo. Entry: “gruppo, groppo (“a knot, heap, group, bag (of money)”). Displaced native Old English hād (“tribe, group”). In the "group theory" sense, calqued from French groupe, a term coined by the young French mathematician Évariste”
+- 763 **hey**: ends at Old English *hē. Entry: “hē, ēa (interjection), attested as first element in hēlā, ēalā (“O!, alas!, oh!, lo!”). Cognate with Dutch hé, hei (“hi, hey”), German hei (“hey, wow”), Danish and Swedish hej (“hello, hey”), Faroese hey (“hey, hello”), ”
+- 765 **mom**: ends at English momma. Entry: “momma.”
+- 800 **dog**: ends at Old English dogga. Entry: “dogga, of uncertain origin. The original meaning seems to have been a common dog, as opposed to a well-bred one, or something like 'cur', and perhaps later came to be used for stocky dogs. Possibly a pet-form diminutive ”
+- 811 **stage**: ends at Old French ester. Entry: “ester (“to be standing, be located”). Cognate with Old English stæþþan (“to make staid, stay”), Old Norse steðja (“to place, provide, confirm, allow”), Old English stede (“state, status, standing, place, station, site”).”
+- 816 **attack**: ends at Frankish *stakkijan. Entry: “stakkijan (“to stick, stick to, attach”). Doublet of attach. Displaced native Middle English onresen, from Old English onrǣsan (“to attack”); and Middle English resinge (“an assault, attack”) (compare Old English onrǣs (”
+- 826 **kill**: ends at Middle English killen. Entry: “killen, kyllen, cüllen (“to strike, beat, cut”), of obscure origin. Cognate with Scots kele, keil (“to kill”). * Perhaps from unattested Old English *cyllan, from Proto-West Germanic *kwulljan, from Proto-Germanic *kwulj”
+- 828 **perhaps**: ends at Middle English hap. Entry: “happes, perhappous, variant of earlier perhap (“perhaps, possibly”), equivalent to per- + hap (“chance, coincidence”) + -s, on model of Middle English parchaunce (modern perchance).”
+- 830 **release**: ends at Old French relaisser. Entry: “relaisser (variant of relascher).”
+- 852 **lose**: ends at Old English losian. Entry: “losian. The modern pronunciation with /uː/ (instead of the /oʊ~əʊ/ that would be expected from Early Modern /ɔː/) is due to conflation with loose.”
+- 855 **race** (a group of people by ancestry): ends at Italian razza. Entry: “From Middle English race, partially from Old English rǣs (“a race, swift or violent running, rush, onset”), from Proto-West Germanic *rās; and partially from Old Norse rás (“a running, race”); both from Proto-Germanic *r”
+- 865 **washington**: ends at Old English tūn. Entry: “”
+- 871 **crazy**: ends at Old Norse *krasa. Entry: “From craze (“to crush”) + -y, akin to being "crazed up". Compare cracked up (“suffered a mental breakdown; be insane”), crackpot. Compare typologically Russian чо́кнутый (čóknutyj).”
+- 899 **huge**: ends at Old French ahuge. Entry: “ahuge (“high, lofty, great, large, huge”), of unknown origin. One theory derives it from an underlying Old French a hoge (“at height”), from a (“at, to”) + hoge (“a hill, height”), the latter from Frankish *haug or cogna”
+- 900 **internet**: ends at English internetwork. Entry: “The noun is a variant of Internet. The verb is derived from the noun.”
+- 902 **okay**: ends at English OK. Entry: “OK.”
+- 921 **missing** (title for a young woman): ends at Old French maistre. Entry: “Verb from Middle English missen, from Old English missan (“to miss, escape the notice of a person”), from Proto-West Germanic *missijan, from Proto-Germanic *missijaną (“to miss, go wrong, fail”), from Proto-Indo-Europea”
+- 922 **offer** (a proposal): ends at Old English offrian. Entry: “offrian (“to offer, sacrifice, bring an oblation”); otherwise from Old French ofrir. Both ultimately from Latin offerō (“to present, bestow, bring before”, literally “to bring to”), from Latin ob + ferō (“bring, carry”),”
+- 925 **released**: ends at Old French relaisser. Entry: “relaisser (variant of relascher).”
+- 973 **rock** (stone): ends at Old English *rocc. Entry: “rocc (“rock”), as in Old English stānrocc (“high stone rock, peak, obelisk”), and also later from Anglo-Norman roque, (compare Modern French roc, roche, rocher), from Medieval Latin rocca (attested 767), of uncertain ori”
+- 989 **funny**: ends at Old Norse fáni. Entry: “From fun + -y.”
+- 1015 **chinese**: ends at Portuguese chinês. Entry: “chinês, replacing older Chinish. Doublet of chinois. In its orientalist sense of "generically exotic, backwards, or poorly organized", sometimes a deliberate marketing strategy to increase sales, as with the German Chine”
+- 1048 **hi**: ends at Middle English hy. Entry: “hy (circa 1475). Also an exclamation to call attention. See hey.”
+- 1049 **husband**: ends at Old English hūsbonda. Entry: “hūsbonda, from hūs + bonda. Calque of Old Norse húsbóndi. By surface analysis, house + bond.”
+- 1068 **travel** (to go on a journey): ends at Old French travailler. Entry: “travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically routine << Latin rupta via. Note the inverse semantic vectors: travel moves from a subjective state (toil) to an”
+- 1068 **travel** (the act of travelling): ends at Old French travail. Entry: “travailen (“to toil, work, travel”), alteration of Middle English travaillen (“to toil, work”), from Old French travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically ”
+- 1080 **tour**: ends at Old French tour. Entry: “tour, tourn, from the verb torner, tourner.”
+- 1099 **unless**: ends at Middle English unlesse. Entry: “unlesse, earlier on lesse (modern on + less), from (not) on lesse (than) (“(not) on a less compelling condition (than)”). The quality of negation in the word and the lack of stress changed on to un-.”
+- 1136 **gun**: ends at Middle English gunne. Entry: “gunne, gonne, possibly from Gunnhild, a female given name formerly used as a nickname for engines of war (compare Nordic Gunn, a female name meaning “battle”). The name is composed of the Norse elements gunnr and hildr, ”
+- 1140 **knowledge**: ends at Old English cnāwan. Entry: “From Middle English knowleche, knaweleche, cnawlece (“knowledge”), from knowen (“to know, recognise”) + -leche. Related to Middle English knowlechen (“to find out, acknowledge”). For more on the Middle English suffix -le”
+- 1146 **wow**: ends at Scots wow. Entry: “wow; ultimately a natural exclamation.”
+- 1150 **dad**: ends at Middle English *dadde. Entry: “dadde (circa 1500), undoubtedly older, from unrecorded Middle English *dadde, of uncertain ultimate origin. Compare West Frisian deite (“dad, daddy”), Swabian Dede (“Godfather”). * Perhaps of Celtic origin, compare Welsh”
+- 1153 **fit**: ends at Middle English fit. Entry: “fit (“an adversary of equal power”), of uncertain further origin. The original sense appears to have been "to marshal or deploy troops", which shifted to "to suit (troops to a certain location" > "suitable", and may be f”
+- 1192 **hurt**: ends at Frankish *hūrt. Entry: “hūrt (“a battering ram”), cognate with Welsh hwrdd (“ram”) and Cornish hordh (“ram”). Compare Proto-Germanic *hrūtaną, *hreutaną (“to fall, beat”), from Proto-Indo-European *krew- (“to fall, beat, smash, strike, break”);”
+- 1194 **insurance**: ends at Middle English ensurance. Entry: “ensurance, see also assurance. By surface analysis, insure + -ance.”
+- 1200 **pro** (a professional): ends at Middle English professhynalle. Entry: “Clipping of professional.”
+- 1204 **sports**: ends at Old French desporter. Entry: “desporter (“to divert, amuse, please, play; to seek amusement”), etymologically meaning "to carry away (the mind from serious matters)," from des- + porter, from Latin dis- + Latin portāre, ultimately from Latin deportār”
+- 1209 **approach** (a way of doing something): ends at Middle English approchen. Entry: “From Middle English aprochen, borrowed from Old French aprochier (modern French approcher), from Late Latin appropiāre, a verb based on Latin prope (“near”), ultimately from Proto-Indo-European *pro- (a variant of *per- ”
+- 1224 **trump**: ends at French triomphe. Entry: “triomphe (“triumph”) or Old French triumphe. If so, it is a doublet of triumph and thriambus. Compare German Trumpf.”
+- 1254 **spring** (the season; a coil; a water source): ends at Middle English spryng. Entry: “spryng (“a wellspring, tide, branch, sunrise, kind of dance or blow, ulcer, snare, flock”); partly from Old English spring (“wellspring, ulcer”), from Proto-West Germanic *spring, from Proto-Germanic *springaz (“a wellsp”
+- 1269 **details**: ends at Old French taillier. Entry: “taillier, from de- + taillier (“to cut”). Compare typologically Bulgarian подробност (podrobnost), Czech podrobnost, Russian подро́бность (podróbnostʹ) (akin to дроби́ть (drobítʹ)).”
+- 1272 **easily**: ends at Old French eise. Entry: “From Middle English esiliche, equivalent to easy + -ly.”
+- 1277 **indian**: ends at Anglo-Norman indien. Entry: “indien, Middle French indien, corresponding to Ind + -ian or India + -an. Applied to inhabitants of the Americas due to an early misconception that the Americas were the eastern end of Asia / the Indies (hence also the d”
+- 1279 **luck**: ends at Middle Dutch luc. Entry: “luc, geluc, gelucke (“good luck, fortune”) or Middle Low German lücke, gelücke (“lot, fortune, fate, luck”), of obscure origin; perhaps ultimately related to German Lücke (“gap, opening”) in the sense of "space or opport”
+- 1288 **supposed**: ends at Old French supposer. Entry: “supposer, equivalent to prefix sub- (“under”) + poser (“to place”); corresponding in meaning to Latin supponere (“to put under, to substitute, falsify, counterfeit”), suppositum. See pose.”
+- 1298 **disease**: ends at Old French eise. Entry: “From Middle English disese, from Anglo-Norman desese, disaise, from Old French desaise, from des- + aise. Displaced native Middle English adle, audle (“disease”) (from Old English ādl (“disease, sickness”), see adle), Mi”
+- 1323 **trip**: ends at Old French triper. Entry: “triper (“to hop or dance around, strike with the feet”), from a Frankish source; or alternatively from Middle Dutch trippen (“to skip, trip, hop, stamp, trample”) (> Modern Dutch trippelen (“to toddle, patter, trip”)). A”
+- 1360 **equipment**: ends at French équipement. Entry: “équipement.”
+- 1364 **killing**: ends at Middle English killen. Entry: “killen, kyllen, cüllen (“to strike, beat, cut”), of obscure origin. Cognate with Scots kele, keil (“to kill”). * Perhaps from unattested Old English *cyllan, from Proto-West Germanic *kwulljan, from Proto-Germanic *kwulj”
+- 1391 **environment**: ends at Old French environ. Entry: “environnement. Compare French environnement. By surface analysis, environ + -ment.”
+- 1402 **pop** (to burst or make a sharp sound): ends at Middle English pop. Entry: “pop, poppe (“a blow; strike; buffet”) (> Middle English poppen (“to strike; thrust”, verb)), of onomatopoeic origin – used to describe the sound, or short, sharp actions. The physics sense is part of a facetious sequence”
+- 1407 **therefore**: ends at Middle English therfore. Entry: “therfore, therfor, tharfore, thorfore; synchronically a univerbation of there (pronominal adverb) + for, literally “for that (reason)”. The spelling has been changed due to a reanalysis as there + fore (literally “forwar”
+- 1408 **trial**: ends at Anglo-Norman trial. Entry: “trial, triall, from Anglo-Norman trial, triel, from trier (“to pick out, cull”) + -al. More at English try.”
+- 1425 **interview**: ends at Old French veue. Entry: “veue (French entrevue), feminine singular past participle of entrevëoir, from entre- + vëoir (“to see”). Equivalent to inter- + view.”
+- 1454 **losing**: ends at Old English losian. Entry: “losian. The modern pronunciation with /uː/ (instead of the /oʊ~əʊ/ that would be expected from Early Modern /ɔː/) is due to conflation with loose.”
+- 1487 **benefits**: ends at Old French bienfet. Entry: “bienfet, bienfait (“good or noble deed”), from Anglo-Norman benfet (“well-done”), Middle French bienfait, from Old French bienfet, bienfait (“foredeal, favour”), from past participle of bienfaire (“to do good, do well”),”
+- 1513 **twice**: ends at Old English twīwa. Entry: “twīwa, twīġa ("twice"; whence Middle English twie (“twice”)) + -es (adverbial genitive ending). Related to Saterland Frisian twäie (“twice”), Middle Low German twiges, twies (“twice”), Middle High German zwies (“twice”).”
+- 1516 **americans**: ends at Italian Amerigo. Entry: “From America + -n. Compare New Latin amerī̆canus.”
+- 1539 **realize**: ends at French réaliser. Entry: “réaliser, Middle French réaliser (“to make real; to convert (something) into assets or cash”), from real (“actual, real”) + -iser (suffix denoting the making of what is indicated by the word it is attached to). Real is d”
+- 1546 **surface**: ends at Middle French surface. Entry: “surface. By surface analysis, sur- + face. Doublet of superficies.”
+- 1551 **views**: ends at Old French veue. Entry: “veue f (French vue f), feminine past participle of veoir (“to see”) (French voir). Cognate with Italian vedere, as well as Portuguese and Spanish ver. Doublet of veduta and vista.”
+- 1558 **benefit**: ends at Old French bienfet. Entry: “bienfet, bienfait (“good or noble deed”), from Anglo-Norman benfet (“well-done”), Middle French bienfait, from Old French bienfet, bienfait (“foredeal, favour”), from past participle of bienfaire (“to do good, do well”),”
+- 1570 **jack**: ends at Middle Dutch Janke. Entry: “Transferred use of the personal name Jack. (cricket: eleventh batsman): An allusion to the jack in playing cards, which follows the 10.”
+- 1572 **louis**: ends at French louis. Entry: “louis, from Louis, the name of the French kings who first issued these coins and whose images appeared on their obverses.”
+- 1577 **pull**: ends at Old English pullian. Entry: “pullian (“to pull, draw, tug, pluck off”), of uncertain ultimate origin. Related to West Frisian pûlje (“to shell, husk”), Middle Dutch pullen (“to drink”), Middle Dutch polen (“to peel, strip”), Low German pulen (“to pi”
+- 1585 **target**: ends at Frankish *targa. Entry: “targa (“buckler”), akin to Old Norse targa (“small round shield”) (whence also Old English targe, targa (“shield”)) from Proto-Germanic *targǭ (“edge”), from Proto-Indo-European *derǵʰ- (“fenced lot”). Akin to Old High G”
+- 1597 **employees**: ends at English employ. Entry: “employ + -ee. First attested in the early 19th century, possibly modeled after French employé.”
+- 1646 **window**: ends at Old Norse vindauga. Entry: “vindauga (“window”, literally “wind-eye; wind-hole”), equivalent to wind + eye. Cognate with Scots windae and windock, Faroese vindeyga, Norwegian Bokmål vindu, Norwegian Nynorsk vindauge, Danish vindue, archaic Swedish ”
+- 1649 **bag**: ends at Old Norse baggi. Entry: “baggi (“bag, pack, satchel, bundle”) (whence also Old French bague (“bundle, package, sack”)); related to Old Norse bǫggr (“harm, shame; load, burden”), of uncertain origin.”
+- 1650 **bet**: ends at Old English bet. Entry: “bet (“something better, advantage, luck”), from Old English bet, bett (“better”, adverb); or, alternatively from abet, from Middle English abet, abette, from Old French abet (“incitement to evil”), from Old French abeter”
+- 1672 **till** (a cash register): ends at Old English *tyllan. Entry: “From Middle English til, from Northern Old English til, from or akin to Old Norse til (“to, till”); both from Proto-Germanic *til (“to, toward”), from Proto-Germanic *tilą (“planned point in time”). Not a contraction of ”
+- 1683 **dollars**: ends at Old High German tal. Entry: “tal”, the town where the original dollars were minted. The name means “(Saint) Joachim's valley”, from Joachim + Tal. Possibly reinforced by the Dutch leeuwendaalder, which was also used in the American colonies. Doublet”
+- 1698 **nor**: ends at Middle English nother. Entry: “nother. Cognate with neither. By surface analysis, not + or.”
+- 1720 **dogs**: ends at Old English dogga. Entry: “dogga, of uncertain origin. The original meaning seems to have been a common dog, as opposed to a well-bred one, or something like 'cur', and perhaps later came to be used for stocky dogs. Possibly a pet-form diminutive ”
+- 1732 **lucky**: ends at Middle Dutch luc. Entry: “luck + -y. Cognate with Scots lucky (“lucky”), West Frisian lokkich (“lucky, fortunate”), Dutch gelukkig (“lucky, fortunate, happy”). Compare also Danish lykkelig (“happy”), Swedish lycklig (“happy, lucky”), German glück”
+- 1733 **neither**: ends at Old English nāhwæþer. Entry: “nāhwæþer, corresponding to no + whether. Compare Latin neuter (“neither”). By surface analysis, not + either.”
+- 1745 **ad**: ends at Middle French advertissement. Entry: “Clipping of advantage.”
+- 1756 **easier**: ends at Old French eise. Entry: “From Middle English esy, eesy, partly from Middle English ese (“ease”) + -y, equivalent to ease + -y, and partly from Anglo-Norman eisé from Old French aisié (“eased, at ease, at leisure”), past participle of aisier (“to”
+- 1757 **fellow**: ends at Old Norse félag. Entry: “félagi, derived from félag (“joint venture; partnership”, literally “a laying together of property”), from fé (“livestock, property; money”) (ultimately from Proto-Indo-European *peḱ- (“livestock; wealth”)) + lag (“somet”
+- 1777 **billion**: ends at French billion. Entry: “billion, equivalent to bi- (“two”) + -illion.”
+- 1837 **offers** (a proposal): ends at Old English offrian. Entry: “offrian (“to offer, sacrifice, bring an oblation”); otherwise from Old French ofrir. Both ultimately from Latin offerō (“to present, bestow, bring before”, literally “to bring to”), from Latin ob + ferō (“bring, carry”),”
+- 1839 **parliament**: ends at Anglo-Norman parliament. Entry: “parliament, parlement, parliment and Old French parlement (“discussion, meeting, negotiation; assembly, council”), from parler (“to speak”) + -ment (“-ment”, suffix forming nouns from verbs, usually indicating an action ”
+- 1850 **accounts** (to explain or consider): ends at Old French acounter. Entry: “From Middle English acounte, from Anglo-Norman acunte (“account”), from Old French aconte, from aconter (“to reckon”), from Latin computō (“to sum up”).”
+- 1851 **angeles**: ends at Spanish Ángeles. Entry: “Ángeles.”
+- 1857 **core**: ends at Old English *cor. Entry: “core, kore, coor (“apple-core, pith”), of obscure and uncertain origin. Possibly of native English origin, from Old English *cor, related to Old English *coruc, *corc (diminutive) (> Middle English cork, crok (“core of a”
+- 1886 **sport**: ends at Old French desporter. Entry: “desporter (“to divert, amuse, please, play; to seek amusement”), etymologically meaning "to carry away (the mind from serious matters)," from des- + porter, from Latin dis- + Latin portāre, ultimately from Latin deportār”
+- 1904 **failure**: ends at Old French faillir. Entry: “faillir (“to fail”). Equivalent to fail + -ure.”
+- 1909 **hello**: ends at English hallo. Entry: “hallo is often credited to Thomas Edison as a coinage for telephone use, but its appearance in print predates the invention of the telephone by several decades. Ultimately from a variant of Old English ēalā, such as hēlā”
+- 1912 **initial**: ends at Middle French initial. Entry: “initial or directly from its Latin etymon initiālis (“of the beginning, incipient, initial”), from initium (“a going in, entrance”), from inīre (“to go into, enter”), from in (“in”) + ire (“to go”).”
+- 1942 **windows**: ends at Old Norse vindauga. Entry: “vindauga (“window”, literally “wind-eye; wind-hole”), equivalent to wind + eye. Cognate with Scots windae and windock, Faroese vindeyga, Norwegian Bokmål vindu, Norwegian Nynorsk vindauge, Danish vindue, archaic Swedish ”
+- 1959 **duty**: ends at Middle English dewe. Entry: “dewe + Middle English -te. Equivalent to due + -ty.”
+- 1964 **hasn't**: ends at Middle English has. Entry: “has + -n't.”
+- 1976 **purchase**: ends at Anglo-Norman purchacer. Entry: “purchacer (“seek to obtain”) from pur- (from Latin pro-) + chac(i)er (“to chase, pursue”). Compare Old French porchacier (“to follow, to chase”), which has given French pourchasser (“to chase without relent”).”
+- 1986 **tired**: ends at Old English tȳrian. Entry: “tȳrian, tēorian (“to fail, cease, become weary, be tired, exhausted; tire, weary, exhaust”), of uncertain origin. Possibly from Proto-West Germanic *teuʀōn (“to cease”), which is possibly from Proto-Indo-European *dews- ”
+- 2003 **ensure**: ends at Old French seur. Entry: “seurer, from Old French seur (“sure”). Doublet of insure.”
+- 2004 **environmental**: ends at Old French environ. Entry: “environment + -al.”
+- 2017 **republican**: ends at French républicain. Entry: “républicain.”
+- 2024 **attorney**: ends at Old French atorner. Entry: “atorner, atourner, aturner (“to attorn”), in the sense of "one appointed or constituted".”
+- 2054 **supreme**: ends at Middle French suppreme. Entry: “suppreme, partly from Middle French suppreme, supreme and partly from its etymon, Latin suprēmus, superlative of superus (“that is above”). In the cooking sense, partly an independent borrowing of French suprême, partly ”
+- 2064 **attacks**: ends at Frankish *stakkijan. Entry: “stakkijan (“to stick, stick to, attach”). Doublet of attach. Displaced native Middle English onresen, from Old English onrǣsan (“to attack”); and Middle English resinge (“an assault, attack”) (compare Old English onrǣs (”
+- 2075 **flow**: ends at Middle English flowe. Entry: “flowe, from the verb (see below). The psychology sense “state of focus” was coined by Mihaly Csikszentmihalyi in 1975.”
+- 2089 **restaurant**: ends at French restauro. Entry: “restauro (“to restore”), from the name of the 'restorative' soup served in the first establishments.”
+- 2090 **scotland**: ends at Old English sċot. Entry: “From Middle English Scotland, Scotlond, from Old English Sċotland (“Ireland", later also "Scotland”, literally “land of the Scots”), equivalent to Scot + -land. Compare West Frisian Skotlân (“Scotland”), Dutch Schotland ”
+- 2109 **appropriate** (suitable or proper): ends at Middle English appropriat. Entry: “appropriat (“appropriated”), see -ate (adjective-forming suffix) and Etymology 1 for more.”
+- 2130 **mistake**: ends at Old Norse mistaka. Entry: “mistaka (“to take in error, to miscarry”); equivalent to mis- + take. Cognate with Icelandic mistaka (“to mistake”), Swedish missta (“to mistake”) (before apocope misstaga). The noun, which replaced earlier mistaking, is”
+- 2135 **pool** (a shared supply or billiards): ends at French poule. Entry: “From Middle English pool, pole, pol, from Old English pōl (“pool”), from Proto-West Germanic pōl, from Proto-Germanic *pōlaz (“pool, pond”), from Proto-Indo-European *bōlos (“bog, marsh”). Cognate with Scots puil (“pool””
+- 2136 **pulled**: ends at Old English pullian. Entry: “pullian (“to pull, draw, tug, pluck off”), of uncertain ultimate origin. Related to West Frisian pûlje (“to shell, husk”), Middle Dutch pullen (“to drink”), Middle Dutch polen (“to peel, strip”), Low German pulen (“to pi”
+- 2137 **regarding**: ends at Old French regarder. Entry: “By surface analysis, regard + -ing.”
+- 2145 **smoke**: ends at Old English smoca. Entry: “smoca (“smoke”), probably a derivative of the verb (see below). Related to Dutch smook (“smoke”), Middle Low German smôk (“smoke”), German Schmauch (“smoke (from a gun barrel)”).”
+- 2146 **squad**: ends at Italian squadra. Entry: “squadra (“square”) (whence also French escadre). Doublet of squadra and square.”
+- 2153 **ya** (yeah or yes): ends at German ja. Entry: “Reduced form of you. Compare Dutch je, reduced/unstressed form of jij (“you”).”
+- 2169 **guns**: ends at Middle English gunne. Entry: “gunne, gonne, possibly from Gunnhild, a female given name formerly used as a nickname for engines of war (compare Nordic Gunn, a female name meaning “battle”). The name is composed of the Norse elements gunnr and hildr, ”
+- 2185 **lunch**: ends at Middle English nonechenche. Entry: “nonechenche (“light midday meal”) (see nuncheon) and altered by northern English dialect lunch (“hunk of bread or cheese”) (1590), which perhaps is from lump or from Spanish lonja (“a slice”, literally “loin”).”
+- 2186 **max**: ends at German Max. Entry: “Max, diminutive of Maximilian in the 19th century, later also used as a nickname for Maxwell.”
+- 2189 **payment**: ends at Old French paiement. Entry: “paiement. Equivalent to pay + -ment.”
+- 2221 **korea**: ends at Dutch Core. Entry: “Core in the 1598 English translation of the 1596 Itinerario of Jan Huyghen van Linschoten, from the original Dutch Core, itself from Portuguese according to van Linschoten's account. The spelling Corea was more common in”
+- 2228 **posts** (mail or online posts): ends at Italian posto. Entry: “posto (“placed, situated”).”
+- 2238 **urban**: ends at Middle French urbain. Entry: “urbain (“belonging to a city, urban; courteous, refined, urbane”) (modern French urbain), or from its etymon Latin urbānus (“of or belonging to a city, urban; of manners or style: like those of city dwellers: cultivated,”
+- 2265 **lay** (past tense of lie (to rest flat)): ends at Old English læġ. Entry: “Inherited from Middle English leyen, leggen, from Old English leċġan (“to lay”), from Proto-West Germanic *laggjan, from Proto-Germanic *lagjaną (“to lay”), causative form of Proto-Germanic *ligjaną (“to lie, recline”), ”
+- 2285 **troops**: ends at Old French trope. Entry: “trope, troupe, from Old French trope, trupe, of unknown origin. Compare Early Medieval Latin troppus. Doublet of troupe, and possibly also of thorp, dorp, and trip. Cognate with German Dorf (“village”).”
+- 2288 **ah**: ends at Middle English ah. Entry: “ah, aa, a (“ah”), of imitative origin, or from Old English ēa, *eah (“oh, alas”), from Proto-West Germanic *a, *ah (“ah”). Earliest recorded use is circa 1175 in the Ormulum: A, Maȝȝstre! icc wat tatt tu full wiss Arrt G”
+- 2292 **bird**: ends at Old English bridd. Entry: “bridd (“chick, fledgling, chicken”), of uncertain origin (see Old English bridd for more). Originally from a term used of birds that could not fly (chicks, fledglings, chickens) as opposed to the general Old English term”
+- 2294 **bob** (to move up and down): ends at Middle English bobben. Entry: “bobben (“to move up and down or back and forth”), of uncertain origin. Compare Scots bob (“to mark, dance with a bobbing motion”), Icelandic boppa (“to wave up and down”), Swedish bobba (“to bob”), Faroese bøbbur (“somet”
+- 2294 **bob** (a haircut or hanging weight): ends at Middle English bobbe. Entry: “bobben (“to move up and down or back and forth”), of uncertain origin. Compare Scots bob (“to mark, dance with a bobbing motion”), Icelandic boppa (“to wave up and down”), Swedish bobba (“to bob”), Faroese bøbbur (“somet”
+- 2376 **tiny**: ends at Middle English tine. Entry: “tine, tyne (“very small”) + -y. Perhaps from tine.”
+- 2408 **guilty**: ends at Old English gylt. Entry: “gyltiġ (“offending, guilty”); equivalent to guilt + -y.”
+- 2437 **birds**: ends at Old English bridd. Entry: “bridd (“chick, fledgling, chicken”), of uncertain origin (see Old English bridd for more). Originally from a term used of birds that could not fly (chicks, fledglings, chickens) as opposed to the general Old English term”
+- 2440 **cycle** (a bicycle): ends at French cycle. Entry: “From Middle English cicle (“fixed length period of years”), from Late Latin cyclus, from Ancient Greek κύκλος (kúklos, “circle”), from Proto-Hellenic *kúklos, *kʷókʷlos, from Proto-Indo-European *kʷékʷlos (“circle, wheel”
+- 2443 **don**: ends at Old English dōn on. Entry: “dōn on; equivalent to do + on. Compare also doff, dup, dout.”
+- 2445 **entertainment**: ends at Old French entretenir. Entry: “From Middle English entretenement (“support, maintenance”), from Old French entretenement; see entertain. Morphologically entertain + -ment.”
+- 2456 **offering** (a proposal): ends at Old English offrian. Entry: “offrian (“to offer, sacrifice, bring an oblation”); otherwise from Old French ofrir. Both ultimately from Latin offerō (“to present, bestow, bring before”, literally “to bring to”), from Latin ob + ferō (“bring, carry”),”
+- 2461 **row** (a noisy argument): ends at Middle English rousen. Entry: “From Middle English rewe, rowe, rawe, from Old English rǣw, rāw, probably from Proto-Germanic *raiwō, *raigwō, *rīgǭ (“row, streak, line”), from Proto-Indo-European *Hreyk- (“to carve, scratch, etch”). Cognate with Scots”
+- 2463 **scared**: ends at Old Norse skirra. Entry: “From scare + -ed.”
+- 2464 **scottish**: ends at Old English sċot. Entry: “From Middle English Scottisch, from Old English Sċyttisċ, equivalent to Scot + -ish. Compare West Frisian Skotsk (“Scottish”), Dutch Schots (“Scottish”), German schottisch (“Scottish”), Danish skotsk (“Scottish”), Icelan”
+- 2467 **switch**: ends at Middle Dutch swijch. Entry: “swijch (“twig”), first attested in c. 1592. The mechanical device for altering the direction of something sense is first attested in c. 1797, pertaining to pivoted rails on minecart railways, which were once wooden.”
+- 2491 **delivery**: ends at Old French delivrer. Entry: “delivrer.”
+- 2494 **dollar**: ends at Old High German tal. Entry: “tal”, the town where the original dollars were minted. The name means “(Saint) Joachim's valley”, from Joachim + Tal. Possibly reinforced by the Dutch leeuwendaalder, which was also used in the American colonies. Doublet”
+- 2496 **empty**: ends at Old English ǣmtiġ. Entry: “ǣmtiġ, ǣmettiġ (“vacant, empty, free, idle, unmarried”, literally “without must or obligation, leisurely”), from Proto-Germanic *uz- (“out”) + Proto-Germanic *mōtijô, *mōtô (“must, obligation, need”), *mōtiþô (“ability, ”
+- 2510 **nick**: ends at Middle English nik. Entry: “nik (“notch, tally; nock of an arrow”). Its further etymology is unknown; a connection with nock (“notch in a bow to hold the bowstring; notch at the rear of an arrow that fits the bowstring; cleft in the buttocks”) has ”
+- 2511 **pacific**: ends at Middle French pacifique. Entry: “pacifique.”
+- 2513 **realized**: ends at French réaliser. Entry: “réaliser, Middle French réaliser (“to make real; to convert (something) into assets or cash”), from real (“actual, real”) + -iser (suffix denoting the making of what is indicated by the word it is attached to). Real is d”
+- 2541 **frame** (a supporting structure or border): ends at Middle English frame. Entry: “frame (“profit, benefit, advantage; a structure composed according to a plan”), from the verb (above) and also from Old Norse frami (“advantage, fame, bravery, efficiency, privilege, honor”); and frame (“a framework or s”
+- 2545 **independence**: ends at Middle French dépendance. Entry: “dépendance. Analyzable as in- + de- + pend + -ence or in- + dependence.”
+- 2554 **recovery**: ends at Old French recovrer. Entry: “recovrer (“recover”).”
+- 2564 **tips** (pointed ends): ends at Middle English tip. Entry: “tip (“to give, pass”) or tip (“to tap”), or a combination of the two.”
+- 2577 **bunch**: ends at Middle English bunche. Entry: “bunche, bonche (“hump, swelling”), of uncertain origin. Perhaps a variant of *bunge (compare dialectal bung (“heap, grape bunch”)), from Proto-Germanic *bunkō, *bunkô, *bungǭ (“heap, crowd”), from Proto-Indo-European *bʰ”
+- 2579 **chat**: ends at Middle English chateren. Entry: “Clipping of chatter. The bird sense refers to the sound of its call.”
+- 2584 **detail**: ends at Old French taillier. Entry: “taillier, from de- + taillier (“to cut”). Compare typologically Bulgarian подробност (podrobnost), Czech podrobnost, Russian подро́бность (podróbnostʹ) (akin to дроби́ть (drobítʹ)).”
+- 2586 **em**: ends at Old English heom. Entry: “See 'em.”
+- 2594 **mess**: ends at Middle English mesh. Entry: “mesh (“mash”), compare muss, or derived from Etymology 2 "mixed foods, as for animals". Compare also Old English mes (“dung, excrement”).”
+- 2619 **assets**: ends at Old French assez. Entry: “assez (“enough”). Compare Middle English asseth.”
+- 2621 **button**: ends at Old French bouter. Entry: “bouter, boter (“to push; thrust”), ultimately from a Germanic language. Doublet of bouton, Biden, and beat. More at butt.”
+- 2648 **laid** (past tense of lie (to rest flat)): ends at Old English læġ. Entry: “Inherited from Middle English leyen, leggen, from Old English leċġan (“to lay”), from Proto-West Germanic *laggjan, from Proto-Germanic *lagjaną (“to lay”), causative form of Proto-Germanic *ligjaną (“to lie, recline”), ”
+- 2656 **personnel**: ends at French personnel. Entry: “personnel. Doublet of personal.”
+- 2665 **suppose**: ends at Old French supposer. Entry: “supposer, equivalent to prefix sub- (“under”) + poser (“to place”); corresponding in meaning to Latin supponere (“to put under, to substitute, falsify, counterfeit”), suppositum. See pose.”
+- 2667 **tournament**: ends at Old French tornoiement. Entry: “tornoiement (Modern French tournoiement) from the verb tornoier.”
+- 2682 **concert**: ends at Italian concertare. Entry: “concertare. Doublet of concerto.”
+- 2683 **crash**: ends at Middle English crasshen. Entry: “crasshen, crasschen, craschen (“to break into pieces”), of uncertain origin. Perhaps from a variant of earlier *crasken, from crasen (“to break”) + -k (formative suffix); or from earlier *craskien, *craksien, a variant o”
+- 2705 **matt**: ends at French mat. Entry: “”
+- 2718 **retail**: ends at Old French retaillier. Entry: “retaillier.”
+- 2728 **tip** (the pointed end): ends at Middle English tip. Entry: “tip (“to give, pass”) or tip (“to tap”), or a combination of the two.”
+- 2728 **tip** (to tilt or tip over): ends at Middle English tippen. Entry: “Probably from tip (“to give, pass”) or tip (“to tap”), or a combination of the two.”
+- 2732 **advertising**: ends at Anglo-Norman advertir. Entry: “advertir (“to inform”), avertir, Middle French advertir, avertir (“to warn, give notice to”), with the French -iss- infix assimilated to -ise, -ize and probably influenced by the noun advertisement. Compare also advert.”
+- 2746 **democrats**: ends at French démocrate. Entry: “démocrate, from démocratie (modelled on aristocrate (“aristocrat”)), equivalent to demo- + -crat.”
+- 2765 **print**: ends at Middle English emprinten. Entry: “emprinten, enprinten (“to impress; imprint”) (see imprint). Compare Dutch prenten (“to imprint”), Middle Low German prenten (“to print; write”), Danish prente (“to print”), Swedish prenta (“to write German letters”). Com”
+- 2780 **bike**: ends at French cycle. Entry: “cycle. First attested in 1882. One explanation for the form with /k/ is that bicycle was parsed to bi(cy)c(le). An alternative explanation is that it was parsed to bic(ycle) but since speakers are aware of a general /k/~”
+- 2785 **closely**: ends at Old English clȳsan. Entry: “From close + -ly.”
+- 2793 **haha**: ends at Old English ha ha. Entry: “ha ha, from Old English ha ha (interjection), ultimately onomatopoeic. Compare Old Frisian haha (interjection), Middle Low German hahā, hahahā (interjection), Middle High German hahā, haha (interjection), all expressions”
+- 2828 **tries**: ends at Anglo-Norman trier. Entry: “trier, triher, triere (“to divide, separate, choose, select, prove, determine, try a case”), Old French trier (“to choose, pick out or separate from others, sift, cull”), of uncertain origin. Cognate with Occitan triar (”
+- 2830 **unknown**: ends at Old English cnāwen. Entry: “cnāwen (“unknown”), equivalent to un- + known.”
+- 2834 **attacked**: ends at Frankish *stakkijan. Entry: “stakkijan (“to stick, stick to, attach”). Doublet of attach. Displaced native Middle English onresen, from Old English onrǣsan (“to attack”); and Middle English resinge (“an assault, attack”) (compare Old English onrǣs (”
+- 2838 **bills** (bird beaks): ends at Old English bile. Entry: “From Middle English bille, from Anglo-Norman bille, from Old French bulle, from Medieval Latin bulla (“seal, sealed document”). Doublet of bull (“papal bull; bubble”) and bulla.”
+- 2864 **pink**: ends at Dutch pinken. Entry: “pinken (“to blink”) or the English verb pink from the same source. Perhaps from the notion of the petals being pinked. An earlier word for similar flesh-like colors, mostly displaced by pink, was incarnation ([1300s]; se”
+- 2876 **smoking**: ends at Old English smoca. Entry: “smoca (“smoke”), probably a derivative of the verb (see below). Related to Dutch smook (“smoke”), Middle Low German smôk (“smoke”), German Schmauch (“smoke (from a gun barrel)”).”
+- 2898 **defeat** (to beat someone): ends at Middle English defet. Entry: “defeten, from Middle English defet (“disfigured”, past participle) and defet (“defect”, noun), see Etymology 2 below.”
+- 2901 **detailed**: ends at Old French taillier. Entry: “taillier, from de- + taillier (“to cut”). Compare typologically Bulgarian подробност (podrobnost), Czech podrobnost, Russian подро́бность (podróbnostʹ) (akin to дроби́ть (drobítʹ)).”
+- 2945 **dancing**: ends at French dancing. Entry: “dancing, a pseudo-anglicism derived from English dance + -ing.”
+- 2948 **employee**: ends at English employ. Entry: “employ + -ee. First attested in the early 19th century, possibly modeled after French employé.”
+- 2964 **le**: ends at French le. Entry: “le (“the”). Popularized especially by the expression le sigh.”
+- 2975 **porn**: ends at French pornographie. Entry: “Clipping of pornography. First attested in the mid-20th century.”
+- 2980 **republicans**: ends at French républicain. Entry: “républicain.”
+- 2995 **zealand**: ends at Danish Sjælland. Entry: “Sjælland.”
+- 3003 **cabinet**: ends at English cabin + -et. Entry: “cabin + -et, influenced by French cabinet. In sense of “a government group”, compare salon, also named for a room used to gather.”
+- 3014 **eric**: ends at Old Norse Eirríkr. Entry: “Eirríkr, Eiríkr (from ei (“always, eternal”, see aye) + ríkr (“ruler”)), or from Proto-Germanic *Aizarīkijaz (from *aizō (“honor”) + *rīkijaz (“ruler”)). Less likely from einn (“sole, alone”) + ríkr (“ruler”), from Proto”
+- 3027 **initially**: ends at Middle French initial. Entry: “initial + -ly.”
+- 3031 **korean**: ends at Dutch Core. Entry: “From Korea + -an.”
+- 3037 **pride**: ends at Old English prȳde. Entry: “prȳde, prȳte (“pride”) (compare Old Norse prýði (“bravery, pomp”)), derivative of Old English prūd (“proud”). More at proud. The verb derives from the noun, at least since the 12th century.”
+- 3044 **settlement**: ends at Old English setl. Entry: “From settle + -ment.”
+- 3071 **lewis**: ends at Frankish *Hlūdawīg. Entry: “Hlūdawīg. Doublet of Louis.”
+- 3078 **pants**: ends at Italian Pantalone. Entry: “Pantalone, one of the principal characters found in commedia dell'arte, who wore tight trousers. Doublet of pantsu. The verb is from the noun.”
+- 3080 **payments**: ends at Old French paiement. Entry: “paiement. Equivalent to pay + -ment.”
+- 3087 **regardless**: ends at Anglo-Norman regarder. Entry: “From regard + -less.”
+- 3104 **trick**: ends at Middle High German trechen. Entry: “trechen (“to launch a shot at, play a trick on”), or one of its derivatives (e.g. Middle High German ūftrechen (“to do something to someone, hurt someone”), vertrechen (“to conceal, get over on someone”), zuotrechen (“to”
+- 3135 **killer**: ends at Middle English killen. Entry: “From Middle English killer, kyller. By surface analysis, kill + -er.”
+- 3147 **parking**: ends at Frankish *parrik. Entry: “parrik (“enclosure, pen, fence”). Cognate with Dutch perk (“enclosure; flowerbed”), Old High German pfarrih, pferrih (“enclosure, pen”), Old English pearroc (“enclosure”) (whence modern English paddock), Old Norse parrak”
+- 3150 **purchased**: ends at Anglo-Norman purchacer. Entry: “purchacer (“seek to obtain”) from pur- (from Latin pro-) + chac(i)er (“to chase, pursue”). Compare Old French porchacier (“to follow, to chase”), which has given French pourchasser (“to chase without relent”).”
+- 3169 **bound** (heading to, certain to): ends at Old Norse búa. Entry: “búa (“to prepare”).”
+- 3169 **bound** (a leap): ends at Old English bunden. Entry: “From Middle English bownde, alternation (with -d partly for euphonic effect and partly by association with Etymology 1 above) of Middle English boun, from Old Norse búinn, past participle of búa (“to prepare”).”
+- 3177 **colorado**: ends at Spanish colorado. Entry: “colorado (“red, ruddy, colored”), usually from the reddish appearance of some silt-laden rivers, or from Portuguese colorado in the case of Brazilian locations.”
+- 3186 **elsewhere**: ends at Old English elles hwǣr. Entry: “elles hwǣr and elles hwerġen (“elsewhere”); corresponding with else + where. Cognate with Old High German alleswār (“elsewhere”), whence Middle High German alleswā, alswā (“elsewhere”).”
+- 3206 **package**: ends at English pack + -age. Entry: “pack + -age. Possibly influenced by Anglo-Latin paccagium or Old French pacquage.”
+- 3211 **qualified**: ends at Middle French qualifier. Entry: “qualifier (“to qualify”). Equivalent to quality + -fy.”
+- 3230 **actress**: ends at Middle French actrice. Entry: “actrice.”
+- 3253 **enforcement**: ends at Old French enforcement. Entry: “enforcement, see enforce + -ment.”
+- 3256 **flash**: ends at Middle English flasken. Entry: “flasken, flaskien (“to sprinkle, splash”), which was likely of imitative origin; in other senses probably of North Germanic origin akin to Swedish dialectal flasa (“to burn brightly, blaze”), related to flare. Compare al”
+- 3259 **fort**: ends at Middle French fort. Entry: “fort, from Middle French fort (“strong”) (adjective use is from Old French). Doublet of fortis and forte.”
+- 3273 **mistakes**: ends at Old Norse mistaka. Entry: “mistaka (“to take in error, to miscarry”); equivalent to mis- + take. Cognate with Icelandic mistaka (“to mistake”), Swedish missta (“to mistake”) (before apocope misstaga). The noun, which replaced earlier mistaking, is”
+- 3282 **photography**: ends at French photographie. Entry: “photographie. By surface analysis, photo- + -graphy, together meaning "drawing with light" or "representation by means of lines", "drawing". From φῶς (phôs, “of light”), and γράφω (gráphō, “write, draw”).”
+- 3308 **badly**: ends at Old English bæddel. Entry: “From Middle English badly, baddely, baddeliche, equivalent to bad + -ly.”
+- 3321 **guarantee**: ends at Frankish *warjand. Entry: “warjand, *warand (“a warrant”), or from guaranty. Doublet of guaranty and warranty.”
+- 3322 **happiness**: ends at Middle English hap. Entry: “happy + -ness.”
+- 3323 **harris**: ends at Old French Henri. Entry: “Henri.”
+- 3329 **islamic**: ends at English Islam + -ic. Entry: “Islam + -ic, probably after New Latin islāmicus or French islamique.”
+- 3350 **settled**: ends at Old English setl. Entry: “setlen, from Old English setlan (“to settle, seat, put to rest”), from Old English setl (“seat”) (compare Dutch zetelen (“to be established, settle”)) and * Middle English sahtlen, seihtlen (“to reconcile, calm, subside””
+- 3353 **tag**: ends at Middle English tagge. Entry: “tagge (“small piece hanging from a garment”), probably of North Germanic origin. Compare Norwegian tagg (“point; prong; barb; tag”), Swedish tagg (“thorn; prickle; tine”), Icelandic tág (“a willow-twig”). Compare also ta”
+- 3354 **tape**: ends at Old English tæppa. Entry: “tæppa, tæppe (“ribbon, tape”); further origin unclear. Probably akin to Old Frisian tapia (“to pull, rip, tear”), Middle Low German tappen, tāpen (“to grab, pull, rip, tear, snatch”), Middle High German zāfen, zāven (“to”
+- 3358 **wage** (to carry on, as war): ends at Old French guagier. Entry: “From Middle English wage, from Anglo-Norman wage, from Old Northern French wage, a northern variant of Old French gauge, guage (whence modern French gage), Medieval Latin wadium, from Frankish *waddī (cognate with Old En”
+- 3363 **bags**: ends at Old Norse baggi. Entry: “baggi (“bag, pack, satchel, bundle”) (whence also Old French bague (“bundle, package, sack”)); related to Old Norse bǫggr (“harm, shame; load, burden”), of uncertain origin.”
+- 3369 **checking** (to inspect): ends at Old French eschequier. Entry: “eschequier and partly from the noun (see above).”
+- 3401 **pizza**: ends at Italian pizza. Entry: “pizza (1590), of uncertain origin. Possibly related to Medieval Greek πίτα (píta, “cake, pie”), attested in 1107 and itself of uncertain origin. The northern Italian dialectal form was pinza, the southern (Apulian and Ca”
+- 3411 **stages**: ends at Old French ester. Entry: “ester (“to be standing, be located”). Cognate with Old English stæþþan (“to make staid, stay”), Old Norse steðja (“to place, provide, confirm, allow”), Old English stede (“state, status, standing, place, station, site”).”
+- 3436 **disappointed**: ends at Middle French desapointer. Entry: “desapointer, desappointer (modern French désappointer). The word originally meant “to dispossess of an office”, and eventually broadened to mean “to frustrate the expectations or desires of” and “to defeat the realizatio”
+- 3477 **racist**: ends at English race + -ist. Entry: “race + -ist.”
+- 3482 **soil** (to make dirty): ends at Frankish *saulijan. Entry: “From Middle English soile, soyle, sule (“ground, earth”), partly from Anglo-Norman soyl (“bottom, ground, pavement”), from Latin solium (“seat, chair; throne”), mistaken for Latin solum (“ground, foundation, earth, sole ”
+- 3491 **vegas**: ends at Spanish vega. Entry: “vega.”
+- 3547 **vol**: ends at French vol. Entry: “vol (“flight; vol”).”
+- 3553 **alliance**: ends at Old French aliance. Entry: “aliance (French alliance). Equivalent to ally + -ance. Compare with Doric Greek ἁλία (halía, “assembly”). See also al-.”
+- 3568 **crap**: ends at Old Dutch krappen. Entry: “krappen (“to cut off, pluck off”) (whence Middle Dutch crappe, crap (“a chop, cutlet”), whence Dutch krip (“a steak”)). Related to crop.”
+- 3583 **hire** (to employ for pay): ends at Old English hȳrian. Entry: “hȳrian (“to hire”), from the noun (see above). Compare West Frisian hiere (“to rent, lease”), Dutch huren (“to rent, lease”), Low German hüren (“to rent”), Danish hyre (“to hire”), Swedish hyra (“to hire”). Eclipsed Midd”
+- 3600 **pennsylvania**: ends at English Penn + sylvan + -ia. Entry: “From Penn (“William Penn”) + sylvan (“woods”) + -ia (“land”). On March 4, 1681, Charles II of England granted a land tract to William Penn for the area that now includes Pennsylvania. Penn then founded a colony there as ”
+- 3604 **printed**: ends at Middle English emprinten. Entry: “emprinten, enprinten (“to impress; imprint”) (see imprint). Compare Dutch prenten (“to imprint”), Middle Low German prenten (“to print; write”), Danish prente (“to print”), Swedish prenta (“to write German letters”). Com”
+- 3615 **sweden**: ends at Middle Dutch Sweden. Entry: “Sweden, dative of Swede. Originally used to refer to the people before the late 1600s, later displaced native Old English Swēoland (literally “Swede land”), Swēoþēod (literally “Swede nation”), and Swēorīċe (literally “S”
+- 3623 **associate** (to connect or keep company): ends at Middle English associat. Entry: “associat(e) (“associated, allied”) (the verb *associaten is not found in Middle English writings and only attested at a later period), see -ate (verb-forming suffix) and Etymology 1 for more. Doublet of associe.”
+- 3630 **cambridge**: ends at Old English Grante bryċġ. Entry: “Grante bryċġ, Granta-briċġ, Grantanbryċġ (“Granta bridge”). The river name Granta is probably of Celtic origin. The modern pronunciation with /eɪ/ develops from Middle English /aː/, which develops from earlier /au̯/ befo”
+- 3637 **cricket** (the bat and ball sport): ends at Dutch met de krik ketsen. Entry: “met de krik ketsen (“to chase a ball with a curved stick”).”
+- 3642 **disney**: ends at Old French de + Isigny. Entry: “English surname of Norman origin, from Old French de (“of, from”) + Isigny (a place in Calvados). For the placename, see Isigny-sur-Mer. In modern use, it is also derived from the name of Walt Disney, whose surname has t”
+- 3643 **entrance** (a way in): ends at Middle French entrance. Entry: “entrance (“entry”). Replaced native Middle English ingang (“entrance, admission”), from Old English ingang (“ingress, entry, entrance”).”
+- 3647 **fitness**: ends at Middle English fit. Entry: “fit + -ness. First attested in the 16th century, with the physical sense from 1935.”
+- 3653 **intense**: ends at Old French intense. Entry: “intense (“ardent, fervent; extreme, great, intense”), borrowed from Old French intense (modern French intense), or directly from its etymon Latin intēnsus (“strained, stretched tight; intense; attentive; violent; (rare) ”
+- 3658 **makeup**: ends at French maquillage. Entry: “maquillage, from maquiller (“to make up, fabricate”).”
+- 3688 **yep**: ends at Old English ġīese. Entry: “Representing yeah pronounced with the mouth snapped closed at the end (yeah + -p). Compare yup and nope. Compare also German jap (“yep”).”
+- 3702 **defensive**: ends at Middle French défensif. Entry: “défensif. Morphologically defense + -ive.”
+- 3729 **passenger**: ends at Old French passagier. Entry: “passagier with intrusive n (see etymology of messenger).”
+- 3738 **rocks** (stone): ends at Old English *rocc. Entry: “rocc (“rock”), as in Old English stānrocc (“high stone rock, peak, obelisk”), and also later from Anglo-Norman roque, (compare Modern French roc, roche, rocher), from Medieval Latin rocca (attested 767), of uncertain ori”
+- 3763 **exhibition**: ends at Old French exhibicion. Entry: “exhibicion. Equivalent to exhibit + -ion.”
+- 3781 **log** (a piece of tree trunk): ends at Old Norse liggja. Entry: “liggja (“to lie”). If so, then cognate with Norwegian låg (“fallen tree”), Dutch loog (“wood, timber, lumber”). Alternatively, directly from Norwegian låg (“fallen tree”), which could have been borrowed through the Norwe”
+- 3796 **resort**: ends at Old French sortir. Entry: “sortir (“to fall back, return, resort, have recourse, appeal”), back-formation from sortir (“to go out”).”
+- 3800 **scary**: ends at Old Norse skirra. Entry: “From scare + -y.”
+- 3802 **settle**: ends at Old English setl. Entry: “setlen, from Old English setlan (“to settle, seat, put to rest”), from Old English setl (“seat”) (compare Dutch zetelen (“to be established, settle”)) and * Middle English sahtlen, seihtlen (“to reconcile, calm, subside””
+- 3804 **spell** (a short period): ends at Old English spelian. Entry: “From Middle English spellen, from Anglo-Norman espeler, espeleir, Old French espeller, espeler (compare Modern French épeler), from Frankish *spelōn, merged with native Old English spellian (“to tell, speak”), both event”
+- 3813 **anderson**: ends at English Ander + -son. Entry: “From Middle English Ander (“Andrew”) + -son, after Saint Andrew, patron saint of Scotland. In the United States, sometimes an anglicization of Danish and Norwegian Andersen or Swedish Andersson.”
+- 3828 **diseases**: ends at Old French eise. Entry: “From Middle English disese, from Anglo-Norman desese, disaise, from Old French desaise, from des- + aise. Displaced native Middle English adle, audle (“disease”) (from Old English ādl (“disease, sickness”), see adle), Mi”
+- 3843 **interviews**: ends at Old French veue. Entry: “veue (French entrevue), feminine singular past participle of entrevëoir, from entre- + vëoir (“to see”). Equivalent to inter- + view.”
+- 3857 **regard** (to consider): ends at Old French regarder. Entry: “regarder, reguarder. First attested in late Middle English, circa the early 15th century.”
+- 3857 **regard** (respect or concern): ends at Old French regarder. Entry: “regarder, reguarder. First attested in late Middle English, circa the early 15th century.”
+- 3873 **wisconsin**: ends at French Ouisconsin. Entry: “Ouisconsin, itself borrowed from an uncertain Native American language. Theories include: * Miami meeskohsinki or Algonquin meskousing, both meaning "it lies red", the name given to the Wisconsin River by one of the Algo”
+- 3882 **cant** (to tilt): ends at Middle Dutch cant. Entry: “cantō, probably via Old Northern French canter (“sing, tell”). Doublet of chant.”
+- 3884 **chelsea**: ends at Old English Ċealchȳþ. Entry: “Ċealchȳþ, from cealc (“chalk”) + hȳþ (“landing place”).”
+- 3891 **detroit**: ends at French détroit. Entry: “détroit (“strait”) in Rivière du Détroit (Detroit River). Doublet of district, via Latin.”
+- 3925 **pulling**: ends at Old English pullian. Entry: “pullian (“to pull, draw, tug, pluck off”), of uncertain ultimate origin. Related to West Frisian pûlje (“to shell, husk”), Middle Dutch pullen (“to drink”), Middle Dutch polen (“to peel, strip”), Low German pulen (“to pi”
+- 3934 **screaming**: ends at Middle English scremen. Entry: “scremen, borrowed from or cognate with Middle Dutch scremen (“to yell; shout”) and Old Norse skræma (“to terrify; scare”); compare West Flemish schreemen, Zealandic schreême (“to shout; yell; cry”), Swedish skrämma (“to ”
+- 3940 **tennis**: ends at Old French tenir. Entry: “tenir (“to hold”)).”
+- 3941 **terrorist**: ends at English terror + -ist. Entry: “terror + -ist. In the historical sense, after French terroriste. First used in 1794 in the Courier and Evening Gazette.”
+- 3969 **ease**: ends at Old French eise. Entry: “eise, aise, from Anglo-Norman ese (“ease”), from Old French eise, aise (“elbow room; opportunity”), of uncertain and obscure origin. Apparently related to Provençal ais, Italian agio and asio, Sicilian aciu and Portugues”
+- 3982 **kills**: ends at Middle English killen. Entry: “killen, kyllen, cüllen (“to strike, beat, cut”), of obscure origin. Cognate with Scots kele, keil (“to kill”). * Perhaps from unattested Old English *cyllan, from Proto-West Germanic *kwulljan, from Proto-Germanic *kwulj”
+- 3989 **passengers**: ends at Old French passagier. Entry: “passagier with intrusive n (see etymology of messenger).”
+- 3994 **punishment**: ends at Old French punir. Entry: “punir (“to punish”). Equivalent to punish + -ment. Displaced native Old English wīte.”
+- 3999 **restaurants**: ends at French restauro. Entry: “restauro (“to restore”), from the name of the 'restorative' soup served in the first establishments.”
+- 4011 **alert**: ends at Italian erta. Entry: “erta (“to the height”), from erta (“lookout, tower”).”
+- 4016 **boom** (a loud deep sound or sudden growth): ends at German bummen. Entry: “bummen, Dutch bommen (“to hum, buzz”). The sense "a period of economic growth" is generally taken to derive from the sense "a rapid expansion", although other origins have also been suggested.”
+- 4016 **boom** (a long pole or spar): ends at Dutch boom. Entry: “Onomatopoeic, perhaps borrowed; compare German bummen, Dutch bommen (“to hum, buzz”). The sense "a period of economic growth" is generally taken to derive from the sense "a rapid expansion", although other origins have a”
+- 4017 **boots**: ends at Old French bote. Entry: “bote (“shoe”), from Old French bote (“a high, thick shoe”). Of obscure origin, but probably related to Old French bot (“club-foot”), bot (“fat, short, blunt”), from Old Frankish *butt, from Proto-Germanic *buttaz, *butaz”
+- 4018 **brave**: ends at Italian bravo. Entry: “bravo, itself of uncertain origin (see there). Doublet of bravo.”
+- 4037 **fleet**: ends at Old English flēot. Entry: “flēot (“ship”), likely related to Proto-West Germanic *flotōn, from Proto-Germanic *flutōną (“to float”).”
+- 4053 **nigeria**: ends at French Niger. Entry: “Niger + -ia (“place”), coined by British journalist Flora Shaw in 1897.”
+- 4054 **parks**: ends at Frankish *parrik. Entry: “parrik (“enclosure, pen, fence”). Cognate with Dutch perk (“enclosure; flowerbed”), Old High German pfarrih, pferrih (“enclosure, pen”), Old English pearroc (“enclosure”) (whence modern English paddock), Old Norse parrak”
+- 4069 **reward** (a prize given in return): ends at Old French warder. Entry: “warder (“to reward”) (compare Old French reguarder), from re- + warder (“to guard, keep”) (compare Old French guarder); the Anglo-Norman forms are derived from Old Northern French variants of Old French, ultimately of Ge”
+- 4071 **robin**: ends at Middle English Robyn. Entry: “Robynett, a diminutive of the Middle English name Robyn (“Robin”). ] ]”
+- 4106 **duties**: ends at Middle English dewe. Entry: “dewe + Middle English -te. Equivalent to due + -ty.”
+- 4108 **eve**: ends at Old English ǣfen. Entry: “ǣfen), with a pre-1200 loss of the terminal '-n'. See also the now archaic or poetic even (“evening”), from the same source. In medieval Europe, days were considered to extend from sunset to sunset rather than midnight t”
+- 4111 **fighter**: ends at Old English feohtere. Entry: “feohtere. Equivalent to fight + -er.”
+- 4121 **jacket**: ends at Old French jaque. Entry: “jaque.”
+- 4139 **releases**: ends at Old French relaisser. Entry: “relaisser (variant of relascher).”
+- 4151 **trials**: ends at Anglo-Norman trial. Entry: “trial, triall, from Anglo-Norman trial, triel, from trier (“to pick out, cull”) + -al. More at English try.”
+- 4171 **checks** (inspects): ends at Old French eschequier. Entry: “eschequier and partly from the noun (see above).”
+- 4186 **engagement**: ends at French engagement. Entry: “engagement. Equivalent to engage + -ment.”
+- 4193 **hamilton**: ends at Old English *Hameldūne. Entry: “Hameldūne, from hamel (“blunt, flat-topped”) + dūne (“hill”). The Scottish surname is from the place in Leicestershire. The dollar-bill sense is from the portrait of Alexander Hamilton featured on it.”
+- 4203 **literary**: ends at French littéraire. Entry: “littéraire.”
+- 4229 **toilet**: ends at Middle French toile. Entry: “toilette, diminutive of toile (“cloth”), from their use to protect clothing while shaving or arranging hair. From its use as a private room, toilet came to refer euphemistically to lavatories and then to its fixtures, be”
+- 4230 **treaty**: ends at Anglo-Norman treté. Entry: “treté, traité, treaté, and Old French traité, traitié [and other forms] (modern French traité (“agreement between two rulers, states, etc.; treatise”)); traité or traitié is: * a noun use of the past participle of traite”
+- 4232 **unlikely**: ends at Old English ġelīclīċ. Entry: “From Middle English unlykely, unlikly, unlykly, unlicli. By surface analysis, un- + likely.”
+- 4235 **viewed**: ends at Old French veue. Entry: “veue f (French vue f), feminine past participle of veoir (“to see”) (French voir). Cognate with Italian vedere, as well as Portuguese and Spanish ver. Doublet of veduta and vista.”
+- 4238 **bat** (the flying mammal): ends at Middle English bakke. Entry: “bakke, of North Germanic origin (akin to Danish aftenbakke and Swedish nattbacka, both now dialectal). Swedish also has nattblacka, and Icelandic has leðurblaka, in which the second element is a derivative of blaka (“to ”
+- 4238 **bat** (a club for hitting a ball): ends at Old English batt. Entry: “Variant of Middle English bakke, of North Germanic origin (akin to Danish aftenbakke and Swedish nattbacka, both now dialectal). Swedish also has nattblacka, and Icelandic has leðurblaka, in which the second element is a”
+- 4261 **hurts**: ends at Frankish *hūrt. Entry: “hūrt (“a battering ram”), cognate with Welsh hwrdd (“ram”) and Cornish hordh (“ram”). Compare Proto-Germanic *hrūtaną, *hreutaną (“to fall, beat”), from Proto-Indo-European *krew- (“to fall, beat, smash, strike, break”);”
+- 4266 **madrid**: ends at Spanish Madrid. Entry: “Madrid.”
+- 4300 **attacking**: ends at Frankish *stakkijan. Entry: “stakkijan (“to stick, stick to, attach”). Doublet of attach. Displaced native Middle English onresen, from Old English onrǣsan (“to attack”); and Middle English resinge (“an assault, attack”) (compare Old English onrǣs (”
+- 4334 **furniture**: ends at Middle French fournir. Entry: “fournir (“to furnish”).”
+- 4336 **guaranteed**: ends at Frankish *warjand. Entry: “warjand, *warand (“a warrant”), or from guaranty. Doublet of guaranty and warranty.”
+- 4348 **overseas**: ends at Middle English over-se. Entry: “From earlier oversea, equivalent to oversea + -s. Compare West Frisian oerseesk, Dutch overzees, German Übersee, Danish oversøisk.”
+- 4350 **philippines**: ends at Spanish Filipinas. Entry: “Filipinas, which was from Felipe (the name of a king of Spain). By surface analysis, Philip + -ine + -s.”
+- 4358 **remarkable**: ends at French remarquable. Entry: “remarquable.”
+- 4369 **targets**: ends at Frankish *targa. Entry: “targa (“buckler”), akin to Old Norse targa (“small round shield”) (whence also Old English targe, targa (“shield”)) from Proto-Germanic *targǭ (“edge”), from Proto-Indo-European *derǵʰ- (“fenced lot”). Akin to Old High G”
+- 4375 **worship**: ends at Old Norse várr. Entry: “Inherited from Middle English worschipe /worthschipe, inherited from Old English weorþsċiepe. Cognate with Scots worschip (“worship”). By surface analysis, wor(th) + -ship.”
+- 4379 **bass** (low in pitch): ends at Italian basso. Entry: “basso (“low”).”
+- 4381 **breathing**: ends at Middle English brethen. Entry: “brethen (“to breathe, blow, exhale, odour”), derived from Middle English breth (“breath”). Eclipsed Middle English ethien and orðiæn, from Old English ēþian and orþian (“to breathe”); as well as Middle English anden, ond”
+- 4396 **edinburgh**: ends at Old English burg. Entry: “burgh, from Old Welsh Eidyn, a Celtic/Brythonic region of uncertain origin (possibly a personal name; compare Proto-Celtic *dūnom (“stronghold”)) + Old English burg (“castle, stronghold”). The English name was probably a”
+- 4421 **nazi**: ends at German Nazi. Entry: “Nazi, a clipping of Nationalsozialist (“National Socialist”) (1924), earlier attestation (1903) as shortening of national-sozial), since in German the nati- in national /ˌnatsi̯oˈnaːl/ is approximately pronounced Nazi [ˈ”
+- 4429 **printing**: ends at Middle English emprinten. Entry: “emprinten, enprinten (“to impress; imprint”) (see imprint). Compare Dutch prenten (“to imprint”), Middle Low German prenten (“to print; write”), Danish prente (“to print”), Swedish prenta (“to write German letters”). Com”
+- 4432 **pump** (a device that moves liquid or air): ends at Middle Dutch pompe. Entry: “pompe (“pipe, water conduit”) or Middle Low German pumpe (“pump”), probably ultimately imitative. Compare Dutch pompen, German pumpen, and Danish pompe; also Spanish bomba (“pump”).”
+- 4436 **revenge**: ends at Old French revengier. Entry: “revengier (possibly influenced by Old Occitan revènge (“revenge, comeback”), from Old Occitan revenir (“to come back”)), a variant of Middle French revancher (whence deverbal French revanche), from Old French revenchier.”
+- 4451 **tourism**: ends at Old French tour. Entry: “tour + -ism.”
+- 4471 **dawn**: ends at Middle English dawnen. Entry: “dawnen, either a back-formation from dawnynge or a modification of dawen (“to dawn”) after it. The noun is from the verb.”
+- 4477 **firing**: ends at Old English fȳrian. Entry: “fȳrian (“to make a fire”), from the noun (see above). Cognate with Old Frisian fioria (“to light a fire”), Saterland Frisian fjuurje (“to fire”), Middle Dutch vûren, vueren, vieren (“to set fire”), Dutch vuren (“to fire,”
+- 4478 **fits** (is the right size): ends at Old English fitt. Entry: “Possibly from Middle English fit (“an adversary of equal power”), of uncertain further origin. The original sense appears to have been "to marshal or deploy troops", which shifted to "to suit (troops to a certain locatio”
+- 4478 **fits** (sudden attacks or outbursts): ends at Old English fitt. Entry: “Possibly from Middle English fit (“an adversary of equal power”), of uncertain further origin. The original sense appears to have been "to marshal or deploy troops", which shifted to "to suit (troops to a certain locatio”
+- 4495 **opera**: ends at Italian opera. Entry: “opera. Doublet of oeuvre, opus, and ure.”
+- 4498 **passage**: ends at Old French passer. Entry: “passer (“to pass”).”
+- 4512 **traveling** (to go on a journey): ends at Old French travailler. Entry: “travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically routine << Latin rupta via. Note the inverse semantic vectors: travel moves from a subjective state (toil) to an”
+- 4512 **traveling** (the act of travelling): ends at Old French travail. Entry: “travailen (“to toil, work, travel”), alteration of Middle English travaillen (“to toil, work”), from Old French travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically ”
+- 4522 **alice**: ends at Old High German Adalheid. Entry: “Adalheid, proposed to derive from Proto-Germanic *aþalaz (“noble”) + *haiduz (“character”). Doublet of Adelaide.”
+- 4528 **barry**: ends at Irish Bairre. Entry: “From French barré (“striped, barred”).”
+- 4531 **breathe**: ends at Middle English brethen. Entry: “brethen (“to breathe, blow, exhale, odour”), derived from Middle English breth (“breath”). Eclipsed Middle English ethien and orðiæn, from Old English ēþian and orþian (“to breathe”); as well as Middle English anden, ond”
+- 4536 **clip** (a short cut piece, a video clip): ends at Old Norse klippa. Entry: “klippa (“to hug, embrace”), Middle High German klimpen, klimpfen (“to contract tightly, constrict, squeeze”).”
+- 4543 **cooper**: ends at Old English cȳpe. Entry: “From coop + -er.”
+- 4563 **menu**: ends at French menu. Entry: “menu. Doublet of menudo and minute.”
+- 4575 **realise**: ends at French réaliser. Entry: “réaliser and Middle French réaliser (“to make real; to convert (something) into assets or cash”). See realize.”
+- 4597 **accompanied**: ends at Old French compaignon. Entry: “compaignon (“companion”). See company.”
+- 4602 **approaches** (a way of doing something): ends at Middle English approchen. Entry: “From Middle English aprochen, borrowed from Old French aprochier (modern French approcher), from Late Latin appropiāre, a verb based on Latin prope (“near”), ultimately from Proto-Indo-European *pro- (a variant of *per- ”
+- 4604 **arrangement**: ends at French arrangement. Entry: “arrangement. Morphologically arrange + -ment.”
+- 4607 **boundaries**: ends at Old English bunden. Entry: “From bound + -ary. Semantically displaced native Old English mearc (“boundary, limit”) whence Modern English mark.”
+- 4609 **brooklyn**: ends at Dutch broek. Entry: “broek (“wetland, marsh”).”
+- 4614 **des**: ends at French de. Entry: “de (“of”).”
+- 4629 **indians**: ends at Anglo-Norman indien. Entry: “indien, Middle French indien, corresponding to Ind + -ian or India + -an. Applied to inhabitants of the Americas due to an early misconception that the Americas were the eastern end of Asia / the Indies (hence also the d”
+- 4638 **lonely**: ends at Old English eall ān. Entry: “From lone + -ly, or from an apheretic shortening of alonely. See lone.”
+- 4653 **racism**: ends at French racisme. Entry: “racisme, equivalent to race + -ism.”
+- 4662 **shelter**: ends at Old English sċildtruma. Entry: “sċildtruma, sċyldtruma (“a phalanx, company (of troops), a tortoise, a covering, shed, shelter”, literally “shield-troop”), from sċyld, sċield (“shield”) + truma (“a troop of soldiers”). Cognate with Scots schilthrum, sc”
+- 4663 **signature**: ends at Middle French signature. Entry: “signature, or from Medieval Latin signātūra, future active periphrastic of verb signāre from signum (“sign”), + -tūra, feminine of -tūrus, future active periphrastic suffix. Displaced native Old English handseten (litera”
+- 4666 **stewart**: ends at Old English stiġweard. Entry: “stiġweard.”
+- 4673 **trigger**: ends at Middle Dutch trekken. Entry: “trekken (“to drag, draw, pull”).”
+- 4675 **venue**: ends at Old French venir. Entry: “venir (to come). Doublet of veny.”
+- 4676 **wages** (to carry on, as war): ends at Old French guagier. Entry: “From Middle English wage, from Anglo-Norman wage, from Old Northern French wage, a northern variant of Old French gauge, guage (whence modern French gage), Medieval Latin wadium, from Frankish *waddī (cognate with Old En”
+- 4689 **bullet**: ends at Old French boule. Entry: “boule (“ball”). Later influenced by Middle French boulette and French boulet.”
+- 4697 **democrat**: ends at French démocrate. Entry: “démocrate, from démocratie (modelled on aristocrate (“aristocrat”)), equivalent to demo- + -crat.”
+- 4729 **nelson**: ends at Irish Niall. Entry: “From Middle English Neil + -son and Nell + -son. * In the United States, also an Anglicisation of North Germanic (Scandinavian) surnames such as Nilsen, Nielsen, and Nilsson, equivalent to "son of Nicholas".”
+- 4738 **pussy**: ends at Middle Low German pūse. Entry: “From puss (“cat”) + -y (diminutive suffix). Usage of the word to refer to a coward may be influenced by pusillanimous.”
+- 4746 **springs** (the season; a coil; a water source): ends at Middle English spryng. Entry: “spryng (“a wellspring, tide, branch, sunrise, kind of dance or blow, ulcer, snare, flock”); partly from Old English spring (“wellspring, ulcer”), from Proto-West Germanic *spring, from Proto-Germanic *springaz (“a wellsp”
+- 4757 **tunnel**: ends at Old French tone. Entry: “tonel(e), diminutive of tone (“cask”), a word of uncertain origin and affiliation. Related to Old English tunne (“tun; cask; barrel”). More at tun.”
+- 4760 **warrant**: ends at Frankish *warjan. Entry: “warjan (“to fend off; to stop, thwart”). The word is cognate with Old High German werento (“guarantor”). The verb is derived from Middle English warrant, waranten (“to give protection; to protect, shield; to assure, pled”
+- 4768 **arrangements**: ends at French arrangement. Entry: “arrangement. Morphologically arrange + -ment.”
+- 4769 **asset**: ends at Old French assez. Entry: “assez (“enough”). Compare Middle English asseth.”
+- 4773 **barcelona**: ends at Catalan Barcelona. Entry: “Barcelona.”
+- 4775 **brazilian**: ends at Portuguese Brazil. Entry: “Brazil + -ian.”
+- 4781 **certified**: ends at Old French certefier. Entry: “certefier (“confirm, assure, make certain”). Compare French certifier.”
+- 4785 **civilian**: ends at Old French civilien. Entry: “civilien. Equivalent to civil + -ian.”
+- 4799 **dominant**: ends at Middle French dominant. Entry: “dominant.”
+- 4809 **hiring** (to employ for pay): ends at Old English hȳrian. Entry: “hȳrian (“to hire”), from the noun (see above). Compare West Frisian hiere (“to rent, lease”), Dutch huren (“to rent, lease”), Low German hüren (“to rent”), Danish hyre (“to hire”), Swedish hyra (“to hire”). Eclipsed Midd”
+- 4825 **parker**: ends at Frankish *parrik. Entry: “From park + -er.”
+- 4850 **switzerland**: ends at German Schwytzerland. Entry: “Schwytzerland (“land of the Swiss”). Noun sense refers to the state’s political neutrality in both World Wars.”
+- 4853 **trips**: ends at Old French triper. Entry: “triper (“to hop or dance around, strike with the feet”), from a Frankish source; or alternatively from Middle Dutch trippen (“to skip, trip, hop, stamp, trample”) (> Modern Dutch trippelen (“to toddle, patter, trip”)). A”
+- 4857 **utah**: ends at Spanish Yuta. Entry: “Yuta, of Pueblo and/or Apache origin.”
+- 4864 **baltimore**: ends at Irish baile an tí mhóir. Entry: “baile an tí mhóir, "settlement of the big house."”
+- 4874 **charlotte**: ends at Old French char. Entry: “charlotte, or possibly from Middle English charlet, charlette (“dish made from eggs, meat, milk, etc.”), probably from Old French char laitée (“meat with milk”).”
+- 4899 **ho**: ends at Old Norse hó!. Entry: “hó! (interjection, also, a shepherd's call). Compare Dutch ho, German ho, Old French ho! (“hold!, halt!”).”
+- 4908 **lightning**: ends at Middle English lightnen. Entry: “From light(e)n + -ing. Doublet of lightening.”
+- 4916 **outfit**: ends at Middle English fit. Entry: “fit, from fit out. Equivalent to out- + fit.”
+- 4934 **targeted**: ends at Frankish *targa. Entry: “targa (“buckler”), akin to Old Norse targa (“small round shield”) (whence also Old English targe, targa (“shield”)) from Proto-Germanic *targǭ (“edge”), from Proto-Indo-European *derǵʰ- (“fenced lot”). Akin to Old High G”
+- 4945 **viewers**: ends at Old French veue. Entry: “From Middle English vewer; equivalent to view + -er.”
+- 4961 **clever**: ends at Middle English cliver. Entry: “cliver (“expert at seizing”), from Middle English cliver (“tenacious”). * perhaps from Old English *clifer, clibbor (“clinging”); * or perhaps from Dutch, Low German, or East/Saterland Frisian (compare kluftich (“clever,”
+- 4979 **egyptian**: ends at Middle English egyptiane. Entry: “egyptiane. Displaced Old English Egyptisċ. By surface analysis, Egypt + -ian.”
+- 4981 **evaluation**: ends at French évaluation. Entry: “évaluation. By surface analysis, evaluate + -ion.”
+- 4986 **fighters**: ends at Old English feohtere. Entry: “feohtere. Equivalent to fight + -er.”
+- 4990 **franklin**: ends at Middle English frankelein. Entry: “frankelein (“freeholder”), see franklin. The place names are mostly named after American statesman Benjamin Franklin (1706–1790).”
+- 5003 **jose**: ends at Spanish José. Entry: “José, from Hebrew. Doublet of Joseph.”
+- 5010 **meters** (measuring device): ends at Old English metend. Entry: “metend (“one who measures or metes”), equivalent to mete (“to measure”) + -er. The transference from "person who measures" to "device that measures" was probably assisted by association with -meter, as in barometer, etc.”
+- 5029 **skip** (a large rubbish container): ends at Middle Low German scheppe. Entry: “From Middle English skippen, skyppen, of North Germanic origin, ultimately from Proto-Germanic *skupjaną, perhaps related to *skeubaną (“to drive, push”), iterative *skuppōną (“to push/move repeatedly, skip”), from Proto”
+- 5035 **swedish**: ends at Middle Low German Swêde. Entry: “From Swede + -ish. Cognate with Dutch Zweeds, German Schwedisch.”
+- 5037 **swiss**: ends at Middle French Suisse. Entry: “Suisse in circa 1515, alongside the form Switzer directly loaned from German.”
+- 5051 **bronze**: ends at Italian bronzo. Entry: “bronzo (13th c.), of uncertain origin (q.v.). First use appears c. 1721 in the writings of Matthew Prior (for which, see citation below).”
+- 5052 **bug**: ends at Middle English bugge. Entry: “bugge (“beetle”), from Middle English bugge (“scarecrow, hobgoblin”) which is traced alternatively to: * a Celtic root found in Scots bogill (“goblin, bugbear”) and obsolete Welsh bwg (“ghost, hobgoblin”); compare Welsh ”
+- 5065 **departments**: ends at Middle French département. Entry: “département. Later senses borrowed from Modern French département. Doublet of département.”
+- 5076 **flip**: ends at Middle English filippen. Entry: “filippen (“to make a signal or sound with thumb and right forefinger, snap the fingers”), an attenuated variation of flappen (“to flap, clap, slap, strike”). Cognate with Dutch flappen (“to flap”), German flappen (“to fl”
+- 5089 **marijuana**: ends at Spanish mariguana. Entry: “mariguana. First attested in 1874 in the publications of Hubert Howe Bancroft. Altered by influence of a folk etymology involving the proper name María Juana (“Mary Jane”).”
+- 5096 **patch**: ends at Middle English pacche. Entry: “From Middle English patche, of uncertain origin. Perhaps an alteration of earlier Middle English placche (“patch, spot, piece of cloth”), from Old English *plæċċ, *pleċċ (“a spot, mark, patch”), from Proto-West Germanic ”
+- 5114 **terrorists**: ends at English terror + -ist. Entry: “terror + -ist. In the historical sense, after French terroriste. First used in 1794 in the Courier and Evening Gazette.”
+- 5116 **tourist**: ends at Old French tour. Entry: “tour + -ist. Doublet of turista.”
+- 5126 **wrap** (to cover by folding around): ends at Middle English wrappen. Entry: “wrappen (“to wrap, fold”), of uncertain origin. Perhaps related to North Frisian wrappe (“to press into; stop up”), dialectal Danish vrappe (“to stuff, cram”), Middle Low German rincworpen (“to envelop, wrap”), Middle Lo”
+- 5126 **wrap** (a covering or shawl): ends at Middle English wrappe. Entry: “wrappen (“to wrap, fold”), of uncertain origin. Perhaps related to North Frisian wrappe (“to press into; stop up”), dialectal Danish vrappe (“to stuff, cram”), Middle Low German rincworpen (“to envelop, wrap”), Middle Lo”
+- 5139 **boot**: ends at Old French bote. Entry: “bote (“shoe”), from Old French bote (“a high, thick shoe”). Of obscure origin, but probably related to Old French bot (“club-foot”), bot (“fat, short, blunt”), from Old Frankish *butt, from Proto-Germanic *buttaz, *butaz”
+- 5141 **bucks** (a male deer): ends at Middle English bukke. Entry: “bukke. Doublet of puck (“billy goat”). Currency-related senses hail from American English, a clipping of buckskin as a unit of trade among Native Americans and Europeans in frontier days (attested from 1748). The idea of”
+- 5179 **louisiana**: ends at French Louisiane. Entry: “Louisiane, named for King Louis XIV of France.”
+- 5191 **pie**: ends at Middle English pie. Entry: “pie, pey (“baked dish, filled pastry”), possibly attested earlier (c. 1199) in the surname Piehus (“pie-house?”). Further origin uncertain. Relation to Middle English pie, pye (“magpie”) has been suggested due to corresp”
+- 5199 **qualify**: ends at Middle French qualifier. Entry: “qualifier (“to qualify”). Equivalent to quality + -fy.”
+- 5210 **scenario**: ends at Italian scenario. Entry: “scenario, from scena + -ario.”
+- 5224 **trace** (a mark or small amount): ends at Old French trace. Entry: “trace, traas, from Old French trace (“an outline, track, trace”), from the verb (see below).”
+- 5236 **advisory**: ends at Old French avis. Entry: “From advise + -ory.”
+- 5244 **bias**: ends at Middle French biais. Entry: “biais, adverbially ("sideways, askance, against the grain") c. 1250, as a noun ("oblique angle, slant") from the late 16th century. The French word is likely from Old Occitan biais, itself of obscure origin, most likely ”
+- 5245 **birmingham**: ends at Old English *Beormingahām. Entry: “Beormingahām, “homestead of the Beormingas, i.e. followers of Beorma”. The latter is a hypocoristic form of a personal name such as Beornmund or Beornmod.”
+- 5249 **ceiling**: ends at Middle English celing. Entry: “celing (“paneling; (bed) cover or hanging”), from celen (“to cover or panel walls”) (from Old French celer (“to conceal”)) + -ing (gerund-forming suffix). By surface analysis, ceil + -ing.”
+- 5252 **classification**: ends at French classification. Entry: “classification.”
+- 5275 **gospel**: ends at Old English godspell. Entry: “godspell, goddspell, from Old English godspell (“gospel”), corresponding to God + spell (“talk, tale, story”), literally “the message of God”, believed to be an alteration of earlier *gōdspell (literally “good news”), us”
+- 5280 **identification**: ends at French identification. Entry: “identification.”
+- 5285 **metro**: ends at French métro. Entry: “métro, clipping of métropolitain (from Ancient Greek μήτηρ (mḗtēr, “mother”) + πόλις (pólis, “city”)), as in the Chemin de fer métropolitain, an early name for the Paris Métro. This name was a direct translation of "Metr”
+- 5291 **parliamentary**: ends at Anglo-Norman parliament. Entry: “parliament + -ary.”
+- 5292 **patent**: ends at Middle English patent. Entry: “patent (“document granting an office, property, right, title, etc.; document granting permission, licence; papal indulgence, pardon”) [and other forms], which is either: * a clipping of lettre patent, lettres patente, le”
+- 5319 **suite**: ends at Middle French suite. Entry: “suite. See also the doublet suit.”
+- 5325 **victor**: ends at Anglo-Norman victor. Entry: “victor, from Anglo-Norman victor, Latin victor (“conqueror”). Doublet of Victor.”
+- 5336 **attendance**: ends at Old French atendre. Entry: “atendre (“to attend, listen”).”
+- 5338 **barrel**: ends at Anglo-Norman baril. Entry: “baril, Old French baril, bareil (“barrel”), of uncertain origin. An attempt to link baril to Old French barre (“bar, bolt”) (compare Medieval Latin barra (“bar, rod”)) via assumed Vulgar Latin *barrīculum meets the phono”
+- 5340 **beloved**: ends at Middle English beloven. Entry: “From Middle English beloved, biloved, equivalent to belove + -ed.”
+- 5346 **chuck** (to throw casually): ends at Middle Dutch schocken. Entry: “schocken (“to bump, shake”). Doublet of shock and shuck.”
+- 5354 **couch**: ends at Old French couche. Entry: “couche, cowche, from Old French couche, from the verb (see below). Doublet of cwtch.”
+- 5373 **jam**: ends at Middle English chammen. Entry: “chammen, champen ("to bite upon something, gnash the teeth"; whence modern champ, chomp), of uncertain origin; probably originally onomatopoeic. The "performance" sense is first attested with regards to jazz in 1929, and”
+- 5391 **placing**: ends at Middle English placen. Entry: “placen, from the noun (see above).”
+- 5410 **tyler**: ends at Middle English tiler. Entry: “tiler, tylere, tylare, tylier (“tiler”).”
+- 5452 **imposed**: ends at Middle French imposer. Entry: “imposer, and Old French emposer, enposer (“to impose (a duty, tax, etc.)”) (modern French imposer), from im-, em- (variants of en- (prefix meaning ‘in, into’)) + poser (“to place, put”), modelled after: * Latin impōnere ”
+- 5475 **parade**: ends at French parade. Entry: “parade (“an ostentatious display, a military display”), from parer (“to beautify, prepare, take pride in”) + -ade probably under influence from earlier Italian parata (“preparation, a military parade, an ostentatious dis”
+- 5482 **premiere**: ends at French première. Entry: “première (“first”).”
+- 5487 **remarks**: ends at Old French marquer. Entry: “marquer, from Old French remarquer, from re- (“again”) + marquer (“to mark”), equivalent to re- (“again”) + mark.”
+- 5490 **rocky** (full of rocks): ends at Old English *rocc. Entry: “rocc (“rock”); and * Anglo-Norman roc, roce, roque, and Old French roce, roke, roque, variants of roche (“rock”); both from Medieval Latin roca, rocca; further etymology uncertain, possibly of Celtic origin. The English ”
+- 5493 **satisfaction**: ends at Old French satisfaccion. Entry: “satisfaccion and Latin satisfactiō, satisfactiōnis.”
+- 5494 **scratch**: ends at Middle English scracchen. Entry: “scracchen, of uncertain origin. Potentially a blend of Middle English scratten (“to scratch”) and cracchen (“to scratch”). Ultimately onomatopoeic. More at scrat and cratch. Compare Old English scrama, Old Norse skråma, ”
+- 5501 **sporting**: ends at Old French desporter. Entry: “desporter (“to divert, amuse, please, play; to seek amusement”), etymologically meaning "to carry away (the mind from serious matters)," from des- + porter, from Latin dis- + Latin portāre, ultimately from Latin deportār”
+- 5506 **tier**: ends at Old French tirer. Entry: “tirer (“to draw, draw out”). Alternatively, from a Germanic source related to Middle English tir (“honour, glory, power, rule”), Old English tīr (“glory, honour, fame”), Old Norse tírr (“glory, honour, renown”).”
+- 5508 **travelling**: ends at Old French travailler. Entry: “travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically routine << Latin rupta via. Note the inverse semantic vectors: travel moves from a subjective state (toil) to an”
+- 5521 **barrier**: ends at Anglo-Norman barre. Entry: “barrer, barrere, barryȝer, from Anglo-Norman barrere (compare French barrière), from barre (“bar”).”
+- 5542 **embarrassing**: ends at Italian imbarazzare. Entry: “imbarazzare or from Portuguese embaraçar.”
+- 5563 **portfolio**: ends at Italian portafoglio. Entry: “portafoglio; cognate with French portefeuille (“folder, wallet”), from Latin portāre (“to carry”) and folium (“sheet”). The meaning "collection of responsibilities" came by extension in the 1930s.”
+- 5583 **tackle**: ends at Middle Dutch takel. Entry: “takel (“gear, apparatus”), from Middle Dutch or Middle Low German takel (“ship's rigging”), perhaps related to Middle Dutch taken (“to grasp, seize”). Akin to Danish takkel (“tackle”), Swedish tackel (“tackle”). More at ”
+- 5589 **tricks**: ends at Middle High German trechen. Entry: “trechen (“to launch a shot at, play a trick on”), or one of its derivatives (e.g. Middle High German ūftrechen (“to do something to someone, hurt someone”), vertrechen (“to conceal, get over on someone”), zuotrechen (“to”
+- 5595 **wallet**: ends at Middle English walet. Entry: “walet (“a bag, knapsack”), of uncertain origin. Possibly from an assumed Old Northern French *walet (“a roll; bag; a knapsack”), from Proto-Germanic *wal- (“to roll”). More at walk, well, wallow.”
+- 5603 **associates** (links or keeps company): ends at Middle English associat. Entry: “From the substantivization of the above adjective, see -ate (noun-forming suffix) and Etymology 1 for more.”
+- 5626 **farms** (places where crops are grown): ends at Middle English farme. Entry: “farme (“rent, revenue, produce, factor, stewardship, meal, feast”), influenced by Anglo-Norman ferme (“rent, lease, farm”), from Medieval Latin ferma, firma. There is debate as to whether Medieval Latin acquired this ter”
+- 5626 **farms** (grows crops): ends at Anglo-Norman fermer. Entry: “Inherited from Middle English ferme, farme (“rent, revenue, produce, factor, stewardship, meal, feast”), influenced by Anglo-Norman ferme (“rent, lease, farm”), from Medieval Latin ferma, firma. There is debate as to whe”
+- 5633 **harsh**: ends at Old Norse harskr. Entry: “harskr (whence Danish harsk (“rancid”), dialectal Norwegian hersk, Swedish härsk, Swedish härsken); the Middle English Dictionary derives it from that and Middle Low German harsch (“rough”, literally “hairy”) (whence als”
+- 5643 **intensity**: ends at Old French intense. Entry: “intense + -ity. Cf. also Medieval Latin intensitas.”
+- 5656 **meaningful**: ends at Middle English mening. Entry: “From meaning + -ful.”
+- 5674 **releasing**: ends at Old French relaisser. Entry: “relaisser (variant of relascher).”
+- 5678 **scream**: ends at Middle English scremen. Entry: “scremen, borrowed from or cognate with Middle Dutch scremen (“to yell; shout”) and Old Norse skræma (“to terrify; scare”); compare West Flemish schreemen, Zealandic schreême (“to shout; yell; cry”), Swedish skrämma (“to ”
+- 5686 **switched**: ends at Middle Dutch swijch. Entry: “swijch (“twig”), first attested in c. 1592. The mechanical device for altering the direction of something sense is first attested in c. 1797, pertaining to pivoted rails on minecart railways, which were once wooden.”
+- 5691 **tours**: ends at Old French tour. Entry: “tour, tourn, from the verb torner, tourner.”
+- 5697 **accordance**: ends at Old French acordance. Entry: “acordance (“agreeing, reconciliation, harmony”).”
+- 5705 **availability**: ends at Middle English available. Entry: “available + -ity; attested since the early 1800s.”
+- 5709 **boundary**: ends at Old English bunden. Entry: “From bound + -ary. Semantically displaced native Old English mearc (“boundary, limit”) whence Modern English mark.”
+- 5725 **cuba**: ends at Spanish Cuba. Entry: “Cuba.”
+- 5737 **fitted**: ends at Middle English fit. Entry: “fit (“an adversary of equal power”), of uncertain further origin. The original sense appears to have been "to marshal or deploy troops", which shifted to "to suit (troops to a certain location" > "suitable", and may be f”
+- 5742 **guilt**: ends at Old English gylt. Entry: “gylt (“guilt, sin, offense, crime, fault”), of obscure origin. Possibly related with Old English ġieldan (“to pay, requite, punish”) (whence yield), from Proto-West Germanic *guldijā (whence Middle High German gülte (“de”
+- 5744 **helicopter**: ends at French hélicoptère. Entry: “hélicoptère, from Ancient Greek ἕλιξ (hélix, “spiral”) + πτερόν (pterón, “wing”). Doublet of helicopteron. By surface analysis, helico- + -pter. The dragonfly sense is from a dragonfly's ability to hover and fly in any d”
+- 5762 **murphy**: ends at Irish Ó Murchadha. Entry: “Ó Murchadha (“descendant of Murrough”), Mac Murchaidh (“Son of Murrough”), etc. See Muircath.”
+- 5788 **sterling**: ends at Old English *steorling. Entry: “steorling, from steorra (“star”) and -ling, in reference to the stars that appeared on certain English pennies. Alternatively, the first element may be *stēre, meaning “strong” or “stout” (compare the etymology of solidu”
+- 5789 **stuart**: ends at Old English stiġweard. Entry: “stiġweard.”
+- 5799 **appreciation**: ends at French appréciation. Entry: “appréciation. By surface analysis, appreciate + -ion.”
+- 5803 **banner**: ends at Old French baniere. Entry: “baniere (Modern bannière), of Germanic origin. More at band.”
+- 5823 **easter**: ends at Old English eastera. Entry: “eastera, eastra. Compare norther, souther, wester.”
+- 5835 **jewelry**: ends at Old French jouel. Entry: “Inherited from Middle English juelrye, from Old French juelerye, equivalent to jewel + -ery.”
+- 5843 **oriented**: ends at Anglo-Norman orient. Entry: “orient, oriente, oryent, oryente, oryentte (“the east direction; eastern horizon or sky; eastern regions of the world, Asia, Orient; eastern edge of the world”), borrowed from Anglo-Norman orient, oriente, and Old French”
+- 5852 **pursuit**: ends at Old French poursuite. Entry: “poursuite, from the verb porsuir (“to pursue”).”
+- 5853 **rap** (rap music; a sharp knock): ends at Middle English rap. Entry: “rap, rappe, of North Germanic origin, related to Norwegian rapp (“a blow, strike, lash”), Swedish rapp (“a blow, lash, crack”), Danish rap (“a tap, smart, blow”). Compare Old English hreppan (“to touch, treat”). More at ”
+- 5853 **rap** (to knock sharply): ends at Middle English rappen. Entry: “From Middle English rap, rappe, of North Germanic origin, related to Norwegian rapp (“a blow, strike, lash”), Swedish rapp (“a blow, lash, crack”), Danish rap (“a tap, smart, blow”). Compare Old English hreppan (“to touc”
+- 5881 **ashley**: ends at Old English *Æsċlēah. Entry: “Æsċlēah, composed of æsċ (“ash tree”) + lēah (“wood, clearing”). Equivalent to Ash + -ley.”
+- 5901 **dental**: ends at Middle French dental. Entry: “dental or Late Latin dentālis, from dēns (“a tooth”) + -ālis (“-al”, adjectival suffix).”
+- 5904 **drum**: ends at Middle Dutch trommelslach. Entry: “trommelslach (“drumbeat”), from trommel (“drum”) + slach (“beat”) (Dutch slag). Or perhaps borrowed directly from a continental Germanic language; compare Middle Dutch tromme (“drum”), Middle Low German trumme (“drum”) e”
+- 5907 **entertaining**: ends at Old French entretenir. Entry: “entretenir, from Old French entretenir, from entre (“among”) + tenir (“to hold”), from Latin inter + teneō (“hold, keep”). For the noun, compare French entretien. Sense of answering a phone call in Malaysian English is i”
+- 5916 **happily**: ends at Middle English hap. Entry: “happily, happyly, happyliche, happylyche, equivalent to happy + -ly.”
+- 5920 **hurting**: ends at Frankish *hūrt. Entry: “hūrt (“a battering ram”), cognate with Welsh hwrdd (“ram”) and Cornish hordh (“ram”). Compare Proto-Germanic *hrūtaną, *hreutaną (“to fall, beat”), from Proto-Indo-European *krew- (“to fall, beat, smash, strike, break”);”
+- 5927 **loses**: ends at Old English losian. Entry: “losian. The modern pronunciation with /uː/ (instead of the /oʊ~əʊ/ that would be expected from Early Modern /ɔː/) is due to conflation with loose.”
+- 5937 **overview**: ends at Old French veue. Entry: “From over- + view.”
+- 5949 **purchases**: ends at Anglo-Norman purchacer. Entry: “purchacer (“seek to obtain”) from pur- (from Latin pro-) + chac(i)er (“to chase, pursue”). Compare Old French porchacier (“to follow, to chase”), which has given French pourchasser (“to chase without relent”).”
+- 5957 **silk**: ends at Old English sioloc. Entry: “sioloc, seoloc, seolc (“silk”). The immediate source is uncertain; it probably reached English via the Baltic trade routes (cognates in Old Norse silki (> Danish silke, Swedish silke (“silk”)), Russian шёлк (šolk), obsol”
+- 5967 **ally**: ends at Middle English allie. Entry: “allie, alie [and other forms], probably partly: * from allien (verb): see etymology 1; and * from Anglo-Norman allié, alié, alyé, allyé, Middle French allié, alié, allyé (“associate, supporter; friend; relative; person, ”
+- 5982 **civilians**: ends at Old French civilien. Entry: “civilien. Equivalent to civil + -ian.”
+- 5999 **fitting**: ends at Middle English fit. Entry: “fit (“an adversary of equal power”), of uncertain further origin. The original sense appears to have been "to marshal or deploy troops", which shifted to "to suit (troops to a certain location" > "suitable", and may be f”
+- 6002 **holland**: ends at Old Dutch holt lant. Entry: “holt lant (“wood land”). A popular but false etymology holds that it is derived from hol land (“hollow land”), inspired by the low-lying geography of both the Dutch and the English region (Holland, Lincolnshire). Doublet”
+- 6039 **rewards** (a prize given in return): ends at Old French warder. Entry: “warder (“to reward”) (compare Old French reguarder), from re- + warder (“to guard, keep”) (compare Old French guarder); the Anglo-Norman forms are derived from Old Northern French variants of Old French, ultimately of Ge”
+- 6044 **shark**: ends at Middle English shark. Entry: “shark (used by Thomas Beckington in 1442 to refer to a kind of fish), of uncertain origin. Most likely from a semantic extension of the German-derived shark (“scoundrel”), see below. The fish was originally called a dogf”
+- 6065 **cigarettes**: ends at Spanish cigarro. Entry: “cigarro + diminutive suffix -ette. By surface analysis, cigar + -ette.”
+- 6069 **dairy**: ends at Anglo-Norman deyerie. Entry: “deyerie (“dairy, dairy farm”), from Anglo-Norman deyerie (“dairy”), from deye (“dairymaid”) + -erie (“-ery”); by surface analysis, dey (“dairymaid”) + -ry. Cognate with Scots dery, dyrie.”
+- 6078 **drill**: ends at Middle Dutch drillen. Entry: “drillen (“bore, move in a circle”).”
+- 6103 **karen**: ends at Danish Karen. Entry: “Karen, a vernacular form of Catherine that emerged in medieval Denmark. The term later acquired a distinct contemporary social meaning. Its association with a middle-aged woman is often attributed to the name’s relative ”
+- 6111 **meter** (measuring device): ends at Old English metend. Entry: “metend (“one who measures or metes”), equivalent to mete (“to measure”) + -er. The transference from "person who measures" to "device that measures" was probably assisted by association with -meter, as in barometer, etc.”
+- 6118 **receiver**: ends at Anglo-Norman receverre. Entry: “receverre, receivour et al., later also reformed as receive + -er. Compare recevor, rescaivour.”
+- 6120 **riot**: ends at Old French rioter. Entry: “rioter (“to quarrel”), perhaps related to riboter or from Latin rugio (“to roar”). Compare French riotte and Occitan riòta.”
+- 6122 **roster**: ends at Middle Dutch roosten. Entry: “roosten (“to roast”). More at roast.”
+- 6129 **skull**: ends at Old Norse skalli. Entry: “skalli (“bald head, skull”), itself probably related to Old English sċealu (“husk”), to Proto-Norse *ᛋᚲᚨᛚᛟ (*skalo), from Proto-Germanic *skallô; compare Finnish kallo. Compare Scots scull, Danish skal (“skull”) and skal”
+- 6130 **slot**: ends at Old Norse slóð. Entry: “slóð (“track”). As a gambling machine, via clipping of slot machine. Compare sleuth. The scheduling (calendar) sense is by a metaphor whereby the time span is equated with the segment of a page or part of a device that r”
+- 6134 **surrender**: ends at Old French rendre. Entry: “rendren, from Old French surrendre, from sur- + rendre (“render”). Displaced native Old English on hand gān.”
+- 6139 **thoroughly**: ends at Old English þurh. Entry: “From thorough + -ly.”
+- 6148 **wont**: ends at Old English ġewunian. Entry: “ġewunian. Cognate with German gewohnt and Dutch gewend.”
+- 6170 **coke** (fuel made from coal): ends at Middle English coke. Entry: “Since 1909, by genericization from the name of the American company Coca-Cola and the beverage it produced; the drink was named for two of its original ingredients, coca leaves and cola nut.”
+- 6179 **dump**: ends at Old Norse dumpa. Entry: “dumpa (“to thump”) (whence Danish dumpe (“to fall suddenly”)), of uncertain origin, possibly imitative of falling, similar to thump.”
+- 6201 **hughes**: ends at Welsh Hywel. Entry: “”
+- 6210 **lodge**: ends at Old French loge. Entry: “loge (“an arbour, a covered walk-way”). See also Medieval Latin lobia, laubia; also Old High German louba (“a porch, a gallery”) (German Laube (“bower, arbor”)), Old High German loub (“leaf, foliage”), Old English lēaf (”
+- 6232 **pressing** (the news media; a printing or pressing machine): ends at Old English press. Entry: “pressen (“to crowd, thring, press”), from Old French presser (“to press”) (Modern French presser) from Latin pressāre, from pressus, past participle of premere "to press". Displaced native Middle English thringen (“to pr”
+- 6233 **prints**: ends at Middle English emprinten. Entry: “emprinten, enprinten (“to impress; imprint”) (see imprint). Compare Dutch prenten (“to imprint”), Middle Low German prenten (“to print; write”), Danish prente (“to print”), Swedish prenta (“to write German letters”). Com”
+- 6236 **realised**: ends at French réaliser. Entry: “réaliser and Middle French réaliser (“to make real; to convert (something) into assets or cash”). See realize.”
+- 6256 **unbelievable**: ends at Middle English beleevable. Entry: “From un- + believable.”
+- 6259 **viewing**: ends at Old French veue. Entry: “veue f (French vue f), feminine past participle of veoir (“to see”) (French voir). Cognate with Italian vedere, as well as Portuguese and Spanish ver. Doublet of veduta and vista.”
+- 6268 **allied**: ends at Middle English allie. Entry: “allie, alie [and other forms], probably partly: * from allien (verb): see etymology 1; and * from Anglo-Norman allié, alié, alyé, allyé, Middle French allié, alié, allyé (“associate, supporter; friend; relative; person, ”
+- 6278 **basket**: ends at Anglo-Norman baschet. Entry: “baschet, basket, bascat, from latin bascauda. Displaced native Old English mand. One theory is that it derives from Late Latin bascauda (“kettle, table-vessel”), from Proto-Brythonic (in Breton baskodenn), from Proto-Cel”
+- 6284 **burger**: ends at German Hamburger. Entry: “Clipping of hamburger, rebracketing it as ham + burger. First use appears c. 1937. Sense 5 is likely a back-formation from Burgerland.”
+- 6290 **concentrate**: ends at French concentrer. Entry: “concentrer, Italian concentràre, Spanish concentrar; alternatively from Medieval Latin/New Latin concentrō + -ate (verb-forming suffix). Compare also earlier concentre and German konzentrieren. By surface analysis, con- ”
+- 6296 **curse** (a magic or spoken curse): ends at Old English cors. Entry: “cors, curs, from Old English cors, curs (“curse”), of unknown origin.”
+- 6296 **curse** (to swear or put a curse on): ends at Old English corsian. Entry: “From Middle English curse, kors, cors, curs, from Old English cors, curs (“curse”), of unknown origin.”
+- 6314 **inn**: ends at Old English inn. Entry: “inn, from Old English inn (“a dwelling, house, chamber, lodging”); akin to Icelandic inni (“a dwelling place, home, abode”), Faroese inni (“home”).”
+- 6318 **lo**: ends at Old English la. Entry: “lamation of surprise, grief, or joy”). Conflated in Middle English with lo! (interjection), a corruption of lok!, loke! (“look!”) (as in lo we! (look we!)). Cognate with Scots lo, lu (“lo”). See also look.”
+- 6321 **matrix**: ends at Old French māter. Entry: “māter (“mother”). Doublet of mother from Indo-European ancestor. Slang usage coined with the 1999 sci-fi action film The Matrix.”
+- 6326 **montreal**: ends at French Montréal. Entry: “Montréal; from Mont Royal (“Mount Royal”) (mont + royal), after the nearby hill by Jacques Cartier. It is uncertain how Royal became -real. A common explanation is that real is the Middle French form of Royal, but Cartie”
+- 6339 **petty**: ends at Anglo-Norman petit. Entry: “petit, Middle French petit, and Old French peti, petit, pitet (“young; little, small; inferior; insignificant”) (modern French petit), ultimately of imitative origin. It is no longer thought that the word is derived from”
+- 6365 **sunny**: ends at Old English *sunniġ. Entry: “sunniġ. Cognate with West Frisian sinnich, Low German sünnig, sonnig, Dutch zonnig, German sonnig. Equivalent to sun + -y.”
+- 6379 **allegedly**: ends at Old French alleguer. Entry: “From alleged + -ly.”
+- 6381 **ar**: ends at Middle English *ar. Entry: “ar, arres pl, from earlier *er.”
+- 6394 **cigarette**: ends at Spanish cigarro. Entry: “cigarro + diminutive suffix -ette. By surface analysis, cigar + -ette.”
+- 6412 **expertise**: ends at French expertise. Entry: “expertise. Compare gourmandise.”
+- 6418 **grocery**: ends at Old French grossier. Entry: “From Middle English grocerye, equivalent to grocer + -y. Compare gross. Doublet of groceria.”
+- 6420 **guinea**: ends at Portuguese Guiné. Entry: “Guiné + -ia, the first part of which is of uncertain origin.”
+- 6422 **happier**: ends at Middle English hap. Entry: “happy (“fortunate, happy”), perhaps an alteration of Middle English happyn, happen (“fortunate, happy”), possibly related to or from Old Norse heppinn (“fortunate, happy”); and potentially assimilated to be equivalent to”
+- 6425 **hull**: ends at Middle English holle. Entry: “holle, hoole (“hull, hold of a ship, ship”), of uncertain origin. Possibly a variant and special use of Etymology 1 above, conformed to hull. Alternatively, a variant of Middle English hole, hoole, holle (“hiding place, ”
+- 6426 **independently**: ends at Middle English independent. Entry: “independent + -ly.”
+- 6437 **martial**: ends at Middle French martial. Entry: “martial, marcial, mercial, mercialle (“relating to war, warlike; military; for use in fighting or warfare; brave, hardy; combative, fierce; ruthless, vicious; domineering, overbearing”), from Middle French martial (moder”
+- 6438 **nigerian**: ends at French Niger. Entry: “Nigeria + -n.”
+- 6444 **pokemon**: ends at English pocket monster. Entry: “pocket monster. The acute accent was added to signify the pronunciation.”
+- 6453 **purchasing**: ends at Anglo-Norman purchacer. Entry: “purchacer (“seek to obtain”) from pur- (from Latin pro-) + chac(i)er (“to chase, pursue”). Compare Old French porchacier (“to follow, to chase”), which has given French pourchasser (“to chase without relent”).”
+- 6457 **realm**: ends at Old French reaume. Entry: “reaume, from Old French reaume, realme, reialme (“kingdom”), of unclear origins. A postulated *rēgālimen (“domain, kingdom”), Late Latin or Vulgar Latin cross of regimen with rēgālis is usually cited. The modern spelling”
+- 6464 **shout**: ends at Middle English shouten. Entry: “shouten. Further origin uncertain. Possibly related to Middle English shooten (“to shoot (out)”) or from or akin to Old Norse skúta (“to chide, scold”), Old Norse skúti, skúta (“a taunt”). See also the second, rare sense”
+- 6472 **switching**: ends at Middle Dutch swijch. Entry: “swijch (“twig”), first attested in c. 1592. The mechanical device for altering the direction of something sense is first attested in c. 1797, pertaining to pivoted rails on minecart railways, which were once wooden.”
+- 6476 **tourists**: ends at Old French tour. Entry: “tour + -ist. Doublet of turista.”
+- 6480 **unhappy**: ends at Middle English hap. Entry: “happy; equivalent to un- + happy.”
+- 6482 **yup**: ends at Old English ġīese. Entry: “Representing yeah pronounced with the mouth snapped closed at the end (excrescent /p/): yeah + -p.”
+- 6487 **arkansas**: ends at French Arcansas. Entry: “Arcansas, a (plural) designation of either a Siouan tribe or the Quapaw. This designation is sometimes claimed to derive from a Quapaw word *akakaze (“land of downriver people”) or a Lakota/Dakota word *akakaze (“people ”
+- 6495 **buzz**: ends at Middle English *bussen. Entry: “bussen (suggested by Middle English bussyng (“buzzing”)), of onomatopoeic origin. Cognate with Scots bizz (“to buzz”). Compare Middle English bunning (“buzzing”), Middle English hossing (“buzzing”), Middle English bissen”
+- 6504 **diesel**: ends at German Diesel. Entry: “Diesel, named after inventor Rudolf Diesel, who developed a heavy-duty engine in Germany (1892–1897) and perfected it throughout his life.”
+- 6508 **doesnt**: ends at Middle English doth. Entry: “From does + -n't.”
+- 6515 **embarrassed**: ends at Italian imbarazzare. Entry: “imbarazzare or from Portuguese embaraçar.”
+- 6523 **hack** (a hired writer or horse): ends at Old English *Hacan īeġ. Entry: “From Middle English hacken, hakken, from Old English *haccian (“to hack”), from Proto-West Germanic *hakkōn, from Proto-Germanic *hakkōną (“to chop; hoe; hew”), from Proto-Indo-European *keg-, *keng- (“to be sharp; peg; ”
+- 6537 **medieval**: ends at French médiéval. Entry: “médiéval (“medieval”), from Latin medium (“middle”) + aevum (“age”).”
+- 6538 **milan**: ends at Old English Mæġelan. Entry: “Mæġelan, Megelan, Mediolana burg, etc. under influence from early forms of French Milan, from Medieval Latin Mediolāna etc., from Latin Mediolānum, q.v. As American settlements, typically after the Italian city. Doublet ”
+- 6546 **orientation**: ends at Anglo-Norman orient. Entry: “orientation. By surface analysis, orient + -ation.”
+- 6549 **passport**: ends at French passeport. Entry: “passeport, from passer (“pass”) + port (“port”). Compare portpass. Equivalent to pass + port.”
+- 6554 **rabbit**: ends at Middle Dutch robbe. Entry: “robbe (“rabbit, seal”), of uncertain origin; possibly some imitative verb, maybe robben, rubben (“to rub”) is used here to allude to a characteristic of the animal. See rub. Related forms include Middle French rabouillet”
+- 6583 **travels** (to go on a journey): ends at Old French travailler. Entry: “travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically routine << Latin rupta via. Note the inverse semantic vectors: travel moves from a subjective state (toil) to an”
+- 6583 **travels** (the act of travelling): ends at Old French travail. Entry: “travailen (“to toil, work, travel”), alteration of Middle English travaillen (“to toil, work”), from Old French travailler (“to trouble, suffer, be worn out”). See the doublets travail and travois. Compare typologically ”
+- 6590 **withdrawal**: ends at Middle English withdrawen. Entry: “From withdraw + -al.”
+- 6600 **backwards**: ends at Middle English bakwarde. Entry: “bakwarde, bakward (“backward”). Equivalent to backward + -s. Compare Saterland Frisian bäkove (“backwards”).”
+- 6606 **bugs**: ends at Middle English bugge. Entry: “bugge (“beetle”), from Middle English bugge (“scarecrow, hobgoblin”) which is traced alternatively to: * a Celtic root found in Scots bogill (“goblin, bugbear”) and obsolete Welsh bwg (“ghost, hobgoblin”); compare Welsh ”
+- 6607 **bust** (to break; to arrest): ends at Middle English bursten. Entry: “bursten, bresten (“to burst”). Compare Low German basten, a variant of barsten (“to burst”). Cognate with burst and bost.”
+- 6609 **clips** (a short cut piece, a video clip): ends at Old Norse klippa. Entry: “klippa (“to hug, embrace”), Middle High German klimpen, klimpfen (“to contract tightly, constrict, squeeze”).”
+- 6613 **cope**: ends at Old French coper. Entry: “coper, couper (“to strike, to cut”). The noun use went mainstream around 2020.”
+- 6615 **crashed**: ends at Middle English crasshen. Entry: “crasshen, crasschen, craschen (“to break into pieces”), of uncertain origin. Perhaps from a variant of earlier *crasken, from crasen (“to break”) + -k (formative suffix); or from earlier *craskien, *craksien, a variant o”
+- 6618 **denmark**: ends at Old English Denemearc. Entry: “Denemearc, from Dene (“Dane”) + mearc (“march”), a calque of Old Norse Danmǫrk.”
+- 6636 **harper**: ends at Middle English Harpere. Entry: “Harpere.”
+- 6657 **nevada**: ends at Spanish nevada. Entry: “nevada (“snow-covered”).”
+- 6659 **nonetheless**: ends at Old English nān þȳ lǣs. Entry: “nān þȳ lǣs, nā þē lǣs, nā þȳ lǣs. Univerbation of none + the + less.”
+- 6675 **renewed**: ends at Old English nīewian. Entry: “nīewian (“to restore; renovate; renew”), equivalent to re- + new. Cognate with Old High German giniuwōn (“to renew”), Middle High German geniuwen (“to renew”), Old Norse nýja (“to renew”).”
+- 6678 **shallow**: ends at Middle English schalowe. Entry: “schalowe (“not deep, shallow”); apparently related to Middle English schalde, schold, scheld, schealde (“shallow”), from Old English sċeald (“shallow”), from Proto-Germanic *skal-, from Proto-Indo-European *(s)kelh₁- (“t”
+- 6685 **soda**: ends at Italian soda. Entry: “soda. Sense 4 is an ellipsis of soda water.”
+- 6700 **yorkshire**: ends at Middle English Yorkschire. Entry: “Yorkschire; equivalent to York (“English city”) + shire. Displaced native cognate Middle English Everwich schire, from Old English Eoforwīcsċīr.”
+- 6703 **amsterdam**: ends at Dutch Amsterdam. Entry: “Amsterdam.”
+- 6704 **analyst**: ends at French analyste. Entry: “analyste.”
+- 6728 **elevated**: ends at Middle English elevaten. Entry: “elevaten (“to raise up, erect; to elate, inflate (e.g. with pride); (alchemy) to vaporize; (of a bone, excressence, blood vessel) to protrude”), from elevat(e) (“(in physical elevation, in rank, in altitude above the hor”
+- 6745 **junk**: ends at Middle English junk. Entry: “junk, jounke, jonk, joynk (“an old cable or rope”, nautical term), sometimes cut into bits and used as caulking; of uncertain origin; perhaps related to join, joint, juncture. Often compared to Middle English junk, jonk,”
+- 6747 **kidney**: ends at Middle English kideney. Entry: “kideney, kydeney, alteration of earlier kidenere (“kidney”) after ey (“egg”), of obscure origin and formation. Probably a compound consisting of Middle English *kidde (“sack”) + Middle English nere (“kidney”). The first ”
+- 6752 **marc**: ends at Old French marcher. Entry: “marcher (“to trample”).”
+- 6768 **portuguese**: ends at Portuguese português. Entry: “português. By surface analysis, Portugal + -ese.”
+- 6771 **ranch**: ends at Spanish rancho. Entry: “rancho (“small farm, group of farm huts”), in Spanish originally “group of people who eat together." Cognate with English rank.”
+- 6775 **remainder**: ends at Anglo-Norman remaindre. Entry: “remaindre, remeigner, from Anglo-Norman remaindre, with infinitive used as noun.”
+- 6800 **verdict**: ends at Anglo-Norman verdit. Entry: “verdit, from Anglo-Norman verdit (> Medieval Latin veredictum), from veir (“true”) + dit (“saying”); possibly a calque of a Germanic term such as Old English sōþword, sōþsprǣċ, sōþspell, sōþsagu, or sōþcwide, all meaning”
+- 6818 **bounce**: ends at Middle English bounsen. Entry: “bounsen, bunsen (“to beat, thump”), cognate with Scots bunce, bonce (“to bounce”). Of uncertain origin. Perhaps imitative, related to bump, or related to Middle English bonchen (“to pound, beat”) and Dutch bonken (“to bu”
+- 6821 **bullets**: ends at Old French boule. Entry: “boule (“ball”). Later influenced by Middle French boulette and French boulet.”
+- 6824 **carol**: ends at Old French carole. Entry: “carole (“round dance with singing; group of people dancing and singing in a circle; song by carollers, carol; religious poem or song; circular thing; braid, chain (?); stall for study or writing; writing table”), from Ol”
+- 6839 **disappointing**: ends at Middle French desapointer. Entry: “desapointer, desappointer (modern French désappointer). The word originally meant “to dispossess of an office”, and eventually broadened to mean “to frustrate the expectations or desires of” and “to defeat the realizatio”
+- 6845 **environments**: ends at Old French environ. Entry: “environnement. Compare French environnement. By surface analysis, environ + -ment.”
+- 6852 **flowing**: ends at Middle English flowe. Entry: “flowe, from the verb (see below). The psychology sense “state of focus” was coined by Mihaly Csikszentmihalyi in 1975.”
+- 6862 **helmet**: ends at Old French helme. Entry: “helmet, helmett, a borrowing from Old French helmet, heaumet, a diminutive of helme (Modern French heaume), equivalent to helm + -et. The Old French is itself of Germanic origin (whence Old English helm). Used in English”
+- 6864 **ideology**: ends at French idéologie. Entry: “idéologie, from idéo- + -logie (equivalent to English ideo- + -logy). Cognate with, but not derived from, idea. Coined 1796 by Antoine Destutt de Tracy. Modern sense of “doctrine” attributed to use of related idéologue (”
+- 6893 **platinum**: ends at Spanish platina. Entry: “platina (“little silver”) del Pinto ("of the Pinto") + -um. It was called "little" (or "lesser") silver because the metal was found as an impurity in gold, and del Pinto for the Pinto River in Gran Colombia where Europea”
+- 6906 **slam**: ends at Old Norse slæma. Entry: “slæma, slœma (“to slam, swing a weapon, strike an object out of reach”), related to Old Norse slamra, slambra (“to slam”). Cognate with Norwegian Bokmål slamre (“to slam”), Swedish slamra (“to pound, beat, make a clatter”
+- 6912 **surfaces**: ends at Middle French surface. Entry: “surface. By surface analysis, sur- + face. Doublet of superficies.”
+- 6915 **tire** (a wheel tyre (US)): ends at Middle English tir. Entry: “tir(e) (“equipment, furnshings, ornament”). See the details at tyre.”
+- 6915 **tire** (to get weary): ends at Old English tȳrian. Entry: “Probably from Middle English tir(e) (“equipment, furnshings, ornament”). See the details at tyre.”
+- 6920 **voltage**: ends at Italian Volta. Entry: “Volta, inventor of the modern battery.”
+- 6928 **advisor**: ends at Old French avis. Entry: “From advise + -or.”
+- 6932 **attorneys**: ends at Old French atorner. Entry: “atorner, atourner, aturner (“to attorn”), in the sense of "one appointed or constituted".”
+- 6934 **barriers**: ends at Anglo-Norman barre. Entry: “barrer, barrere, barryȝer, from Anglo-Norman barrere (compare French barrière), from barre (“bar”).”
+- 6937 **brandon**: ends at Old English brōmdūn. Entry: “brōmdūn, from brōm (“broom shrub”) + dūn (“hill, dune”). Doublet of Branton.”
+- 6939 **buck** (a male deer): ends at Middle English bukke. Entry: “bukke. Doublet of puck (“billy goat”). Currency-related senses hail from American English, a clipping of buckskin as a unit of trade among Native Americans and Europeans in frontier days (attested from 1748). The idea of”
+- 6952 **disappointment**: ends at Middle French desapointer. Entry: “From disappoint + -ment.”
+- 6955 **evaluate**: ends at French évaluation. Entry: “Back-formation from evaluation.”
+- 6957 **frames** (a supporting structure or border): ends at Middle English frame. Entry: “frame (“profit, benefit, advantage; a structure composed according to a plan”), from the verb (above) and also from Old Norse frami (“advantage, fame, bravery, efficiency, privilege, honor”); and frame (“a framework or s”
+- 6971 **loser**: ends at Old English losian. Entry: “From Middle English loser, losere, equivalent to lose + -er. In the sense of contemptible or worthless individual, perhaps an alteration of losel, which see.”
+- 6975 **messed**: ends at Middle English mesh. Entry: “mesh (“mash”), compare muss, or derived from Etymology 2 "mixed foods, as for animals". Compare also Old English mes (“dung, excrement”).”
+- 6983 **packages**: ends at English pack + -age. Entry: “pack + -age. Possibly influenced by Anglo-Latin paccagium or Old French pacquage.”
+- 6987 **precision**: ends at Middle French precision. Entry: “precision. Equivalent to precise + -ion.”
+- 6992 **pulls**: ends at Old English pullian. Entry: “pullian (“to pull, draw, tug, pluck off”), of uncertain ultimate origin. Related to West Frisian pûlje (“to shell, husk”), Middle Dutch pullen (“to drink”), Middle Dutch polen (“to peel, strip”), Low German pulen (“to pi”
+- 6993 **qualifying**: ends at Middle French qualifier. Entry: “qualifier (“to qualify”). Equivalent to quality + -fy.”
+- 7007 **simpson**: ends at Middle English Sympson. Entry: “Sympson, equivalent to Sim, the short form of Simon, + -son.”
+- 7042 **betting**: ends at Old English bet. Entry: “bet (“something better, advantage, luck”), from Old English bet, bett (“better”, adverb); or, alternatively from abet, from Middle English abet, abette, from Old French abet (“incitement to evil”), from Old French abeter”
+- 7048 **celtic**: ends at French celtique. Entry: “celtique or Latin celticus, equivalent to Celt + -ic. First attested in the 17th century.”
+- 7060 **dash**: ends at Danish daske. Entry: “daske (“to slap, strike”), related to Swedish daska (“to smack, slap, spank”), of obscure origin. Compare German tatschen (“to grope, paw”), Old English dwǣsċan (“to quell, put out, destroy, extinguish”). See also dush.”
+- 7066 **disposal**: ends at French disposer. Entry: “From dispose + -al.”
+- 7074 **ensuring**: ends at Old French seur. Entry: “seurer, from Old French seur (“sure”). Doublet of insure.”
+- 7076 **escort**: ends at Italian scorta. Entry: “scorta.”
+- 7089 **interviewed**: ends at Old French veue. Entry: “veue (French entrevue), feminine singular past participle of entrevëoir, from entre- + vëoir (“to see”). Equivalent to inter- + view.”
+- 7092 **jerk**: ends at Old English ġearc. Entry: “ġearc (“ready, active, quick”) and Old English ġearcian (“to prepare, make ready, procure, furnish, supply”). Cognate with Scots yerk (“to jerk”). Related also to English yare (“ready”).”
+- 7098 **lottery**: ends at Italian lotteria. Entry: “lotteria, from the same root as Old English hlot (cognate with English lot). Compare French loterie (from Middle Dutch loterie). By surface analysis, lot + -ery.”
+- 7112 **portal**: ends at Old French porta. Entry: “portal, porttol, from Old French portal and Medieval Latin portāle, from porta.”
+- 7125 **spelling** (a short period): ends at Old English spelian. Entry: “From Middle English spellen, from Anglo-Norman espeler, espeleir, Old French espeller, espeler (compare Modern French épeler), from Frankish *spelōn, merged with native Old English spellian (“to tell, speak”), both event”
+- 7130 **telegraph**: ends at French télégraphe. Entry: “télégraphe, equivalent to tele- (“far, distant”) + -graph (“writing”), suggested as a new name for Claude Chappe's overland semaphore network by André François Miot de Mélito in place of Chappe's original tachygraphe (“t”
+- 7145 **brussels**: ends at Dutch Brussel. Entry: “Brussel. The metonymic meaning of Brussels as the European Union stems from the fact that the EU headquarters is based in Brussels.”
+- 7162 **dock** (a place where ships tie up): ends at Middle Dutch docke. Entry: “docke (“dock, wharf”), both from Middle Dutch docke (“port, harbour”), of uncertain origin. The original sense may have been "the furrow a grounded vessel makes in a mud bank". Compare Danish dok, Dutch dok, West Frisian”
+- 7163 **entrepreneur**: ends at Middle French entrepreneur. Entry: “entrepreneur (“one who undertakes or manages”), from Middle French entrepreneur, from entreprendre (“to undertake”) + -eur.”
+- 7170 **failures**: ends at Old French faillir. Entry: “faillir (“to fail”). Equivalent to fail + -ure.”
+- 7240 **targeting**: ends at Frankish *targa. Entry: “targa (“buckler”), akin to Old Norse targa (“small round shield”) (whence also Old English targe, targa (“shield”)) from Proto-Germanic *targǭ (“edge”), from Proto-Indo-European *derǵʰ- (“fenced lot”). Akin to Old High G”
+- 7241 **triggered**: ends at Middle Dutch trekken. Entry: “trekken (“to drag, draw, pull”).”
+- 7258 **bicycle**: ends at French cycle. Entry: “cycle (modern bicyclette), from bi- (“two”) + cycle (“cycle”). By surface analysis, bi- + cycle. First attested in English in 1868, and in French in 1847. (promiscuous woman): From double meaning of ride ("to transport o”
+- 7261 **buttons**: ends at Old French bouter. Entry: “bouter, boter (“to push; thrust”), ultimately from a Germanic language. Doublet of bouton, Biden, and beat. More at butt.”
+- 7264 **claire**: ends at French Claire. Entry: “Claire, also a spelling variant of the English Clare.”
+- 7277 **defendant**: ends at Old French defendant. Entry: “defendant in a suit; defender”), borrowed from Old French defendant, nominalisation of defendant; see above.”
+- 7293 **hydrogen**: ends at French hydrogène. Entry: “hydrogène (“hydrogen”), coined by the French chemists Louis-Bernard Guyton de Morveau (1737–1816) and Antoine Lavoisier (1743–1794) from hydro- (prefix meaning ‘water’) + -gène (suffix denoting a producer of something), ”
+- 7298 **jaw**: ends at Middle English jowe. Entry: “jowe (“jaw; sides of the lower face”, 14th century), the further origin of which is disputed. Either: * From Anglo-Norman jowe, from Old French joe (“cheek; jaw”), from Vulgar Latin *ga(v)ota (“cheek”), of uncertain furt”
+- 7300 **kitty** (a kitten or cat): ends at Middle English kitoun. Entry: “From kitt(en) + -y (diminutive suffix). Compare Dutch katje (“kitty”). Etymology 1 sense 2 (“vulva and/or vagina”) is probably modelled after the use of pussy to refer to the body part, from the appearance of an unshaven”
+- 7307 **mistaken**: ends at Old Norse mistaka. Entry: “mistaka (“to take in error, to miscarry”); equivalent to mis- + take. Cognate with Icelandic mistaka (“to mistake”), Swedish missta (“to mistake”) (before apocope misstaga). The noun, which replaced earlier mistaking, is”
+- 7318 **pond**: ends at Old English *pund. Entry: “pund (“enclosure”). Doublet of pound.”
+- 7344 **stanford**: ends at Old English stān. Entry: “stān (“stone”) + ford (“ford”). * (The university): Named after the son of railroad magnate Leland Stanford.”
+- 7361 **autism**: ends at German Autismus. Entry: “Autismus, coined by Swiss psychiatrist Eugen Bleuler, first usage dated to 1907 attributed by Carl Jung as an alternative of his for "auto-erotism", although Bleuler himself differentiates the terms in his book Dementia ”
+- 7364 **billions**: ends at French billion. Entry: “billion, equivalent to bi- (“two”) + -illion.”
+- 7366 **brisbane**: ends at Scottish Gaelic bris. Entry: “bris (“break; smash”) + Old English bān (“bone”), a nickname given to someone who was often involved in fights, resulting in the breaking of bones. The city and river in Australia are named after Sir Thomas Brisbane, 177”
+- 7377 **concerts**: ends at Italian concertare. Entry: “concertare. Doublet of concerto.”
+- 7398 **grande**: ends at Italian grande. Entry: “grande. Doublet of grand and grandee.”
+- 7419 **merger**: ends at Anglo-Norman merger. Entry: “merger (verb used as noun).”
+- 7427 **poker** (the card game): ends at French poque. Entry: “poque. First appeared in the 19th century.”
+- 7428 **portable**: ends at Middle French portable. Entry: “portable, from Middle French portable and Latin portābilis. By surface analysis, port (“to carry”) + -able.”
+- 7433 **realizing**: ends at French réaliser. Entry: “réaliser, Middle French réaliser (“to make real; to convert (something) into assets or cash”), from real (“actual, real”) + -iser (suffix denoting the making of what is indicated by the word it is attached to). Real is d”
+- 7441 **scattered**: ends at Middle English scateren. Entry: “scateren, skateren, also schateren, * probably a variant of shatter, which is imitative; * or from Old English *sceaterian, probably akin to a dialect of Old Norse, possibly ultimately related to Proto-Indo-European *ske”
+- 7445 **shouting**: ends at Middle English shouten. Entry: “shouten. Further origin uncertain. Possibly related to Middle English shooten (“to shoot (out)”) or from or akin to Old Norse skúta (“to chide, scold”), Old Norse skúti, skúta (“a taunt”). See also the second, rare sense”
+- 7446 **slap**: ends at Middle English slappen. Entry: “slappen, of uncertain origin, possibly imitative. Compare Low German Slappe (“slap”), whence also German Schlappe (“defeat”). Compare also Italian sleppa (“slap”).”
+- 7447 **steak**: ends at Old Norse steik. Entry: “steike, from Old Norse steik (“roast; meat roasted on a stick”). The verb is either from the noun or from steikja (“to roast”). The modern pronunciation shows an irregular change of Early Modern English /ɛː/ to /eɪ/ in t”
+- 7477 **canyon**: ends at Spanish cañón. Entry: “cañón. Doublet of cannon.”
+- 7486 **coincidence**: ends at Middle French coincidence. Entry: “coincidence (French coïncidence). By surface analysis, coincide + -ence.”
+- 7490 **concentrated**: ends at French concentrer. Entry: “concentrer, Italian concentràre, Spanish concentrar; alternatively from Medieval Latin/New Latin concentrō + -ate (verb-forming suffix). Compare also earlier concentre and German konzentrieren. By surface analysis, con- ”
+- 7533 **packaging**: ends at English pack + -age. Entry: “pack + -age. Possibly influenced by Anglo-Latin paccagium or Old French pacquage.”
+- 7540 **preview**: ends at Old French veue. Entry: “From pre- + view; compare Old French preveü, past participle of preveoir (“to foresee”).”
+- 7544 **rapper**: ends at Middle English rap. Entry: “rap + -er.”
+- 7547 **renowned**: ends at Old French renoun. Entry: “renoun (compare with Modern French renom), equivalent to re- + noun.”
+- 7551 **sharks**: ends at Middle English shark. Entry: “shark (used by Thomas Beckington in 1442 to refer to a kind of fish), of uncertain origin. Most likely from a semantic extension of the German-derived shark (“scoundrel”), see below. The fish was originally called a dogf”
+- 7563 **supposedly**: ends at Old French supposer. Entry: “From supposed + -ly.”
+- 7567 **theirs**: ends at Old Norse þeirra. Entry: “From Middle English theires, attested since the 1300s. Equivalent to their + -s (compare -'s); formed by analogy to his. Displaced theirn (from Middle English theiren, formed by analogy to mine, thine) in standard speech”
+- 7568 **toast** (browned bread; a drinking salute): ends at Middle English tost. Entry: “tost, from the verb tosten (see below). Etymology 1 sense 3 is according to the Oxford English Dictionary a figurative application of etymology 1 sense 1 dating to 1674. It began as an epithet for a lady being supposed t”
+- 7573 **tricky**: ends at Middle High German trechen. Entry: “From trick + -y.”
+- 7575 **uber**: ends at German über. Entry: “über (“above”, preposition), which is also used as a prefix (über-); cognate with over. Entered English through Nietzsche's use of the word Übermensch. Doublet of over, super, and hyper.”
+- 7596 **binary**: ends at Middle English binarie. Entry: “binarie. By surface analysis, bin- + -ary.”
+- 7597 **blend**: ends at Old English blandan. Entry: “blandan, blondan, ġeblandan, ġeblendan or from Old Norse blanda (“to blend, mix”) (which was originally a strong verb with the present-tense stem blend; compare blendingr (“a blending, a mixture; a half-breed”)), whence ”
+- 7599 **brake**: ends at Middle Low German brake. Entry: “brake (“nose ring, curb, flax brake”), which according to Watkins is related to sense 4 and from Proto-Germanic *brekaną (“to break”).”
+- 7602 **cab**: ends at French cabriolet. Entry: “cabriolet.”
+- 7607 **colombia**: ends at Italian Colombo. Entry: “Colombo (“Cristoforo Colombo”); named after Genoese explorer Christopher Columbus (1451–1506). Equivalent to Italian Colombo + -ia; piecewise doublet of Columbia.”
+- 7612 **cough** (a sudden noisy breath from the lungs): ends at Middle English cough. Entry: “cough (“a cough; illness causing coughing”) [and other forms], from coughen (verb): see etymology 1. The interjection is probably derived from the noun.”
+- 7627 **elevator**: ends at Middle English elevaten. Entry: “From elevate + -or.”
+- 7628 **ellis**: ends at Old French Elias. Entry: “Elias. Compare Elijah, Lias, Ely. Also sometimes from the Elice, a pet form of Elizabeth. * As a Welsh surname, shortened from the personal name Elisse, Elisedd, from the archaic elus (“benevolent, kind”).”
+- 7634 **finland**: ends at Old Norse Finnland. Entry: “Finnland, equivalent to Finn + -land. Compare Old English Finna land (“Lapland”, literally “land of the Sami”).”
+- 7640 **hike**: ends at Middle English hichen. Entry: “hichen, icchen (“to move, jerk, stir”). Cognate with Scots hyke (“to move with a jerk”), dialectal German hicken (“to hobble, walk with a limp”), Danish hinke (“to hop”).”
+- 7641 **hollow** (empty inside): ends at Middle English holowe. Entry: “holowe, holwe, holuȝ, holgh, from the noun (see above).”
+- 7646 **internationally**: ends at Middle French national. Entry: “national + -ly.”
+- 7662 **munich**: ends at French Munich. Entry: “Munich, like many other city names (Cologne, etc). First attested in the early 1600s; compare the slightly earlier English form Miniken (whence minikin) which is attested prior to 1566 and derives directly from the Germa”
+- 7666 **pierre**: ends at French Pierre. Entry: “Pierre. Doublet of Peter.”
+- 7671 **purse**: ends at Old English purs. Entry: “purs, from Old English purs (“purse”), partly from pusa (“wallet, bag, scrip”) and partly from burse (“pouch, bag”). Old English pusa comes from Proto-West Germanic *pusō, from Proto-Germanic *pusô (“bag, sack, scrip”), ”
+- 7707 **wilderness**: ends at Middle English wildernes. Entry: “wildernes, wildernesse (“desolate or uninhabited place, desolation”) [and other forms], and then either: * from Middle English wilderne (“deserted or uninhabited place, wilderness; land not yet settled”) [and other forms”
+- 7709 **adviser**: ends at Old French avis. Entry: “From advise + -er.”
+- 7727 **cox**: ends at Middle English cokswain. Entry: “Clipping of coxswain.”
+- 7728 **curtis**: ends at Old French corteis. Entry: “corteis and curteis (Modern French courtois (“polite, courteous”). Doublet of courteous.”
+- 7744 **hobby**: ends at Middle English hoby. Entry: “hoby (“small horse, pony”), a variant or alteration of hobyn (“a small ambling horse”), of uncertain and disputed origin. According to one theory the term is derived from Hobin, a pet name of Robert or Robin, at the time”
+- 7762 **nazis**: ends at German Nazi. Entry: “Nazi, a clipping of Nationalsozialist (“National Socialist”) (1924), earlier attestation (1903) as shortening of national-sozial), since in German the nati- in national /ˌnatsi̯oˈnaːl/ is approximately pronounced Nazi [ˈ”
+- 7774 **pops** (father, dad): ends at Middle English pop. Entry: “pop (“dad”) + -s (hypocoristic suffix).”
+- 7788 **scam**: ends at Irish cam. Entry: “camp (“swindler, cheater”) or Irish cam (“crooked”). Also possibly from Danish skam; if so, it would be a doublet of shame and sham. First use appears c. 1963 in the periodical Time. The word became common use among the ”
+- 7796 **squeeze**: ends at Old English cwȳsan. Entry: “cwȳsan (“to crush, squeeze”), itself also of unknown origin, perhaps imitative (compare Swedish qväsa, kväsa (“to squeeze, bruise, crush; quell”), Dutch kwetsen (“to injure, hurt”), German quetschen (“to squeeze”)). Or, ”
+- 7800 **swap** (to exchange): ends at Old English swāpan. Entry: “swāpan (“to swoop”). Cognate with German schwappen (“to slosh, slop”). Compare also Middle English swippen (“to strike, hit”), from Old English swipian (“to scourge, strike, beat, lash”), Old Norse svipa (“to swoop, flas”
+- 7806 **thrilled**: ends at Old English þȳrlian. Entry: “þȳrlian (“to pierce”), derived from þȳrel (“hole”) (archaic English thirl). Doublet of thirl (verb).”
+- 7808 **trio**: ends at Italian trio. Entry: “trio.”
+- 7811 **und**: ends at Old French unde. Entry: “unde (“a wave”), from either the Old French unde or Latin unda (“wave”). Doublet of water, ultimately from the same Indo-European root.”
+- 7831 **berkeley**: ends at Old English beorc + lēah. Entry: “From Old English beorc (“birch”) + leah (“meadow, leigh”). Equivalent to birch + -ley (“lea”).”
+- 7840 **clown**: ends at Middle Low German klunt. Entry: “klunt (“pile, lump, something thick”); according to Pokorny, this could be related to a group of Germanic derivatives of Proto-Indo-European *gel- (“to ball up; amass”), such as Proto-West Germanic *klott (“lump”), Proto”
+- 7846 **cuban**: ends at Spanish Cuba. Entry: “Cuba + -an.”
+- 7847 **cycles** (a bicycle): ends at French cycle. Entry: “From Middle English cicle (“fixed length period of years”), from Late Latin cyclus, from Ancient Greek κύκλος (kúklos, “circle”), from Proto-Hellenic *kúklos, *kʷókʷlos, from Proto-Indo-European *kʷékʷlos (“circle, wheel”
+- 7850 **descent**: ends at Anglo-Norman descendre. Entry: “descendre (“to descend”); see descend. Compare ascent, ascend. Doublet of desant.”
+- 7859 **drilling**: ends at Middle Dutch drillen. Entry: “drillen (“bore, move in a circle”).”
+- 7860 **drums**: ends at Middle Dutch trommelslach. Entry: “trommelslach (“drumbeat”), from trommel (“drum”) + slach (“beat”) (Dutch slag). Or perhaps borrowed directly from a continental Germanic language; compare Middle Dutch tromme (“drum”), Middle Low German trumme (“drum”) e”
+- 7867 **guild**: ends at Old Norse gildi. Entry: “gildi (“payment, guild”). Related to geld, yield, yauld.”
+- 7868 **halt**: ends at German halten. Entry: “halten (“to hold, to stop”). Doublet of hold (see that entry for more information).”
+- 7881 **leicester**: ends at Old English Ligoraċeaster. Entry: “Ligoraċeaster.”
+- 7903 **pistol**: ends at Middle French pistole. Entry: “pistole, or via Middle English pistolet, from Middle French pistolet (“small firearm or small dagger”). The origin is unclear. If via German to Romance probably from Middle High German forms like pischulle from Czech píš”
+- 7904 **printer**: ends at Middle English emprinten. Entry: “From print + -er.”
+- 7906 **raiders**: ends at Old English rād. Entry: “From raid + -er.”
+- 7911 **reunion**: ends at Middle French reunion. Entry: “reunion (modern French réunion). By surface analysis, re- + union. Doublet of Réunion.”
+- 7912 **revival**: ends at Anglo-Norman reviver. Entry: “From revive + -al.”
+- 7923 **sleeve**: ends at Old English slīef. Entry: “slīef and slīefe (“sleeve”). Cognate with Saterland Frisian Sleeuwe (“sleeve”), West Frisian slúf, Dutch sloof (“apron”), Low German sluve, dialectal German Schlaube. The Canadian sense of “measure smaller than a pint” i”
+- 7936 **treasurer**: ends at Old French tresorer. Entry: “tresorer, from Old French tresorer, from tresor + -er. Displaced native Old English māþmhierde.”
+- 7940 **venezuela**: ends at Italian Veneziola. Entry: “Veneziola, diminutive of Venezia (“Venice”), after the stilt houses reminiscent of Venetian architecture.”
+- 7954 **beautifully**: ends at Middle English beautefull. Entry: “From beautiful + -ly. First attested in the 17th century.”
+- 7970 **donor**: ends at Old French doneur. Entry: “doneur (See French donneur).”
+- 7971 **easiest**: ends at Old French eise. Entry: “From Middle English esy, eesy, partly from Middle English ese (“ease”) + -y, equivalent to ease + -y, and partly from Anglo-Norman eisé from Old French aisié (“eased, at ease, at leisure”), past participle of aisier (“to”
+- 7975 **enrollment**: ends at Middle French enrollement. Entry: “enrollement. See enroll + -ment.”
+- 7976 **essex**: ends at Old English Ēastseaxan. Entry: “Ēastseaxan (literally “East Saxons”), which stood for both Essex and the people of Essex.”
+- 7983 **garlic**: ends at Old English lēac. Entry: “lēac (“garlic”, literally “spear-leek”), from gār ("spear"; in reference to its sharp, tapering leaves) + lēac (“leek”). Cognate with Scots garlic (“garlic”), Faroese geirleykur (“garlic”), Icelandic geirlaukur (“garlic””
+- 7991 **impose**: ends at Middle French imposer. Entry: “imposer, and Old French emposer, enposer (“to impose (a duty, tax, etc.)”) (modern French imposer), from im-, em- (variants of en- (prefix meaning ‘in, into’)) + poser (“to place, put”), modelled after: * Latin impōnere ”
+- 7996 **jamaica**: ends at Spanish jamaica. Entry: “Derived from Taíno Xaymaca (“land of wood and water”), from Taíno maca (“wood”).”
+- 8004 **lounge**: ends at French s'allonger. Entry: “s'allonger (“to lie down”). Compare French longer (“to walk along”). Compare also German lungern (“to hang or lounge around, linger”).”
+- 8005 **luckily**: ends at Middle Dutch luc. Entry: “lucky + -ly.”
+- 8027 **retailers**: ends at Old French retaillier. Entry: “From retail + -er.”
+- 8048 **venues**: ends at Old French venir. Entry: “venir (to come). Doublet of veny.”
+- 8060 **ammunition**: ends at French amunition. Entry: “amunition, rebracketing of la munition (“the war supplies”) as l'amunition. Ultimately from Latin; see munition for more.”
+- 8070 **charitable**: ends at Old French charitable. Entry: “charitable.”
+- 8075 **compliment** (a kind remark): ends at Spanish cumplimiento. Entry: “cumplimiento, from cumplir (“to comply, complete, do what is proper”) + -miento or Latin complēmentum. Doublet of complement. Displaced Old English ġeswǣsnes.”
+- 8075 **compliment** (to praise): ends at Spanish cumplimiento. Entry: “cumplimiento, from cumplir (“to comply, complete, do what is proper”) + -miento or Latin complēmentum. Doublet of complement. Displaced Old English ġeswǣsnes.”
+- 8081 **def**: ends at Middle French définitif. Entry: “Clipping of definitive or definitely; alternatively an eye spelling of death referring to an absolute.”
+- 8082 **deployment**: ends at French déploiement. Entry: “déploiement. Also de- + ployment.”
+- 8093 **glance**: ends at Middle English glenchen. Entry: “glenchen (“of a blow: to strike obliquely, glance; of a person: to turn quickly aside, dodge”) [and other forms], a blend of: * Old French glacier, glachier, glaichier (“to slide; to slip”) (whence also Middle English gl”
+- 8094 **glow**: ends at Middle English glowen. Entry: “glowen (“to give off heat and light without flame; of a thing: to be heated until red hot; to be brightly coloured; to shine brightly; (figurative) to be filled with emotion; of the face, etc.: to turn red, flush; etc.”)”
+- 8105 **killers**: ends at Middle English killen. Entry: “From Middle English killer, kyller. By surface analysis, kill + -er.”
+- 8109 **likelihood**: ends at Old English ġelīclīċ. Entry: “From Middle English liklihode, equivalent to likely + -hood.”
+- 8110 **lone**: ends at Old English eall ān. Entry: “Shortened from alone.”
+- 8111 **massacre**: ends at Old French macecrer. Entry: “macecrer, macecler (“to slaughter”), though the noun seems to be attested somewhat earlier. It is also found in Medieval Latin mazacrium (“massacre, slaughter, killing”, also “the head of a newly killed stag”). Further o”
+- 8118 **nickname**: ends at Middle English ekename. Entry: “ekename as a nekename) of earlier ekename (“nickname”), from eke (“additional”) + name. Compare Old Norse aukanafn, auknafn, auknefni, Faroese eyknevni, Danish øgenavn, Norwegian Nynorsk aukenamn, Swedish öknamn, and Ger”
+- 8119 **nixon**: ends at Middle English nik. Entry: “From Nick + -son, an alteration of Nickson, originally a patronymic meaning "son of Nicholas".”
+- 8124 **parked**: ends at Frankish *parrik. Entry: “parrik (“enclosure, pen, fence”). Cognate with Dutch perk (“enclosure; flowerbed”), Old High German pfarrih, pferrih (“enclosure, pen”), Old English pearroc (“enclosure”) (whence modern English paddock), Old Norse parrak”
+- 8126 **pioneer**: ends at Old French peon. Entry: “peonier, from peon (“a foot soldier”) (modern French: pion). See pawn (in chess).”
+- 8135 **renewable**: ends at Old English nīewian. Entry: “From renew + -able.”
+- 8141 **settlements**: ends at Old English setl. Entry: “From settle + -ment.”
+- 8159 **thriller**: ends at Old English þȳrlian. Entry: “From thrill + -er.”
+- 8160 **toss**: ends at Middle English tossen. Entry: “tossen (“to buffet about, agitate, toss; to sift or winnow”), of uncertain origin. Perhaps from Old Norse (compare dialectal Norwegian tossa, dialectal Swedish tossa (“to strew, spread”)), or perhaps from an alteration o”
+- 8163 **turtle**: ends at Old Occitan tortuga. Entry: “tortuga (compare Spanish tortuga), the same source of tortoise (see there for more). Displaced native Old English byrdling (See birdling).”
+- 8185 **blunt** (not sharp; plain-spoken): ends at Old English *blunt. Entry: “blunt, blont, from Old English *blunt, probably of North Germanic origin, possibly related to Old Norse blunda (“to shut eyes, to doze”), related to blind (> Icelandic blunda, Swedish blunda, Danish blunde). Compare the ”
+- 8185 **blunt** (to make less sharp): ends at Old English *blunt. Entry: “blunt, blont, from Old English *blunt, probably of North Germanic origin, possibly related to Old Norse blunda (“to shut eyes, to doze”), related to blind (> Icelandic blunda, Swedish blunda, Danish blunde). Compare the ”
+- 8188 **brakes**: ends at Middle Low German brake. Entry: “brake (“nose ring, curb, flax brake”), which according to Watkins is related to sense 4 and from Proto-Germanic *brekaną (“to break”).”
+- 8189 **brigade**: ends at Middle French brigade. Entry: “brigade.”
+- 8199 **chrome**: ends at French chrome. Entry: “chrome.”
+- 8218 **dumped**: ends at Old Norse dumpa. Entry: “dumpa (“to thump”) (whence Danish dumpe (“to fall suddenly”)), of uncertain origin, possibly imitative of falling, similar to thump.”
+- 8220 **entrepreneurs**: ends at Middle French entrepreneur. Entry: “entrepreneur (“one who undertakes or manages”), from Middle French entrepreneur, from entreprendre (“to undertake”) + -eur.”
+- 8228 **fog**: ends at Danish fog. Entry: “foggy (“covered with tall grass; thick, marshy”), from the earlier-attested fog (“tall grass”) (see below), or from or related to Danish fog (“spray, shower, drift, storm”), related to Icelandic fok (“spray, any light th”
+- 8241 **hostage**: ends at Old French hostage. Entry: “hostage, ostage, from Old French hostage, ostage. This, in turn, is either from Old French hoste (“host”) + -age (in which case the sense development is from taking someone into "lodging" to taking them into "captivity",”
+- 8247 **lad**: ends at Old English *ladda. Entry: “ladda (attested in Old English personal byname Ladda), probably of North Germanic origin. Compare Old Norse ladd (“hose, woolen stocking; sock”), which may have undergone semantic shift to mean a term of abuse (e.g. fool”
+- 8251 **leslie**: ends at Scottish Gaelic lios cuileann. Entry: “lios cuileann (“garden of hollies”).”
+- 8256 **migrants**: ends at French migrant. Entry: “migrant.”
+- 8259 **moisture**: ends at Old French moistour. Entry: “moistour (“moisture, dampness, wetness”). Compare French moiteur.”
+- 8274 **quinn**: ends at Irish Ó Coinn. Entry: “Ó Coinn (“descendant of Chief”).”
+- 8275 **ra**: ends at German hurra. Entry: “hurrah.”
+- 8276 **rack** (a frame or shelf for holding): ends at Middle Dutch rac. Entry: “rac, recke, rec (Dutch rek), see rekken.”
+- 8276 **rack** (to strain or torture (rack one's brain)): ends at Old English reċċan. Entry: “From Middle English rakke, rekke, from Middle Dutch rac, recke, rec (Dutch rek), see rekken.”
+- 8281 **reservoir**: ends at French réserver. Entry: “réserver (“to reserve, keep”).”
+- 8295 **stabbed**: ends at Old Norse stobbi. Entry: “stobbi, stubbi, cognate with Old English stybb. Cognate with Middle Dutch stobbe. Supposed by some to derive from Scottish Gaelic stob (“to prick, to prod, to push, to thrust”); supposed by others to be from a Scots word”
+- 8308 **tory**: ends at Irish tóir. Entry: “tóir (“pursuit”). The first recorded use in English is from a 1646 letter by James Butler, Earl of Ormond, to a Colonel O'Brien, describing bandits and thieves on main roadways.”
+- 8327 **awhile**: ends at Old English āne hwīle. Entry: “From Old English āne (“(for) a”) hwīle (“while”).”
+- 8331 **bikes**: ends at French cycle. Entry: “cycle. First attested in 1882. One explanation for the form with /k/ is that bicycle was parsed to bi(cy)c(le). An alternative explanation is that it was parsed to bic(ycle) but since speakers are aware of a general /k/~”
+- 8339 **cod**: ends at Middle English cod. Entry: “cod, codde, of uncertain origin: * Oldest English form cotfich as a surname in the 13th century; for more see cot (“chamber, cottage”). * A bag or pouch, related to its bloated shape; see Etymology 2 below. * From Latin ”
+- 8363 **fond**: ends at Middle English fonne. Entry: “fonned, past participle of fonnen (“to be foolish, be simple, dote”), equivalent to fon + -ed. More at fon.”
+- 8367 **garcia**: ends at Spanish García. Entry: “García.”
+- 8377 **imprisonment**: ends at Old French emprisonnement. Entry: “emprisonnement. See imprison + -ment.”
+- 8392 **midst**: ends at Old English midde. Entry: “middes, midst, myddest (“middle”), from Old English midde, reshaped in Middle English phrases like in middes (“in the middle”) by analogy with adverbs in -(e)s; also compare Old English on middan, tōmiddes. Forms in -(e)”
+- 8395 **mommy**: ends at English mom. Entry: “mom + -y (diminutive suffix).”
+- 8405 **peru**: ends at Spanish Perú. Entry: “Perú, possibly from the personal name Birú, or from the Quechua pelu (“river”).”
+- 8435 **touring**: ends at Old French tour. Entry: “tour, tourn, from the verb torner, tourner.”
+- 8436 **traces** (a mark or small amount): ends at Old French trace. Entry: “trace, traas, from Old French trace (“an outline, track, trace”), from the verb (see below).”
+- 8447 **adjustment**: ends at French ajustement. Entry: “ajustement, or else adjust + -ment.”
+- 8453 **belfast**: ends at Irish Béal Feirste. Entry: “Béal Feirste (literally “mouth of the River Farset”).”
+- 8468 **corridor**: ends at Italian correre. Entry: “correre (“to run”).”
+- 8509 **lining** (inner covering of something): ends at Old English līn. Entry: “līn (“flax, linen, cloth”). For more information, see the entry linen.”
+- 8510 **luther**: ends at German Luther. Entry: “Luther.”
+- 8525 **overwhelmed**: ends at Middle English overwhelmen. Entry: “From overwhelm + -ed.”
+- 8542 **scenarios**: ends at Italian scenario. Entry: “scenario, from scena + -ario.”
+- 8560 **undoubtedly**: ends at Middle English undouted. Entry: “undoutedly, equivalent to undoubted + -ly.”
+- 8565 **whistle** (a whistling device or sound): ends at Old English hwistle. Entry: “hwistle, from the verb (see below).”
+- 8572 **alley**: ends at Anglo-Norman alé. Entry: “alé, past participle of aler (“to go”) (French aller). Doublet of allée.”
+- 8590 **crashes**: ends at Middle English crasshen. Entry: “crasshen, crasschen, craschen (“to break into pieces”), of uncertain origin. Perhaps from a variant of earlier *crasken, from crasen (“to break”) + -k (formative suffix); or from earlier *craskien, *craksien, a variant o”
+- 8613 **hayes**: ends at Old English hæs. Entry: “hæs (“brushwood”) (see hris) and Middle English hay (“enclosure”), heye. *As an Irish surname, from Ó hAodha (“descendant of Aodh”).”
+- 8614 **heather**: ends at Old English *hǣddre. Entry: “hǣddre and hǣþ (“heather”), cognate with Scots hedder, hadder, heddir (“heather”), Saterland Frisian Heede (“heather”), West Frisian heide (“heather”), Dutch heide (“heather”), German Low German Heide, Heid (“heather”), ”
+- 8615 **hiking**: ends at Middle English hichen. Entry: “hichen, icchen (“to move, jerk, stir”). Cognate with Scots hyke (“to move with a jerk”), dialectal German hicken (“to hobble, walk with a limp”), Danish hinke (“to hop”).”
+- 8639 **optimistic**: ends at French optimiste. Entry: “From optimist + -ic.”
+- 8645 **pools** (shared supply or the game): ends at French poule. Entry: “From Middle English pool, pole, pol, from Old English pōl (“pool”), from Proto-West Germanic pōl, from Proto-Germanic *pōlaz (“pool, pond”), from Proto-Indo-European *bōlos (“bog, marsh”). Cognate with Scots puil (“pool””
+- 8653 **psychiatric**: ends at French psychiatrie. Entry: “From psychiatry + -ic or psych- + -iatric.”
+- 8655 **renaissance**: ends at French renaissance. Entry: “renaissance.”
+- 8658 **riots**: ends at Old French rioter. Entry: “rioter (“to quarrel”), perhaps related to riboter or from Latin rugio (“to roar”). Compare French riotte and Occitan riòta.”
+- 8661 **rubbish**: ends at Anglo-Norman rubous. Entry: “rubous, rubouse, rubbouse (“refuse, waste material; building rubble”), and compare Anglo-Latin rebbussa, robousa, robusium, robusum, rubisum, rubusa, rubusium (although the Anglo-Norman and Anglo-Latin words may be deriv”
+- 8667 **sodium**: ends at Italian soda. Entry: “soda + -ium.”
+- 8668 **surplus**: ends at Middle French surplus. Entry: “surplus, from Middle French surplus. Compare French surplus.”
+- 8683 **woo**: ends at Old English wōgian. Entry: “wōgian (“to woo, court, marry”), of uncertain origin. Cognate with Scots wow (“to woo”). Perhaps related to Old English wōg, wōh (“bending, crookedness”), in the specific sense of "bend or incline (some)one toward onesel”
+- 8697 **booking**: ends at Old English bōcian. Entry: “bōcian, ġebōcian, from the noun (see above).”
+- 8698 **breeze**: ends at Middle English brees. Entry: “brees (“wind”). Ultimate origin obscure. Variously supposed to derive from a Germanic source like Saterland Frisian Briese (“breeze”), West Frisian brys (“a cool wind”), Dutch bries (“breeze”), early Dutch brysen (“to bl”
+- 8710 **coupon**: ends at French couper. Entry: “couper (“to cut”).”
+- 8711 **covid**: ends at Portuguese covado. Entry: “covado (“cubit”).”
+- 8718 **dentist**: ends at French dentiste. Entry: “dentiste.”
+- 8723 **envelope**: ends at French enveloppe. Entry: “enveloppe. The engineering sense is derived from flight envelope. The verb is from the noun.”
+- 8727 **fellowship**: ends at Old Norse félag. Entry: “félagskapr, félagsskapr (“fellowship”). Compare Icelandic félagsskapur (“companionship, company, community”), Danish fællesskab (“fellowship”), Norwegian fellesskap (“fellowship”), and Old Swedish fælaghskap (“fellowship”
+- 8736 **hardy**: ends at Old French hardi. Entry: “hardi, from Old French hardi (“hardy, daring, stout, bold”). Old French hardi is usually regarded as the past participle of hardir ("to harden, be bold, make bold"; compare Occitan ardir, Italian ardire), from Frankish *”
+- 8748 **lads**: ends at Old English *ladda. Entry: “ladda (attested in Old English personal byname Ladda), probably of North Germanic origin. Compare Old Norse ladd (“hose, woolen stocking; sock”), which may have undergone semantic shift to mean a term of abuse (e.g. fool”
+- 8763 **mistress**: ends at Old French maistre. Entry: “maistresse, from Old French maistresse (whence French maîtresse), feminine of maistre (“master”). By surface analysis, mist(e)r + -ess.”
+- 8764 **moms**: ends at English momma. Entry: “momma.”
+- 8776 **panama**: ends at Spanish Panamá. Entry: “Panamá, of unknown origin. Possibly from a Chibchan language such as Kuna, or another indigenous language of the region (such as Cueva, which is barely attested and is now extinct).”
+- 8777 **patches**: ends at Middle English pacche. Entry: “From Middle English patche, of uncertain origin. Perhaps an alteration of earlier Middle English placche (“patch, spot, piece of cloth”), from Old English *plæċċ, *pleċċ (“a spot, mark, patch”), from Proto-West Germanic ”
+- 8786 **relay**: ends at Old French laier. Entry: “laier (“to exchange tired animals for fresh”); literally, "to leave behind", from Old French relaier (“to leave behind”), from re- + laier (“to leave”), of uncertain origin.”
+- 8790 **sacramento**: ends at Spanish sacramento. Entry: “sacramento (“sacrament”).”
+- 8803 **surf**: ends at Middle English suffe. Entry: “suffe (“the inrush of the sea towards the shore”), possibly from Middle English suffe. Compare sough, surf (“a gutter, drain, sewer, trench”) and sough (“a soothing, gentle, murmuring sound of wind or water”). Alternativ”
+- 8819 **accompanying**: ends at Old French compaignon. Entry: “compaignon (“companion”). See company.”
+- 8824 **allowance**: ends at Old French alouance. Entry: “alouance. Morphologically allow + -ance.”
+- 8830 **averaged**: ends at Old Italian avaria. Entry: “avaria where it is first attested in the 12th century in the context of Mediterranean trade. From there most sources trace it to Arabic عَوَارِيَّة (ʕawāriyya, “damaged goods”), from عَوَار (ʕawār, “fault, blemish, defec”
+- 8833 **bets**: ends at Old English bet. Entry: “bet (“something better, advantage, luck”), from Old English bet, bett (“better”, adverb); or, alternatively from abet, from Middle English abet, abette, from Old French abet (“incitement to evil”), from Old French abeter”
+- 8836 **brighton**: ends at Old English Beorthelmestūn. Entry: “Beorthelmestūn (“Beorthelm's farm”). Became the official name in the early 19th century. : (surname): From Breighton in Yorkshire.”
+- 8848 **comp**: ends at Spanish cumplimiento. Entry: “”
+- 8855 **defendants**: ends at Old French defendant. Entry: “defendant in a suit; defender”), borrowed from Old French defendant, nominalisation of defendant; see above.”
+- 8861 **erected**: ends at Middle English erecten. Entry: “erecten, from the adjective (see above).”
+- 8880 **herbert**: ends at Frankish *Hariberht. Entry: “Hariberht.”
+- 8887 **kerry**: ends at Old Norse Kári. Entry: “Kári. * As an Irish surname, from Ó Ciardha (“descendant of Ciardha”), from ciar (“black”).”
+- 8895 **misses** (title for a young woman): ends at Old French maistre. Entry: “Verb from Middle English missen, from Old English missan (“to miss, escape the notice of a person”), from Proto-West Germanic *missijan, from Proto-Germanic *missijaną (“to miss, go wrong, fail”), from Proto-Indo-Europea”
+- 8908 **portrayed**: ends at Middle French portraire. Entry: “portraire.”
+- 8920 **settling**: ends at Old English setl. Entry: “setlen, from Old English setlan (“to settle, seat, put to rest”), from Old English setl (“seat”) (compare Dutch zetelen (“to be established, settle”)) and * Middle English sahtlen, seihtlen (“to reconcile, calm, subside””
+- 8935 **tub**: ends at Middle Dutch tubbe. Entry: “tubbe, tobbe, from Middle Dutch tubbe or Middle Low German tubbe, tobbe, further etymology unknown. Considered to be unrelated to tube.”
+- 8943 **walsh**: ends at Old English wīelisċ. Entry: “wīelisċ.”
+- 8946 **advertisement**: ends at Middle French advertissement. Entry: “advertissement (“statement calling attention”), compare French avertissement (“warning”). See advertise. Equivalent to advertise + -ment.”
+- 8947 **analysts**: ends at French analyste. Entry: “analyste.”
+- 8963 **crashing**: ends at Middle English crasshen. Entry: “crasshen, crasschen, craschen (“to break into pieces”), of uncertain origin. Perhaps from a variant of earlier *crasken, from crasen (“to break”) + -k (formative suffix); or from earlier *craskien, *craksien, a variant o”
+- 8991 **inmates**: ends at Old English inn. Entry: “inn + -mate, or from in- + -mate.”
+- 9009 **nobel**: ends at Swedish Nobel. Entry: “Nobel.”
+- 9023 **renewal**: ends at Old English nīewian. Entry: “From renew + -al.”
+- 9029 **screams**: ends at Middle English scremen. Entry: “scremen, borrowed from or cognate with Middle Dutch scremen (“to yell; shout”) and Old Norse skræma (“to terrify; scare”); compare West Flemish schreemen, Zealandic schreême (“to shout; yell; cry”), Swedish skrämma (“to ”
+- 9033 **skating**: ends at Frankish *skakkjā. Entry: “skakkjā (“stilt”, literally “thing that moves”), related to *skakan (“to shake, swing”).”
+- 9040 **steadily**: ends at Middle English stedy. Entry: “From steady + -ly.”
+- 9045 **switches**: ends at Middle Dutch swijch. Entry: “swijch (“twig”), first attested in c. 1592. The mechanical device for altering the direction of something sense is first attested in c. 1797, pertaining to pivoted rails on minecart railways, which were once wooden.”
+- 9052 **tournaments**: ends at Old French tornoiement. Entry: “tornoiement (Modern French tournoiement) from the verb tornoier.”
+- 9053 **travelers**: ends at Old French travailler. Entry: “From Middle English traveler, travelour, travailere, travailour (“worker", also "traveller”), equivalent to travel + -er. Compare Anglo-Norman travailur, travailour, Old French travailleor, travelleeur, travelier.”
+- 9054 **treason**: ends at Old French trair. Entry: “trair, or from Latin trāditiō (“a giving up, handing over, surrender, delivery, tradition”), from trādō (“give up, hand over, deliver over, betray”, verb), from trāns- (“over, across”) + dō (“give”). Doublet of tradition”
+- 9058 **vanilla**: ends at Spanish vaina. Entry: “vaina (“pod”). "Plain" senses derive from the perceived plainness of vanilla ice cream.”
+- 9073 **bald**: ends at Middle English bald. Entry: “bald (“bald”), of uncertain origin. Probably formed from Middle English bal, balle (“ball, round object, knoll, head”). Compare Old Danish bældet (“bald”). An alternate etymology relates it to Old English bǣl (“fire, fla”
+- 9074 **barrels**: ends at Anglo-Norman baril. Entry: “baril, Old French baril, bareil (“barrel”), of uncertain origin. An attempt to link baril to Old French barre (“bar, bolt”) (compare Medieval Latin barra (“bar, rod”)) via assumed Vulgar Latin *barrīculum meets the phono”
+- 9081 **ce**: ends at Middle English cee. Entry: “cee.”
+- 9099 **dessert**: ends at Middle French desservir. Entry: “desservir (“disserve”), from dés- (“dis-”) and servir (“serve”), thus literally meaning “removal of what has been served”. Note: It was erroneously suggested (e.g. in "Glucose syrups: Technology and Applications" (Peter ”
+- 9106 **dominance**: ends at Middle French dominant. Entry: “dominant + -ance.”
+- 9107 **donors**: ends at Old French doneur. Entry: “doneur (See French donneur).”
+- 9111 **entertain**: ends at Old French entretenir. Entry: “entretenir, from Old French entretenir, from entre (“among”) + tenir (“to hold”), from Latin inter + teneō (“hold, keep”). For the noun, compare French entretien. Sense of answering a phone call in Malaysian English is i”
+- 9112 **evaluated**: ends at French évaluation. Entry: “Back-formation from evaluation.”
+- 9113 **exploit**: ends at Old French esploit. Entry: “esploit (noun), esploitier (verb).”
+- 9114 **fireworks**: ends at Middle High German viurwerc. Entry: “viurwerc (14th c. as “fuel, firewood”). A spread from the south northwards is also in line with the fact that the first European fireworks were produced in Italy in the late 14th century.”
+- 9123 **guarantees**: ends at Frankish *warjand. Entry: “warjand, *warand (“a warrant”), or from guaranty. Doublet of guaranty and warranty.”
+- 9139 **lego**: ends at Danish leg godt. Entry: “leg godt (literally “play well”). Coincidentally, the word also matches Latin legō, meaning “I put together”.”
+- 9150 **naughty**: ends at Old English nawiht. Entry: “From late Middle English noughti, naughty (“evil, immoral, wicked”), from nought (“evil, immoral”) + -ī̆ (suffix forming adjectives). Analysable as naught + -y.”
+- 9153 **notified**: ends at Old French notifier. Entry: “notifier, notefiier.”
+- 9158 **outfits**: ends at Middle English fit. Entry: “fit, from fit out. Equivalent to out- + fit.”
+- 9167 **popping**: ends at Middle English pop. Entry: “pop, poppe (“a blow; strike; buffet”) (> Middle English poppen (“to strike; thrust”, verb)), of onomatopoeic origin – used to describe the sound, or short, sharp actions. The physics sense is part of a facetious sequence”
+- 9174 **rand**: ends at Old Saxon rand. Entry: “rand; the last element is Afrikaans rand (“ridge”), from Dutch rand, from Old Saxon rand, from Germanic *randaz. Compare Etymology 1, and Rand. The sense of currency is because of gold that was extracted from the Witwate”
+- 9178 **refreshing**: ends at Old French refrescher. Entry: “refrescher (“to refresh”) (modern French rafraîchir), equivalent to re- + fresh.”
+- 9188 **slots**: ends at Old Norse slóð. Entry: “slóð (“track”). As a gambling machine, via clipping of slot machine. Compare sleuth. The scheduling (calendar) sense is by a metaphor whereby the time span is equated with the segment of a page or part of a device that r”
+- 9191 **staged**: ends at Old French ester. Entry: “ester (“to be standing, be located”). Cognate with Old English stæþþan (“to make staid, stay”), Old Norse steðja (“to place, provide, confirm, allow”), Old English stede (“state, status, standing, place, station, site”).”
+- 9199 **telecommunications**: ends at French télécommunication. Entry: “télécommunication. Equivalent to tele- + communication.”
+- 9208 **vikings**: ends at Old Norse víkingr. Entry: “víkingr (“Viking”). Already in Old English as wīċing and Old Frisian wītsing, but assumed extinct in Middle English and borrowed anew in the 19th century; any survivals in dialect through the Middle Ages are unknown. Old”
+- 9211 **wholly**: ends at Middle English holly. Entry: “holly (“wholly”), holeliche, holliche (also as halely, hallich, etc.). Doublet of earlier holy. By surface analysis, whol(e) + -ly.”
+- 9216 **adjustments**: ends at French ajustement. Entry: “ajustement, or else adjust + -ment.”
+- 9222 **bats** (plural of bat, the animal): ends at Middle English bakke. Entry: “bakke, of North Germanic origin (akin to Danish aftenbakke and Swedish nattbacka, both now dialectal). Swedish also has nattblacka, and Icelandic has leðurblaka, in which the second element is a derivative of blaka (“to ”
+- 9222 **bats** (plural of bat, a club): ends at Old English batt. Entry: “Variant of Middle English bakke, of North Germanic origin (akin to Danish aftenbakke and Swedish nattbacka, both now dialectal). Swedish also has nattblacka, and Icelandic has leðurblaka, in which the second element is a”
+- 9249 **dana**: ends at Danish or. Entry: “origin. Possibly from Dawnay, or else an altered form of Dan or Daniel.”
+- 9260 **dye** (to colour with dye): ends at Old English dēagian. Entry: “From Middle English deye, from Old English dēah, dēag (“color, hue, dye”), from Proto-West Germanic *daugu (“color, shade”), from *daugan (“to conceal, be dark”), from Proto-Indo-European *dʰewh₂- (“to smoke, raise dust,”
+- 9265 **enzyme**: ends at German Enzym. Entry: “Enzym, coined 1878 by the German physiologist Wilhelm Kühne from Ancient Greek ἐν (en, “in”) + ζύμη (zúmē, “leaven”). By surface analysis, en- + zyme.”
+- 9269 **fellows**: ends at Old Norse félag. Entry: “félagi, derived from félag (“joint venture; partnership”, literally “a laying together of property”), from fé (“livestock, property; money”) (ultimately from Proto-Indo-European *peḱ- (“livestock; wealth”)) + lag (“somet”
+- 9278 **hans**: ends at German Hans. Entry: “Hans (occasionally used in English), a medieval short form of Johannes (“John”).”
+- 9285 **indianapolis**: ends at Anglo-Norman indien. Entry: “Coined by American jurist from Indiana Jeremiah Sullivan, from the state's name Indiana + -polis.”
+- 9293 **losers**: ends at Old English losian. Entry: “From Middle English loser, losere, equivalent to lose + -er. In the sense of contemptible or worthless individual, perhaps an alteration of losel, which see.”
+- 9299 **messing**: ends at Middle English mesh. Entry: “mesh (“mash”), compare muss, or derived from Etymology 2 "mixed foods, as for animals". Compare also Old English mes (“dung, excrement”).”
+- 9305 **nap**: ends at Middle Dutch noppe. Entry: “From Middle English nap, from the verb nappen.”
+- 9306 **nickel**: ends at German Nickel. Entry: “Nickel, first used in a text by the Swedish mineralogist Axel F. Cronstedt as an abbreviation of Kupfernickel (“a mineral containing copper and nickel”), from Kupfer (“copper”) + Nickel (“insignificant person, goblin”), ”
+- 9324 **reckless**: ends at Old English rēcelēas. Entry: “rēcelēas (“reckless, careless, negligent”), equivalent to reck + -less. Cognate with West Frisian roekeleas (“reckless”), Dutch roekeloos (“reckless”), German Low German ruuklos (“careless”), German ruchlos (“careless, n”
+- 9340 **tagged**: ends at Middle English tagge. Entry: “tagge (“small piece hanging from a garment”), probably of North Germanic origin. Compare Norwegian tagg (“point; prong; barb; tag”), Swedish tagg (“thorn; prickle; tine”), Icelandic tág (“a willow-twig”). Compare also ta”
+- 9341 **tags**: ends at Middle English tagge. Entry: “tagge (“small piece hanging from a garment”), probably of North Germanic origin. Compare Norwegian tagg (“point; prong; barb; tag”), Swedish tagg (“thorn; prickle; tine”), Icelandic tág (“a willow-twig”). Compare also ta”
+- 9342 **tapes**: ends at Old English tæppa. Entry: “tæppa, tæppe (“ribbon, tape”); further origin unclear. Probably akin to Old Frisian tapia (“to pull, rip, tear”), Middle Low German tappen, tāpen (“to grab, pull, rip, tear, snatch”), Middle High German zāfen, zāven (“to”
+- 9343 **tee** (golf peg or starting area): ends at Scots teaz. Entry: “teaz, back-formation from obsolete Scots teaz, later reanalyzed as a plural.”
+- 9350 **tunnels**: ends at Old French tone. Entry: “tonel(e), diminutive of tone (“cask”), a word of uncertain origin and affiliation. Related to Old English tunne (“tun; cask; barrel”). More at tun.”
+- 9357 **whoa**: ends at Old Norse hó!. Entry: “hó! (interjection, also, a shepherd's call). Compare German ho, Old French ho ! (“hold!, halt!”).”
+- 9358 **willingness**: ends at Old English willende. Entry: “From willing + -ness.”
+- 9361 **yacht**: ends at Dutch jaghtschip. Entry: “jaghtschip (“light sailing vessel, fast pirate ship”, literally “pursuit ship”), compound of jacht and schip (“ship”). In the 16th century the Dutch built light, fast ships to chase the ships of pirates and smugglers fro”
+- 9364 **accompany**: ends at Old French compaignon. Entry: “compaignon (“companion”). See company.”
+- 9376 **bash**: ends at Old Norse *baska. Entry: “baska (“to strike”), akin to Swedish basa (“to baste, whip, lash, flog”), Danish baske (“to beat, strike, cudgel”), German patschen (“to slap”)”
+- 9377 **battalion**: ends at Middle French battaillon. Entry: “battaillon (modern French bataillon).”
+- 9386 **chester**: ends at Old English ċeaster. Entry: “ċeaster (“a town or city, especially a Roman one”). The village in Nova Scotia is likely named after the city in Pennsylvania.”
+- 9391 **detained**: ends at Old French detenir. Entry: “detenir. Doublet of détente. Cognate with Italian detenere, Portuguese deter, Romanian deține, and Spanish detener.”
+- 9392 **dioxide**: ends at French oxide. Entry: “oxide.”
+- 9423 **jackets**: ends at Old French jaque. Entry: “jaque.”
+- 9428 **logs** (plural of log, wood): ends at Old Norse liggja. Entry: “liggja (“to lie”). If so, then cognate with Norwegian låg (“fallen tree”), Dutch loog (“wood, timber, lumber”). Alternatively, directly from Norwegian låg (“fallen tree”), which could have been borrowed through the Norwe”
+- 9442 **partisan**: ends at Italian parte. Entry: “parte (“part”). Doublet of partigiano. Attested in English from the late 15th century in the noun sense of "party adherent", and in related adjective senses from the 16th century. The "guerrilla fighter" sense influenced”
+- 9462 **ribbon**: ends at Old French riban. Entry: “riban, ryban, ryband, from Old French riban, ruban ( > modern French ruban), of uncertain origin. Likely from a Germanic compound whose second element is cognate with English band. Compare Middle Dutch ringhband (“neckla”
+- 9463 **rochester**: ends at Old English Hrofesċeaster. Entry: “Hrofesċeaster (literally “Hrofi's fortified camp”). Doublet of Rossiter.”
+- 9477 **southampton**: ends at Old English Sūþhāmtūn. Entry: “Sūþhāmtūn, equivalent to south + Hampton. The Domesday Book (1086) records the town as Hantone and Hantune.”
+- 9508 **broncos**: ends at Spanish bronco. Entry: “bronco (“rough”), 19th c. which in Mexican usage also describes a horse that has not been broken and is still wild.”
+- 9514 **carroll**: ends at Old French carole. Entry: “carole (“round dance with singing; group of people dancing and singing in a circle; song by carollers, carol; religious poem or song; circular thing; braid, chain (?); stall for study or writing; writing table”), from Ol”
+- 9515 **cavalry**: ends at Italian cavalleria. Entry: “cavalleria. Recorded in English from the 1540s. Doublet of chivalry.”
+- 9530 **definitive**: ends at Middle French définitif. Entry: “définitif.”
+- 9532 **displaced**: ends at Middle French desplacer. Entry: “desplacer (French: déplacer).”
+- 9544 **fletcher**: ends at Old French flechier. Entry: “flechier; equivalent to fletch + -er.”
+- 9546 **font** (a typeface): ends at Middle French fonte. Entry: “fonte (“act or process of founding or melting; act of producing items from molten metal; cast iron; set of type”) (modern French fonte), either: * from fondre (“to melt, melt down; to smelt”), from Old French fondre, fro”
+- 9559 **luggage**: ends at Middle English luggen. Entry: “1590s, lug (“to drag”) + -age, literally “that which is lugged, dragged around”. Compare baggage.”
+- 9563 **marion**: ends at Old French Marion. Entry: “Marion, from Old French Marion, a diminutive of Marie, used in England since the Middle Ages.”
+- 9581 **picnic**: ends at French pique-nique. Entry: “pique-nique.”
+- 9583 **practitioners**: ends at Middle French practicien. Entry: “Formerly practicioner for *practicianer, from practician + -er (the suffix unnecessarily added, as in musicianer).”
+- 9612 **tick** (the sound of a clock or a check mark): ends at Middle English *tik. Entry: “tik, tek, tyche (“light touch, tap”), from the verb (see Etymology 3 below). Compare Dutch tik (“a pat, tap”), Middle High German zic (“a slight touch”).”
+- 9649 **bulletin**: ends at French bulletin. Entry: “bulletin. By surface analysis, bull (“ball”) + -et (“diminutive”) + -in (“diminutive”).”
+- 9666 **destined**: ends at Old French destiner. Entry: “destiner. Doublet of destinate.”
+- 9667 **detached**: ends at Old French destachier. Entry: “destachier, from the same root as attach; compare French détacher and Portuguese and Spanish destacar.”
+- 9672 **edgar**: ends at Old English ēad. Entry: “ēad (“rich”) + gār (“spear”). Compare Icelandic Auðgeir. Hairstyle named after Major League Baseball player Edgar Martínez.”
+- 9675 **elliott**: ends at Old French Elie. Entry: “Elie, Old French form of Elias or Elijah, meaning "my God is Yahweh". As a Scottish surname it may also represent Gaelic Elloch from a word meaning a dam or bank.”
+- 9676 **encouragement**: ends at Middle French encoragement. Entry: “encoragement.”
+- 9681 **fascist**: ends at Italian fascio. Entry: “fascio (“bundle, bunch”), in use metonymically for "group of men organized for political purposes" since 1895. Ultimately with reference to the fasces or bundles of axes and rods carried before the magistrates of ancient”
+- 9702 **imprisoned**: ends at Old French emprisonner. Entry: “emprisonner. Equivalent to im- + prison.”
+- 9709 **kindergarten**: ends at German Kindergarten. Entry: “Kindergarten (“kindergarten”, literally “garden of children”), coined by German pedagogue Friedrich Fröbel in 1840.”
+- 9710 **latino**: ends at Spanish latinoamericano. Entry: “latinoamericano (“Latin American”, adjective). Its appearance probably coincided with the colloquial use of Anglo (for a person of British or White US descent) and Afro (for a person of Black or African US descent).”
+- 9726 **pitcher** (a jug for liquid): ends at Old French pichier. Entry: “From pitch + -er.”
+- 9732 **preston**: ends at Old English Prēostatūn. Entry: “Prēostatūn, from prēosta (“priests'”, genitive plural) + tūn (“settlement”). Doublet of Prestatyn.”
+- 9740 **receptor**: ends at Old French capiō. Entry: “capiō (“to hold”).”
+- 9748 **rhode**: ends at Old English rod. Entry: “rod, rodu and/or Old English hrēod. The Rh- form—a 16th century spelling modification— was created by analogy with the unrelated Rhodes, Greece.”
+- 9749 **shrimp**: ends at Middle English schrimpe. Entry: “schrimpe (“shrimp, puny person”), possibly from or related to Middle Low German schrempen (“to wrinkle”), ultimately from Proto-Germanic *skrimpaz (“shrivelled”), from Proto-Germanic *skrimpaną (“to shrivel”), from Proto”
+- 9767 **trillion**: ends at French trillion. Entry: “trillion, from French tri- (“three”) + -illion, equivalent to tri- + -illion. The noun was coined by American basketball player Harvey Pollack, because of the way the numbers read across a basketball box score.”
+- 9772 **yr**: ends at Old Norse ýr. Entry: “ýr.”
+- 9778 **allergic**: ends at German Allergie. Entry: “From allergy + -ic.”
+- 9783 **avengers**: ends at Old French vengier. Entry: “From Middle English avengere; equivalent to avenge + -er.”
+- 9789 **buffer**: ends at Old French buffe. Entry: “buffe (“blow”). The “boatswain's mate” sense is said to be popularly explained by the mate being a “buffer”, that is intermediary, between officers and men, but various other explanations have also been proposed.”
+- 9792 **chopped**: ends at Middle English choppen. Entry: “choppen, chappen (“to chop”), of uncertain origin, possibly onomatopoeic (cf. Swedish tjoff), or a variant of chap (“to become cracked”). Cognate with Scots chap (“to chop”). Compare also Saterland Frisian kappe, kapje (”
+- 9793 **collaborative**: ends at French collaborateur. Entry: “From collaborate + -ive.”
+- 9801 **daisy**: ends at Old English dæġes ēage. Entry: “dæġes ēage (“daisy”, literally “day's eye”) due to the flowers closing their blossoms during night. The rhyming slang comes from daisy roots for boots.”
+- 9808 **disco**: ends at French discothèque. Entry: “discothèque.”
+- 9810 **dom**: ends at Middle French dominant. Entry: “dominant, dominate, or domination.”
+- 9816 **durham**: ends at Old English Dūnholm. Entry: “Dūnholm, which is from dun (“hill”) + Old Norse holm (“islet, island”). In order to get from Dunholm to Durham, two major processes had to take place. Firstly, the n at the coda of the first syllable, dun, underwent diss”
+- 9824 **faint** (to pass out): ends at Middle English feynen. Entry: “From Middle English faynt, feynt (“weak; feeble”), from Old French faint, feint (“feigned; negligent; sluggish”), past participle of feindre, faindre (“to feign; sham; work negligently”), from Latin fingere (“to touch, h”
+- 9844 **jung**: ends at German Jung. Entry: “Jung. Doublet of Young.”
+- 9846 **lancaster**: ends at Middle English Lancaster. Entry: “Lancaster, Loncastre, the name of the Roman fort on the River Lune, from Lune + the Old English suffix ceaster (“town”), found in many placenames.”
+- 9859 **notch**: ends at Old French verb. Entry: “verb ochier (“to notch”), of uncertain origin, but possibly related to French hocher and English nick (“small cut, notch”).”
+- 9868 **penguin**: ends at Welsh pen. Entry: “pen (“head”) and gwyn (“white”), or from Latin pinguis (“fat”). See citations and the Wikipedia article. Sense 3 originates from the often black-and-white habit worn by nuns, which resemble the bird's colors.”
+- 9874 **prom**: ends at French promener. Entry: “Clipping of promenade.”
+- 9888 **shouted**: ends at Middle English shouten. Entry: “shouten. Further origin uncertain. Possibly related to Middle English shooten (“to shoot (out)”) or from or akin to Old Norse skúta (“to chide, scold”), Old Norse skúti, skúta (“a taunt”). See also the second, rare sense”
+- 9894 **somerset**: ends at Old English Sumorsǣte. Entry: “Sumorsǣte, which is short for Sumortūnsǣte, meaning "the people living at or dependent upon Sumortūn (Somerton)". An alternative suggestion is that the name derives from *Seo-mere-sætan meaning "settlers by the sea lakes”
+- 9898 **stab**: ends at Old Norse stobbi. Entry: “stobbi, stubbi, cognate with Old English stybb. Cognate with Middle Dutch stobbe. Supposed by some to derive from Scottish Gaelic stob (“to prick, to prod, to push, to thrust”); supposed by others to be from a Scots word”
+- 9932 **bankers**: ends at French banquier. Entry: “banquier.”
+- 9935 **bravo**: ends at Italian bravo. Entry: “bravo. Doublet of brave.”
+- 9936 **busted**: ends at Middle English bursten. Entry: “bursten, bresten (“to burst”). Compare Low German basten, a variant of barsten (“to burst”). Cognate with burst and bost.”
+- 9941 **chatting**: ends at Middle English chateren. Entry: “Clipping of chatter. The bird sense refers to the sound of its call.”
+- 9942 **chop**: ends at Middle English choppen. Entry: “choppen, chappen (“to chop”), of uncertain origin, possibly onomatopoeic (cf. Swedish tjoff), or a variant of chap (“to become cracked”). Cognate with Scots chap (“to chop”). Compare also Saterland Frisian kappe, kapje (”
+- 9954 **conquest**: ends at Old French conqueste. Entry: “conqueste.”
+- 9972 **drowning**: ends at Middle English drownen. Entry: “drownen, drounen, drunen (“to drown”), of obscure and uncertain origin. The OED suggests an unattested Old English form *drūnian. Harper 2001 points to Old English druncnian, ġedruncnian (> Middle English drunknen, dronk”
+- 9973 **embarrassment**: ends at Italian imbarazzare. Entry: “From embarrass + -ment.”
+- 9994 **husbands**: ends at Old English hūsbonda. Entry: “hūsbonda, from hūs + bonda. Calque of Old Norse húsbóndi. By surface analysis, house + bond.”
+- 9995 **ideological**: ends at French idéologie. Entry: “From ideology + -ical.”
+- 9998 **insider**: ends at Middle English ynneside. Entry: “From inside + -er.”
+
+## Chains whose every step is uncertain (A5): 99
+
+- 865 **washington**: ang Hwæssingatūn < ang tūn
+- 1037 **california**: ar خَلِيفَة
+- 1048 **hi**: enm hy
+- 1153 **fit**: enm fit
+- 1224 **trump**: fr triomphe
+- 1539 **realize**: fr réaliser
+- 1650 **bet**: enm bet < ang bet
+- 1773 **wake** (trail behind a ship): dum wake < gem-pro *wakwō < ine-pro *wegʷ-
+- 2153 **ya** (yeah or yes): de ja
+- 2185 **lunch**: enm nonechenche
+- 2214 **fake**: nds fegen < gml vēgen < osx fegōn < gmw-pro *fegōn
+- 2286 **truck**: la trochus < grc τροχός
+- 2467 **switch**: dum swijch
+- 2513 **realized**: fr réaliser
+- 2594 **mess**: enm mesh
+- 2864 **pink**: nl pinken
+- 2969 **monthly**: enm *monethly < ang mōnaþlīċ < gmw-pro *mānōþlīk < gem-pro *mēnōþlīkaz
+- 3092 **rush**: enm ruschen < ang hrysċan < gmw-pro *hurskijan < gem-pro *hurskijaną < gem-pro *hurskaz < ine-pro *ḱers-
+- 3230 **actress**: frm actrice
+- 3637 **cricket** (the bat and ball sport): nl met de krik ketsen
+- 3693 **arizona**: ood alĭ ṣonak
+- 4016 **boom** (a loud deep sound or sudden growth): de bummen
+- 4209 **oscar**: mga Oscar
+- 4432 **pump** (a light shoe): nl pampoesje < jv pampus < fa پاپوش < ar بَابُوش
+- 4478 **fits** (is the right size): enm fit < ang fitt
+- 4521 **alabama**: fr Alibamou < es Alibamo < akz Albaamo
+- 4575 **realise**: fr réaliser
+- 4721 **lazy**: gml lasich < gml las < osx lask < gem-pro *lasiwaz < ine-pro *las-
+- 5015 **ontario**: wya ontari꞉io
+- 5031 **snap**: nl snappen < gmw-pro *snappōn < gem-pro *snappōną < ine-pro *snop-
+- 5118 **trucks**: la trochus < grc τροχός
+- 5258 **compound** (a fenced group of buildings): ms kampong
+- 5346 **chuck** (to throw casually): enm chokken < fro-nor chuquier < dum schocken
+- 5373 **jam**: enm chammen
+- 5416 **acceptance**: frm acceptance < fro accepter < la acceptō
+- 5686 **switched**: dum swijch
+- 5737 **fitted**: enm fit
+- 5904 **drum**: dum trommelslach
+- 5999 **fitting**: enm fit
+- 6093 **hug**: non hugga < non hugr < gem-pro *hugiz
+- 6192 **freak**: enm friken < ang frīcian < ang frec < gmw-pro *frek < gem-pro *frekaz
+- 6236 **realised**: fr réaliser
+- 6325 **monkey**: gml Moneke < gmw-pro *munik < la-lat monicus < la-lat monachus < grc μοναχός < grc μόνος
+- 6472 **switching**: dum swijch
+- 6634 **freaking**: enm friken < ang frīcian < ang frec < gmw-pro *frek < gem-pro *frekaz
+- 6913 **ta**: da tak < non þǫkk < gem-pro *þankō
+- 6915 **tire** (a wheel tyre (US)): enm tir
+- 6975 **messed**: enm mesh
+- 6976 **milwaukee**: oj ominowakiing
+- 7042 **betting**: enm bet < ang bet
+- 7081 **geneva**: cel-pro *genwā < ine-pro *ǵénw-eh₂
+- 7092 **jerk**: enm yerk < ang ġearc
+- 7118 **puppy**: enm *puppee < fro poupée < la pupa
+- 7132 **vaccine**: fr vaccine < la vaccīnus
+- 7152 **compounds** (a fenced group of buildings): ms kampong
+- 7231 **sneak**: enm sniken < ang snīcan < gmw-pro *snīkan < gem-pro *snīkaną
+- 7310 **nebraska**: iow Ñí Brásge
+- 7331 **rushed**: enm ruschen < ang hrysċan < gmw-pro *hurskijan < gem-pro *hurskijaną < gem-pro *hurskaz < ine-pro *ḱers-
+- 7427 **poker** (the card game): de Pochspiel < de pochen < fr poque
+- 7433 **realizing**: fr réaliser
+- 7555 **spa**: la spargō
+- 7599 **brake**: gml brake
+- 7640 **hike**: enm hichen
+- 7680 **rushing**: enm ruschen < ang hrysċan < gmw-pro *hurskijan < gem-pro *hurskijaną < gem-pro *hurskaz < ine-pro *ḱers-
+- 7704 **waking** (trail behind a ship): dum wake < gem-pro *wakwō < ine-pro *wegʷ-
+- 7788 **scam**: ga cam
+- 7796 **squeeze**: enm queisen < ang cwȳsan
+- 7840 **clown**: gml klunz < gml klunt
+- 7857 **dodge**: enm *dodden < gem-pro *dud-
+- 7860 **drums**: dum trommelslach
+- 7878 **jar** (to jolt or clash): enm *chirren < ang ċeorian < gmw-pro *karēn
+- 7903 **pistol**: frm pistole
+- 7988 **honda**: es honda < la funda
+- 8004 **lounge**: fr s'allonger
+- 8101 **idaho**: apk ídaahȩ́
+- 8174 **analyzed**: frm analyser < la-med analysis < grc ἀνάλυσις < grc ἀναλύω < grc λύω
+- 8188 **brakes**: gml brake
+- 8228 **fog**: da fog
+- 8418 **rogue**: la rogō
+- 8458 **bunny**: gd bun < sga bun < cel-pro *bonus
+- 8563 **villain**: enm vilein < fro vilein < la-lat vīllānus < la vīlla
+- 8568 **yale**: he יָעֵל
+- 8582 **bully**: nl boel < dum boel < odt *buolo < gem-pro *bōlô
+- 8615 **hiking**: enm hichen
+- 8766 **monkeys**: gml Moneke < gmw-pro *munik < la-lat monicus < la-lat monachus < grc μοναχός < grc μόνος
+- 8787 **rig**: gem-pro *rik- < ine-pro *rign-
+- 8803 **surf**: enm suffe
+- 8833 **bets**: enm bet < ang bet
+- 8948 **analyze**: frm analyser < la-med analysis < grc ἀνάλυσις < grc ἀναλύω < grc λύω
+- 9043 **swamp**: enm swam < ang swamm < gmw-pro *swamm < gem-pro *swammaz < gem-pro *sumpaz
+- 9045 **switches**: dum swijch
+- 9114 **fireworks**: gmh viurwerc
+- 9171 **pumps** (a kind of shoe): nl pampoesje < jv pampus < fa پاپوش < ar بَابُوش
+- 9249 **dana**: da or
+- 9299 **messing**: enm mesh
+- 9356 **wellington**: ang tūn < gmw-pro *tūn
+- 9474 **snapped**: nl snappen < gmw-pro *snappōn < gem-pro *snappōną < ine-pro *snop-
+- 9859 **notch**: frm oche < fro verb
+- 9868 **penguin**: cy pen

@@ -1,0 +1,156 @@
+{"n": 1, "word": "a", "verdict": "wrong-word", "problem": "Chain shown is the indefinite article (from an/one); the entry text for the grade/letter sense says only that it comes from the letter A.", "fix": {"note": "From the initial position of the letter A in the English alphabet.", "kind": "note"}}
+{"n": 2, "word": "be", "verdict": "correct", "problem": "", "fix": null}
+{"n": 3, "word": "they", "verdict": "wrong-step", "problem": "Text gives Proto-Indo-European *to- (\"that\") for Proto-Germanic *þai, not *só.", "fix": [["enm","þei","inh"],["non","þeir","bor"],["gem-pro","*þai","inh"],["ine-pro","*to-","inh"]]}
+{"n": 4, "word": "just", "verdict": "correct", "problem": "", "fix": null}
+{"n": 5, "word": "like", "verdict": "correct", "problem": "", "fix": null}
+{"n": 6, "word": "do", "verdict": "correct", "problem": "", "fix": null}
+{"n": 7, "word": "their", "verdict": "correct", "problem": "", "fix": null}
+{"n": 8, "word": "get", "verdict": "correct", "problem": "", "fix": null}
+{"n": 9, "word": "would", "verdict": "wrong-step", "problem": "Text stops at Old English wolde, past tense of willan; Proto-Germanic *wiljaną and PIE *welh₁- are not stated in the text.", "fix": [["ang","wolde","inh"]]}
+{"n": 10, "word": "them", "verdict": "correct", "problem": "", "fix": null}
+{"n": 11, "word": "any", "verdict": "correct", "problem": "", "fix": null}
+{"n": 12, "word": "could", "verdict": "wrong-step", "problem": "Text gives only Old English cūþe (past of cunnan); Proto-Germanic *kunnaną and PIE *ǵneh₃- are not in the text.", "fix": [["enm","coude","inh"],["ang","cūþe","inh"]]}
+{"n": 13, "word": "because", "verdict": "correct", "problem": "", "fix": null}
+{"n": 14, "word": "should", "verdict": "wrong-step", "problem": "Text gives only Old English sċolde (preterite of sċulan); Proto-Germanic *skulaną and PIE *skel- are not in the text.", "fix": [["enm","scholde","inh"],["ang","sċolde","inh"]]}
+{"n": 15, "word": "need", "verdict": "correct", "problem": "", "fix": null}
+{"n": 16, "word": "really", "verdict": "correct", "problem": "", "fix": null}
+{"n": 17, "word": "take", "verdict": "wrong-step", "problem": "Text hedges (\"probably of North Germanic origin\"; \"alternatively inherited\") but the chain is shown as certain, not marked uncertain.", "fix": [["enm","taken","inh"],["ang","tacan","inh"],["non","taka","bor?"],["gem-pro","*tēkaną","inh"]]}
+{"n": 18, "word": "say", "verdict": "correct", "problem": "", "fix": null}
+{"n": 19, "word": "down", "verdict": "incomplete", "problem": "Text continues: Old English dūne is aphetic for adūne, from ofdūne, from of + dūn.", "fix": [["enm","doun","inh"],["ang","dūne","inh"],["ang","adūne","inh"],["ang","ofdūne","inh"],["ang","dūn","inh"]]}
+{"n": 20, "word": "love", "verdict": "correct", "problem": "", "fix": null}
+{"n": 21, "word": "same", "verdict": "wrong-step", "problem": "Text says Old Norse samr and/or Old English same; hedge not marked and the Old English alternative omitted.", "fix": [["enm","same","inh"],["non","samr","bor?"],["gem-pro","*samaz","inh"],["ine-pro","*somHós","inh"]]}
+{"n": 22, "word": "both", "verdict": "correct", "problem": "", "fix": null}
+{"n": 23, "word": "every", "verdict": "correct", "problem": "", "fix": null}
+{"n": 24, "word": "state", "verdict": "correct", "problem": "", "fix": null}
+{"n": 25, "word": "around", "verdict": "correct", "problem": "", "fix": null}
+{"n": 26, "word": "help", "verdict": "correct", "problem": "", "fix": null}
+{"n": 27, "word": "since", "verdict": "correct", "problem": "", "fix": null}
+{"n": 28, "word": "own", "verdict": "wrong-step", "problem": "Text says the verb is a back-formation from owner; the adjective chain (Old English āgen, *aiganaz, PIE) is not stated.", "fix": {"note": "Back-formation from owner.", "kind": "note"}}
+{"n": 29, "word": "place", "verdict": "correct", "problem": "", "fix": null}
+{"n": 30, "word": "next", "verdict": "correct", "problem": "", "fix": null}
+{"n": 31, "word": "mr", "verdict": "wrong-word", "problem": "Meaning used is millirem, but the note given is for mister (from master); entry text is empty.", "fix": "Use the etymology of mr = millirem (abbreviation of millirem), or the mister sense if that is the intended everyday meaning."}
+{"n": 32, "word": "big", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 33, "word": "night", "verdict": "correct", "problem": "", "fix": null}
+{"n": 34, "word": "public", "verdict": "incomplete", "problem": "Text continues past Latin pūblicus: alteration of poplicus, from poplus, from Proto-Italic *poplos.", "fix": [["enm","publik","inh"],["xno","public","bor"],["la","pūblicus","bor"],["la","poplicus","inh"],["la","poplus","inh"],["itc-pro","*poplos","inh?"]]}
+{"n": 35, "word": "bad", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 36, "word": "mean", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 37, "word": "music", "verdict": "correct", "problem": "", "fix": null}
+{"n": 38, "word": "water", "verdict": "correct", "problem": "", "fix": null}
+{"n": 39, "word": "far", "verdict": "correct", "problem": "", "fix": null}
+{"n": 40, "word": "job", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 41, "word": "though", "verdict": "correct", "problem": "", "fix": null}
+{"n": 42, "word": "went", "verdict": "wrong-step", "problem": "Text says only that went was originally the past of wend, now past of go by suppletion; Old English wendan, Proto-Germanic and PIE steps are not stated.", "fix": {"note": "Originally the simple past and past participle of wend, but now the past of go due to suppletion.", "kind": "note"}}
+{"n": 43, "word": "american", "verdict": "correct", "problem": "", "fix": null}
+{"n": 44, "word": "general", "verdict": "correct", "problem": "", "fix": null}
+{"n": 45, "word": "war", "verdict": "correct", "problem": "", "fix": null}
+{"n": 46, "word": "guy", "verdict": "incomplete", "problem": "Chain starts at the name Guy's Old French form and omits the first step: guy is a semantic widening of the name Guy (Fawkes).", "fix": [["en","Guy","inh"],["fro","Gui","bor"],["gmw-pro","*Widō","bor~"],["gem-pro","*widuz","inh"]]}
+{"n": 47, "word": "research", "verdict": "correct", "problem": "", "fix": null}
+{"n": 48, "word": "several", "verdict": "correct", "problem": "", "fix": null}
+{"n": 49, "word": "university", "verdict": "correct", "problem": "", "fix": null}
+{"n": 50, "word": "past", "verdict": "incomplete", "problem": "Text says past is the past participle of Middle English passen; that intermediate step is skipped and Old French/Latin steps come from another entry.", "fix": [["enm","passed","inh"],["enm","passen","inh"]]}
+{"n": 51, "word": "low", "verdict": "correct", "problem": "", "fix": null}
+{"n": 52, "word": "million", "verdict": "correct", "problem": "", "fix": null}
+{"n": 53, "word": "age", "verdict": "correct", "problem": "", "fix": null}
+{"n": 54, "word": "check", "verdict": "wrong-step", "problem": "Shown chain is the chess noun (eschec, šāh) which the text does not give; for the verb sense text says: partly from Old French eschequier and partly from the noun.", "fix": [["enm","chekken","inh"],["fro","eschequier","bor"]]}
+{"n": 55, "word": "further", "verdict": "correct", "problem": "", "fix": null}
+{"n": 56, "word": "living", "verdict": "correct", "problem": "", "fix": null}
+{"n": 57, "word": "media", "verdict": "wrong-step", "problem": "Text gives Latin media (fem. of medius) from Proto-Italic *meðjos, not Latin medium / *meðjom.", "fix": [["la","media","bor"],["la","medius","inh"],["itc-pro","*meðjos","inh"],["ine-pro","*médʰyos","inh"]]}
+{"n": 58, "word": "non", "verdict": "wrong-step", "problem": "Text says only 'From non- (prefix)'; the Latin nōn step is not in the text.", "fix": {"note": "From non- (prefix).", "kind": "note"}}
+{"n": 59, "word": "quite", "verdict": "correct", "problem": "", "fix": null}
+{"n": 60, "word": "according", "verdict": "correct", "problem": "", "fix": null}
+{"n": 61, "word": "experience", "verdict": "incomplete", "problem": "Text continues past Latin experientia: from experiens, from experiri, from ex + peritus.", "fix": [["enm","experience","inh"],["fro","experience","bor"],["la","experientia","inh"],["la","experiens","inh"],["la","experiri","inh"]]}
+{"n": 62, "word": "father", "verdict": "correct", "problem": "", "fix": null}
+{"n": 63, "word": "word", "verdict": "wrong-step", "problem": "Text gives Proto-Indo-European *werdʰom, not *wr̥dʰh₁om.", "fix": [["enm","word","inh"],["ang","word","inh"],["gmw-pro","*word","inh"],["gem-pro","*wurdą","inh"],["ine-pro","*werdʰom","inh"]]}
+{"n": 64, "word": "across", "verdict": "incomplete", "problem": "Text continues: early Middle English a-croiz from Anglo-Norman an + croiz.", "fix": [["enm","acros","inh"],["enm","a-croiz","inh"],["xno","croiz","bor"]]}
+{"n": 65, "word": "action", "verdict": "correct", "problem": "", "fix": null}
+{"n": 66, "word": "dr", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 67, "word": "instead", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 68, "word": "mother", "verdict": "correct", "problem": "", "fix": null}
+{"n": 69, "word": "america", "verdict": "correct", "problem": "", "fix": null}
+{"n": 70, "word": "include", "verdict": "correct", "problem": "", "fix": null}
+{"n": 71, "word": "st", "verdict": "wrong-word", "problem": "Meaning used is the hush interjection (text: Imitative); the note given is for the abbreviation of street/saint.", "fix": {"note": "Imitative. Compare hist.", "kind": "imitative"}}
+{"n": 72, "word": "april", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 73, "word": "english", "verdict": "wrong-step", "problem": "Proto-West Germanic *Angliskaz is not in the text; text goes Old English Englisċ from Engle + -isċ.", "fix": [["enm","Englisch","inh"],["ang","Englisċ","inh"],["ang","Engle","inh"]]}
+{"n": 74, "word": "star", "verdict": "correct", "problem": "", "fix": null}
+{"n": 75, "word": "alone", "verdict": "correct", "problem": "", "fix": null}
+{"n": 76, "word": "bank", "verdict": "correct", "problem": "", "fix": null}
+{"n": 77, "word": "certain", "verdict": "correct", "problem": "", "fix": null}
+{"n": 78, "word": "church", "verdict": "incomplete", "problem": "Skips Greek κυριακός and κύριος between κυριακόν and PIE *ḱewh₁-, without marking the skip.", "fix": [["enm","chirche","inh"],["ang","ċiriċe","inh"],["gmw-pro","*kirikā","inh"],["grc","κυριακόν","bor"],["grc","κυριακός","inh"],["grc","κύριος","inh"],["ine-pro","*ḱewh₁-","inh"]]}
+{"n": 79, "word": "director", "verdict": "correct", "problem": "", "fix": null}
+{"n": 80, "word": "september", "verdict": "incomplete", "problem": "Skips Latin septem: text says September is from septem, which then has its own history.", "fix": [["enm","September","inh"],["fro","septembre","bor"],["la","September","inh"],["la","septem","inh"]]}
+{"n": 81, "word": "ok", "verdict": "wrong-step", "problem": "Entry text is empty; the chain shown (oll korrect) is not supported by the given text, which would be an alias of OK.", "fix": {"note": "Alternative letter-case form of OK.", "kind": "note"}}
+{"n": 82, "word": "federal", "verdict": "correct", "problem": "", "fix": null}
+{"n": 83, "word": "trust", "verdict": "correct", "problem": "", "fix": null}
+{"n": 84, "word": "central", "verdict": "incomplete", "problem": "Skips Latin centrum: text says centrālis is from centrum, from Greek κέντρον.", "fix": [["la","centrālis","bor"],["la","centrum","inh"],["grc","κέντρον","bor"]]}
+{"n": 85, "word": "england", "verdict": "correct", "problem": "", "fix": null}
+{"n": 86, "word": "cup", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 87, "word": "property", "verdict": "correct", "problem": "", "fix": null}
+{"n": 88, "word": "dog", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 89, "word": "economic", "verdict": "correct", "problem": "", "fix": null}
+{"n": 90, "word": "serious", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 91, "word": "add", "verdict": "correct", "problem": "", "fix": null}
+{"n": 92, "word": "decision", "verdict": "correct", "problem": "", "fix": null}
+{"n": 93, "word": "election", "verdict": "correct", "problem": "", "fix": null}
+{"n": 94, "word": "super", "verdict": "correct", "problem": "", "fix": null}
+{"n": 95, "word": "walk", "verdict": "correct", "problem": "", "fix": null}
+{"n": 96, "word": "crazy", "verdict": "correct", "problem": "", "fix": null}
+{"n": 97, "word": "die", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 98, "word": "okay", "verdict": "correct", "problem": "", "fix": null}
+{"n": 99, "word": "offer", "verdict": "correct", "problem": "", "fix": null}
+{"n": 100, "word": "europe", "verdict": "wrong-step", "problem": "Entry text is empty, so the shown chain (Latin Eurōpa, Doric Greek Εὐρώπα) is not supported by the text.", "fix": null}
+{"n": 101, "word": "pain", "verdict": "correct", "problem": "", "fix": null}
+{"n": 102, "word": "river", "verdict": "correct", "problem": "", "fix": null}
+{"n": 103, "word": "cold", "verdict": "correct", "problem": "", "fix": null}
+{"n": 104, "word": "ii", "verdict": "wrong-word", "problem": "Meaning used is the surname from Japanese (borrowed from 井伊 Ii); note shown is for the Roman numeral.", "fix": {"note": "Borrowed from Japanese 井伊 (Ii).", "kind": "note"}}
+{"n": 105, "word": "anti", "verdict": "wrong-step", "problem": "Text says only conversion of the prefix anti- to an adjective; Greek ἀντί is not stated as the source.", "fix": {"note": "Conversion of the prefix anti- to an adjective.", "kind": "note"}}
+{"n": 106, "word": "capital", "verdict": "correct", "problem": "", "fix": null}
+{"n": 107, "word": "committee", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 108, "word": "gas", "verdict": "correct", "problem": "", "fix": null}
+{"n": 109, "word": "russian", "verdict": "correct", "problem": "", "fix": null}
+{"n": 110, "word": "husband", "verdict": "wrong-step", "problem": "Text says Old English hūsbonda is a calque of Old Norse húsbóndi, not borrowed from it.", "fix": [["enm","husbonde","inh"],["ang","hūsbonda","inh"],["non","húsbóndi","cal"]]}
+{"n": 111, "word": "miles", "verdict": "wrong-word", "problem": "Meaning used is plural of mile; chain shown is for the personal name Miles; entry text is empty.", "fix": "Use the history of mile (plural of mile)."}
+{"n": 112, "word": "additional", "verdict": "correct", "problem": "", "fix": null}
+{"n": 113, "word": "extra", "verdict": "wrong-step", "problem": "Text says abbreviation of extraordinary, not Latin extrā.", "fix": {"note": "Abbreviation of extraordinary.", "kind": "note"}}
+{"n": 114, "word": "agree", "verdict": "correct", "problem": "", "fix": null}
+{"n": 115, "word": "coach", "verdict": "correct", "problem": "", "fix": null}
+{"n": 116, "word": "subject", "verdict": "correct", "problem": "", "fix": null}
+{"n": 117, "word": "regular", "verdict": "correct", "problem": "", "fix": null}
+{"n": 118, "word": "secretary", "verdict": "correct", "problem": "", "fix": null}
+{"n": 119, "word": "opinion", "verdict": "correct", "problem": "", "fix": null}
+{"n": 120, "word": "cancer", "verdict": "correct", "problem": "", "fix": null}
+{"n": 121, "word": "civil", "verdict": "correct", "problem": "", "fix": null}
+{"n": 122, "word": "trump", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 123, "word": "wonder", "verdict": "correct", "problem": "", "fix": null}
+{"n": 124, "word": "awesome", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 125, "word": "cash", "verdict": "correct", "problem": "", "fix": null}
+{"n": 126, "word": "finish", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 127, "word": "established", "verdict": "correct", "problem": "", "fix": null}
+{"n": 128, "word": "gay", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 129, "word": "professor", "verdict": "correct", "problem": "", "fix": null}
+{"n": 130, "word": "trip", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 131, "word": "holding", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 132, "word": "spot", "verdict": "correct", "problem": "", "fix": null}
+{"n": 133, "word": "award", "verdict": "correct", "problem": "", "fix": null}
+{"n": 134, "word": "avoid", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 135, "word": "drug", "verdict": "uncertain-ok", "problem": "", "fix": null}
+{"n": 136, "word": "coffee", "verdict": "correct", "problem": "", "fix": null}
+{"n": 137, "word": "obama", "verdict": "correct", "problem": "", "fix": null}
+{"n": 138, "word": "actual", "verdict": "correct", "problem": "", "fix": null}
+{"n": 139, "word": "distance", "verdict": "incomplete", "problem": "Text continues past Latin distantia: from distāns, from distō, from dis- + stō (ultimately PIE *steh₂-).", "fix": [["enm","distance","inh"],["xno","distance","bor"],["la","distantia","inh"],["la","distāns","inh"],["la","distō","inh"],["la","stō","inh"],["ine-pro","*steh₂-","inh~"]]}
+{"n": 140, "word": "exchange", "verdict": "correct", "problem": "", "fix": null}
+{"n": 141, "word": "finding", "verdict": "correct", "problem": "", "fix": null}
+{"n": 142, "word": "mobile", "verdict": "correct", "problem": "", "fix": null}
+{"n": 143, "word": "protection", "verdict": "correct", "problem": "", "fix": null}
+{"n": 144, "word": "robert", "verdict": "correct", "problem": "", "fix": null}
+{"n": 145, "word": "vs", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 146, "word": "partner", "verdict": "incomplete", "problem": "Skips Middle English parcener (which partener alters) and Old French parçon between parçonier and Latin partītiōnem.", "fix": [["enm","partener","inh"],["enm","parcener","inh"],["fro","parçonier","bor"],["fro","parçon","inh"],["la","partītiōnem","inh"]]}
+{"n": 147, "word": "mental", "verdict": "correct", "problem": "", "fix": null}
+{"n": 148, "word": "remain", "verdict": "correct", "problem": "", "fix": null}
+{"n": 149, "word": "separate", "verdict": "correct", "problem": "", "fix": null}
+{"n": 150, "word": "tom", "verdict": "note-ok", "problem": "", "fix": null}
+{"n": 151, "word": "african", "verdict": "incomplete", "problem": "Text continues past Latin āfricānae: from āfricānus, from Āfricus, from Āfri.", "fix": [["la","āfricānae","bor"],["la","āfricānus","inh"],["la","Āfricus","inh"],["la","Āfri","inh"]]}
+{"n": 152, "word": "arms", "verdict": "correct", "problem": "", "fix": null}
+{"n": 153, "word": "generation", "verdict": "correct", "problem": "", "fix": null}
+{"n": 154, "word": "target", "verdict": "correct", "problem": "", "fix": null}
+{"n": 155, "word": "authority", "verdict": "correct", "problem": "", "fix": null}
+{"n": 156, "word": "dude", "verdict": "note-ok", "problem": "", "fix": null}
