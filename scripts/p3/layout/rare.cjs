@@ -2,7 +2,7 @@
 const L = require('./lib.cjs'); const fs = require('fs');
 const size = process.argv[2]; const words = process.argv.slice(3);
 const RARE = /[\u{10000}-\u{1FFFF}]/u;
-const findHop = w => { const f = `./public/data/words/${w[0]}.json`; const j = JSON.parse(fs.readFileSync(f, 'utf8')); const e = j[w]; return (e || []).filter(h => RARE.test(h[1])).map(h => ({ lang: h[0], form: h[1], tr: h[5] || null })); };
+const findHop = w => { const f = require('path').join(L.REPO, 'public', 'data', 'words', `${w[0]}.json`); const j = JSON.parse(fs.readFileSync(f, 'utf8')); const e = j[w]; return (e || []).filter(h => RARE.test(h[1])).map(h => ({ lang: h[0], form: h[1], tr: h[5] || null })); };
 (async () => {
   const b = await L.launch(); const out = [];
   for (const w of words) {

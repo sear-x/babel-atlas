@@ -28,7 +28,12 @@ export class DataLoader {
     const key = /^[a-z]$/.test(l) ? l : '_';
     let p = this.letters.get(key);
     if (!p) {
-      p = (this.fetcher(`data/words/${key}.json`) as Promise<Record<string, RawEntry>>).catch(() => ({}));
+      // A failed load is forgotten and passed on, so the visitor sees a "could not be loaded" message and
+      // the next try fetches again; keeping an empty result would show every word of that letter as missing.
+      p = (this.fetcher(`data/words/${key}.json`) as Promise<Record<string, RawEntry>>).catch((err: unknown) => {
+        this.letters.delete(key);
+        throw err;
+      });
       this.letters.set(key, p);
     }
     return p;
